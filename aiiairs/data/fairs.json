@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T17:54:35+09:00",
+ "generatedAt": "2026-12-14T18:14:30+09:00",
  "sample": false,
  "sources": [
   {
@@ -11,7 +11,7 @@
   {
    "name": "kopis",
    "label": "KOPIS 공연예술통합전산망",
-   "count": 1077,
+   "count": 1029,
    "ok": true
   },
   {
@@ -19,7 +19,7 @@
    "label": "한국문화정보원",
    "count": 0,
    "ok": false,
-   "error": "요청 실패: https://apis.data.go.kr/B553457/nopenapi/rest/publicperformancedisplays/period?serviceKey=***&from=20261213&to=20270611&cPage=1&rows=100 (HTTP Error 400: Bad Request)"
+   "error": "요청 실패: https://apis.data.go.kr/B553457/nopenapi/rest/publicperformancedisplays/period?serviceKey=***&from=20261214&to=20270612&cPage=1&rows=100 (HTTP Error 400: Bad Request)"
   }
  ],
  "items": [
@@ -30,7 +30,7 @@
    "region": "서울",
    "venue": "정극장 (구. M시어터, 구.하모니아트홀)",
    "s": "2014-09-11",
-   "e": "2026-12-23",
+   "e": "2026-12-31",
    "fee": 50000,
    "note": "전석 50,000원",
    "tags": [
@@ -419,7 +419,7 @@
     "친구"
    ],
    "d": "연극 · 아트포레스트 아트홀 (1관)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF186819_261014_171249.gif",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF186819_261210_125747.gif",
    "art": "img/daehakro-duo.webp",
    "url": "https://booking.naver.com/booking/12/bizes/140273",
    "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF186819",
@@ -867,7 +867,7 @@
     "친구"
    ],
    "d": "연극 · 제나아트홀 (구. 룸씨어터)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF235885_251126_090821.gif",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF235885_261210_133004.gif",
    "art": "img/daehakro-duo.webp",
    "url": "https://www.ticketlink.co.kr/product/48908",
    "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF235885",
@@ -1133,6 +1133,40 @@
    ],
    "src": "kopis",
    "addr": "서울특별시 종로구 대학로10길 12 (동숭동) 3층"
+  },
+  {
+   "id": "kopis-pf243650",
+   "t": "어린이 마술쇼 [수원 광교]",
+   "cat": "kids",
+   "region": "경기",
+   "venue": "매직앤조이 [광교] (매직앤조이 (10F) )",
+   "s": "2024-07-20",
+   "e": "2027-03-28",
+   "fee": 28000,
+   "note": "전석 28,000원",
+   "tags": [
+    "가족",
+    "마술",
+    "아이",
+    "활기"
+   ],
+   "d": "서커스/마술 · 매직앤조이 [광교] (매직앤조이 (10F) )",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF243650_240624_151725.jpg",
+   "art": "img/gwangju-mime.webp",
+   "url": "https://www.nanumticket.or.kr/pe/detail.html?p_marking=&p_new=&start2=0&page_no2=1&p_idx=13537",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF243650",
+   "openrun": true,
+   "time": "화요일(13:00,15:00), 수요일(14:00,16:00), 목요일(13:00,15:00), 금요일(14:00,16:00), 토요일 ~ 일요일(10:30,11:00,13:00,14:00,15:00,16:00), HOL(10:30,11:00,13:00,14:00,15:00,16:00…",
+   "runtime": "50분",
+   "age": "24개월 이상",
+   "agemin": 2,
+   "cast": "김우현, 김희주, 김홍지, 박재성, 장현우, 황보권, 조영훈",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF243650_240624_0317250.jpg"
+   ],
+   "src": "kopis",
+   "seats": 60,
+   "addr": "경기도 수원시 영통구 광교중앙로 124 (하동)"
   },
   {
    "id": "kopis-pf247233",
@@ -2759,7 +2793,7 @@
    "region": "서울",
    "venue": "컬쳐씨어터(구. 휴먼시어터)",
    "s": "2026-06-09",
-   "e": "2026-12-31",
+   "e": "2027-01-31",
    "fee": 50000,
    "note": "전석 50,000원",
    "tags": [
@@ -3223,40 +3257,6 @@
    "addr": "부산광역시 해운대구 센텀서로 30 KNN타워"
   },
   {
-   "id": "kopis-pf299844",
-   "t": "토끼와 거북이: 달려라 거북아! [의정부]",
-   "cat": "kids",
-   "region": "경기",
-   "venue": "우리소극장 [의정부]",
-   "s": "2026-09-11",
-   "e": "2026-12-13",
-   "fee": 20000,
-   "note": "전석 20,000원",
-   "tags": [
-    "가족",
-    "데이트",
-    "아이",
-    "영감",
-    "친구"
-   ],
-   "d": "[공연소개] 달리기 경주에서 이번에는 꼭 이기겠다고 다짐한 토끼는 결승 선을 향해 힘차게 달려간다. 그런데 길에서 울고 있는 다람쥐와 개구리를 만나게 된다. 개구리는 숲 속 구덩이에 빠진 기타와 악기를 찾아 달라고 부탁한다. 처음에는 경주가 더 중요하다며 거절하던 토끼. 하지만 친구들…",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF299844_260901_135824.png",
-   "art": "img/gwangju-mime.webp",
-   "url": "https://booking.naver.com/booking/12/bizes/1723146",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF299844",
-   "time": "토요일(11:00,14:00), 일요일(12:00,15:00)",
-   "runtime": "50분",
-   "age": "전체 관람가",
-   "agemin": 0,
-   "cast": "오정미, 박용우",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF299844_202609010158249580.png"
-   ],
-   "src": "kopis",
-   "seats": 50,
-   "addr": "경기도 의정부시 용민로 483 (민락동)"
-  },
-  {
    "id": "kopis-pf299818",
    "t": "국립민속국악원 국악스테이지",
    "cat": "classic",
@@ -3322,39 +3322,6 @@
    "src": "kopis",
    "seats": 245,
    "addr": "부산광역시 중구 구덕로34번길 4 (남포동2가)"
-  },
-  {
-   "id": "kopis-pf298289",
-   "t": "스타크로스드 [대학로]",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "예스24아트원(구.대학로아트원씨어터) (2관)",
-   "s": "2026-09-22",
-   "e": "2026-12-13",
-   "fee": 44000,
-   "note": "R석 66,000원, S석 44,000원",
-   "tags": [
-    "대학로",
-    "데이트",
-    "영감",
-    "친구"
-   ],
-   "d": "연극 · 예스24아트원(구.대학로아트원씨어터) (2관)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF298289_260812_103259.jpg",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://l-ticket.co.kr/product/detail/151",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF298289",
-   "time": "화요일 ~ 금요일(19:30), 토요일(15:00,19:00), 일요일(14:00,18:00), HOL(14:00,18:00)",
-   "runtime": "1시간 50분",
-   "age": "만 16세 이상",
-   "agemin": 16,
-   "cast": "정동화, 박정복, 양지원, 김경수, 김찬호, 신주협, 정상윤",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF298289_202608121033000100.jpg"
-   ],
-   "src": "kopis",
-   "seats": 293,
-   "addr": "서울특별시 종로구 대학로12길 83 (동숭동)"
   },
   {
    "id": "kopis-pf301826",
@@ -3493,7 +3460,7 @@
    "region": "서울",
    "venue": "루미나아트홀 (구.시온아트홀)",
    "s": "2026-10-09",
-   "e": "2026-12-31",
+   "e": "2027-01-31",
    "fee": 66000,
    "note": "전석 66,000원",
    "tags": [
@@ -4156,39 +4123,6 @@
    "addr": "부산광역시 동구 자성로 133번길 10"
   },
   {
-   "id": "kopis-pf302012",
-   "t": "더 라스트 카고",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "드림시어터 [대학로] (소극장)",
-   "s": "2026-11-06",
-   "e": "2026-12-13",
-   "fee": 40000,
-   "note": "R석 50,000원, S석 40,000원",
-   "tags": [
-    "대학로",
-    "데이트",
-    "영감",
-    "친구"
-   ],
-   "d": "연극 · 드림시어터 [대학로] (소극장)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302012_260929_150833.jpg",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://www.ticketlink.co.kr/product/65904",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF302012",
-   "time": "월요일 ~ 화요일(20:00), 수요일(16:00,20:00), 목요일(20:00), 금요일(16:00,20:00), 토요일(15:00,19:00), 일요일(14:00,18:00)",
-   "runtime": "1시간 20분",
-   "age": "만 14세 이상",
-   "agemin": 14,
-   "cast": "진세휘, 서윤지, 홍유준, 김정하, 신정유, 김준우, 김지호",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF302012_202609290308335060.jpg"
-   ],
-   "src": "kopis",
-   "seats": 126,
-   "addr": "서울특별시 종로구 대학로10길 15 - 11"
-  },
-  {
    "id": "kopis-pf294534",
    "t": "바람으로의 여행",
    "cat": "musical",
@@ -4231,7 +4165,7 @@
    "region": "서울",
    "venue": "한성아트홀(구. 인켈아트홀) (2관)",
    "s": "2026-11-06",
-   "e": "2026-12-31",
+   "e": "2027-01-17",
    "fee": 66000,
    "note": "전석 66,000원",
    "tags": [
@@ -4243,7 +4177,7 @@
     "활기"
    ],
    "d": "뮤지컬 · 한성아트홀(구. 인켈아트홀) (2관)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF300790_261126_173918.gif",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF300790_261214_151357.gif",
    "art": "img/daegu-musical.webp",
    "url": "https://l-ticket.co.kr/product/detail/110",
    "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF300790",
@@ -4253,7 +4187,10 @@
    "agemin": 7,
    "cast": "최대철, 이주훈, 김성훈, 신예준, 손난희, 양나현, 예하나",
    "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF300790_202611020405037520.jpg"
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF300790_202612140313578490.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF300790_202612140313578561.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF300790_202612140313578632.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF300790_202612140313578773.jpg"
    ],
    "src": "kopis",
    "seats": 160,
@@ -5015,8 +4952,8 @@
    "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF304882",
    "time": "월요일(20:00), 수요일 ~ 금요일(20:00), 토요일(15:00,19:00), 일요일(14:00,18:00), HOL(14:00,18:00)",
    "runtime": "1시간 40분",
-   "age": "만 16세 이상",
-   "agemin": 16,
+   "age": "17세 이상",
+   "agemin": 17,
    "cast": "서윤지, 김준우, 차유진, 곽민주, 주이진, 강유희, 신수진",
    "intro": [
     "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304882_202610301043391740.jpg",
@@ -5419,38 +5356,6 @@
    "addr": "서울특별시 강남구 학동로 171 (논현동) 삼익악기빌딩 3층"
   },
   {
-   "id": "kopis-pf304757",
-   "t": "헬프 HELP",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "두산아트센터 (Space111)",
-   "s": "2026-11-25",
-   "e": "2026-12-13",
-   "fee": 40000,
-   "note": "전석 40,000원",
-   "tags": [
-    "데이트",
-    "영감",
-    "친구"
-   ],
-   "d": "연극 · 두산아트센터 (Space111)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304757_261028_155856.gif",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26001396",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF304757",
-   "time": "화요일 ~ 금요일(19:30), 토요일 ~ 일요일(15:00)",
-   "runtime": "1시간 40분",
-   "age": "만 12세 이상",
-   "agemin": 12,
-   "cast": "진효순, 이리, 이미라, 백소정, 박하늘",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304757_202610280358562830.jpg"
-   ],
-   "src": "kopis",
-   "seats": 300,
-   "addr": "서울특별시 종로구 종로33길 15 (연지동)"
-  },
-  {
    "id": "kopis-pf307713",
    "t": "구둣방 할아버지 [서울 금천]",
    "cat": "kids",
@@ -5484,39 +5389,6 @@
    "src": "kopis",
    "seats": 194,
    "addr": "서울특별시 금천구 두산로 71 (독산동)"
-  },
-  {
-   "id": "kopis-pf302748",
-   "t": "직소 [대학로]",
-   "cat": "musical",
-   "region": "서울",
-   "venue": "브이씨어터",
-   "s": "2026-11-26",
-   "e": "2026-12-13",
-   "fee": 44000,
-   "note": "전석 44,000원",
-   "tags": [
-    "대학로",
-    "데이트",
-    "창작",
-    "친구",
-    "활기"
-   ],
-   "d": "뮤지컬 · 브이씨어터",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302748_261007_151330.jpg",
-   "art": "img/daegu-musical.webp",
-   "url": "https://www.ticketlink.co.kr/product/66090",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF302748",
-   "time": "월요일 ~ 화요일(20:00), 수요일(16:00,20:00), 목요일(20:00), 금요일(16:00,20:00), 토요일(15:00,19:00), 일요일(14:00,18:00)",
-   "runtime": "1시간 15분",
-   "age": "만 11세 이상",
-   "agemin": 11,
-   "cast": "손채현, 이대현, 최정윤, 한재원, 권현빈, 오세아, 이소혜",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF302748_202610070313308490.jpg"
-   ],
-   "src": "kopis",
-   "addr": "서울특별시 종로구 혜화로 18 (혜화동)"
   },
   {
    "id": "kopis-pf306709",
@@ -5714,37 +5586,6 @@
    ],
    "src": "kopis",
    "addr": "서울특별시 종로구 대학로12길 64 (동숭동)"
-  },
-  {
-   "id": "kopis-pf305450",
-   "t": "청소년극 단막극 연작, 동물X사람X공룡",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "아르코 꿈밭극장",
-   "s": "2026-12-01",
-   "e": "2026-12-13",
-   "fee": 40000,
-   "note": "전석 40,000원",
-   "tags": [
-    "데이트",
-    "영감",
-    "친구"
-   ],
-   "d": "연극 · 아르코 꿈밭극장",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305450_261104_134945.jpg",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://www.ntck.or.kr/ko/performance/info/257339",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF305450",
-   "time": "화요일 ~ 금요일(19:30), 토요일(15:00,19:00), 일요일(15:00)",
-   "runtime": "1시간 50분",
-   "age": "만 10세 이상",
-   "agemin": 10,
-   "cast": "권정훈, 김의태, 성수연, 이서도",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305450_202611040149453680.jpg"
-   ],
-   "src": "kopis",
-   "addr": "서울특별시 종로구 대학로12길 46 (동숭동)"
   },
   {
    "id": "kopis-pf308103",
@@ -5987,39 +5828,6 @@
    "addr": "서울특별시 양천구 목동동로 233 (목동) 한국방송회관"
   },
   {
-   "id": "kopis-pf307204",
-   "t": "선지국",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "미마지아트센터 (물빛극장)",
-   "s": "2026-12-02",
-   "e": "2026-12-13",
-   "fee": 40000,
-   "note": "전석 40,000원",
-   "tags": [
-    "대학로",
-    "데이트",
-    "영감",
-    "친구"
-   ],
-   "d": "연극 · 미마지아트센터 (물빛극장)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307204_261123_140125.gif",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016762",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307204",
-   "time": "월요일 ~ 금요일(19:30), 토요일 ~ 일요일(15:00)",
-   "runtime": "1시간 30분",
-   "age": "만 13세 이상",
-   "agemin": 13,
-   "cast": "이계영, 이승희, 이재영, 손우경, 김민수, 고성재, 윤채린",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307204_202611230201259210.jpg"
-   ],
-   "src": "kopis",
-   "seats": 98,
-   "addr": "서울특별시 종로구 혜화로 17 (명륜1가)"
-  },
-  {
    "id": "kopis-pf304105",
    "t": "아기상어 쿵짝쿵짝 뮤지컬 [서울 영등포]",
    "cat": "kids",
@@ -6120,72 +5928,6 @@
    "addr": "경기도 수원시 팔달구 인계로 123 (인계동)"
   },
   {
-   "id": "kopis-pf306885",
-   "t": "희랍왕 페리클레스 [대학로]",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "소극장 공유",
-   "s": "2026-12-02",
-   "e": "2026-12-13",
-   "fee": 30000,
-   "note": "전석 30,000원",
-   "tags": [
-    "대학로",
-    "데이트",
-    "영감",
-    "친구"
-   ],
-   "d": "연극 · 소극장 공유",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306885_261123_153431.gif",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016588",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306885",
-   "time": "월요일 ~ 목요일(19:30), 금요일(16:00,19:30), 토요일(15:00,18:00), 일요일(15:00)",
-   "runtime": "1시간 50분",
-   "age": "12세 이상",
-   "agemin": 12,
-   "cast": "양형호, 남유미, 이근호, 김정서, 안세현, 유지오, 오은영",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306885_202611180436173790.jpg"
-   ],
-   "src": "kopis",
-   "seats": 80,
-   "addr": "서울특별시 종로구 창경궁로 303 (혜화동)"
-  },
-  {
-   "id": "kopis-pf305833",
-   "t": "딱 한 시간만",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "공간아울",
-   "s": "2026-12-03",
-   "e": "2026-12-13",
-   "fee": 50000,
-   "note": "전석 50,000원",
-   "tags": [
-    "대학로",
-    "데이트",
-    "영감",
-    "친구"
-   ],
-   "d": "연극 · 공간아울",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305833_261109_152827.gif",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015357",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF305833",
-   "time": "월요일 ~ 금요일(19:30), 토요일(14:00,18:00), 일요일(15:00)",
-   "runtime": "1시간 30분",
-   "age": "만 13세 이상",
-   "agemin": 13,
-   "cast": "신구, 이기용, 이우종, 이영훈, 송재경, 임대일, 김서준",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305833_202611090328278310.jpg"
-   ],
-   "src": "kopis",
-   "seats": 172,
-   "addr": "서울특별시 종로구 대학로 120 (동숭동)"
-  },
-  {
    "id": "kopis-pf305851",
    "t": "연모 [대학로]",
    "cat": "theater",
@@ -6219,39 +5961,6 @@
    "addr": "서울특별시 종로구 창경궁로 258-12 (명륜2가)"
   },
   {
-   "id": "kopis-pf306547",
-   "t": "카즈오",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "예술공간 혜화",
-   "s": "2026-12-03",
-   "e": "2026-12-13",
-   "fee": 40000,
-   "note": "전석 40,000원",
-   "tags": [
-    "대학로",
-    "데이트",
-    "영감",
-    "친구"
-   ],
-   "d": "연극 · 예술공간 혜화",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306547_261116_151233.gif",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016328",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306547",
-   "time": "화요일 ~ 금요일(19:30), 토요일 ~ 일요일(15:00)",
-   "runtime": "1시간 40분",
-   "age": "만 11세 이상",
-   "agemin": 11,
-   "cast": "이지하, 최나라, 김해서, 박지원",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306547_202611160312333590.jpg"
-   ],
-   "src": "kopis",
-   "seats": 110,
-   "addr": "서울특별시 종로구 혜화로 10-3 (혜화동)"
-  },
-  {
    "id": "kopis-pf304792",
    "t": "타자기 치는 남자 [대학로]",
    "cat": "theater",
@@ -6278,7 +5987,7 @@
    "agemin": 13,
    "cast": "김동현, 최무인, 홍경인",
    "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304792_202610291100381060.jpg"
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304792_202612070341124930.jpg"
    ],
    "src": "kopis",
    "seats": 170,
@@ -6410,8 +6119,9 @@
    "runtime": "1시간 10분",
    "age": "만 7세 이상",
    "agemin": 7,
+   "cast": "김남호, 호천, 류한선, 김윤미, 이승은, 조소현, 정재석",
    "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF300672_202611121211150180.jpg"
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF300672_202612110347234790.jpg"
    ],
    "src": "kopis",
    "seats": 153,
@@ -6451,39 +6161,6 @@
    ],
    "src": "kopis",
    "addr": "서울특별시 종로구 대학로 116 (동숭동)"
-  },
-  {
-   "id": "kopis-pf304785",
-   "t": "나의 레논에게",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "나온씨어터",
-   "s": "2026-12-04",
-   "e": "2026-12-13",
-   "fee": 30000,
-   "note": "전석 30,000원",
-   "tags": [
-    "대학로",
-    "데이트",
-    "영감",
-    "친구"
-   ],
-   "d": "연극 · 나온씨어터",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304785_261029_104432.gif",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015425",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF304785",
-   "time": "화요일 ~ 금요일(20:00), 토요일(15:00,19:00), 일요일(15:00)",
-   "runtime": "1시간 10분",
-   "age": "만 12세 이상",
-   "agemin": 12,
-   "cast": "김석",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304785_202610291044327210.jpg"
-   ],
-   "src": "kopis",
-   "seats": 105,
-   "addr": "서울특별시 종로구 혜화로9길 7 (명륜1가)"
   },
   {
    "id": "kopis-pf303902",
@@ -6650,37 +6327,6 @@
    "addr": "경상남도 창원시 성산구 용지로169번길 11-26 (용호동)"
   },
   {
-   "id": "kopis-pf305282",
-   "t": "오 더 옐로우 (Oh THe yELLOw)",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "서울연극창작센터 (서울씨어터 202 (5F) )",
-   "s": "2026-12-04",
-   "e": "2026-12-13",
-   "note": "전석",
-   "tags": [
-    "데이트",
-    "영감",
-    "친구"
-   ],
-   "d": "연극 · 서울연극창작센터 (서울씨어터 202 (5F) )",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305282_261103_142836.jpg",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://dash.gongki.com/reserve?eventId=1791345356",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF305282",
-   "time": "화요일 ~ 금요일(19:30), 토요일 ~ 일요일(16:00)",
-   "runtime": "1시간 10분",
-   "age": "만 13세 이상",
-   "agemin": 13,
-   "cast": "이진성, 김미옥, 장정인, 안수빈, 김남현, 안수지, 최현진",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305282_202611030228368420.jpg"
-   ],
-   "src": "kopis",
-   "addr": "서울특별시 성북구 성북로 8 (동소문동1가)",
-   "fee": null
-  },
-  {
    "id": "kopis-pf305676",
    "t": "우주보다 멀고 빛보다 가까운 [대학로]",
    "cat": "musical",
@@ -6747,37 +6393,36 @@
    "addr": "경상남도 창원시 성산구 중앙대로 111 (중앙동)"
   },
   {
-   "id": "kopis-pf306986",
-   "t": "하지만 하임리히를 하지 않으면 어떤 일이 일어날지 생각해보세요",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "여행자극장",
+   "id": "kopis-pf308899",
+   "t": "파리아리랑 그리고 그 뒤 [부평]",
+   "cat": "classic",
+   "region": "인천",
+   "venue": "부평문화사랑방",
    "s": "2026-12-04",
-   "e": "2026-12-13",
-   "fee": 40000,
-   "note": "전석 40,000원",
+   "e": "2026-12-17",
+   "fee": 30000,
+   "note": "전석 30,000원",
    "tags": [
-    "대학로",
-    "데이트",
-    "영감",
-    "친구"
+    "가족",
+    "국악",
+    "조용한",
+    "피아노"
    ],
-   "d": "연극 · 여행자극장",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306986_261119_143207.gif",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016719",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306986",
-   "time": "화요일 ~ 금요일(19:30), 토요일 ~ 일요일(15:00)",
-   "runtime": "1시간 40분",
-   "age": "만 12세 이상",
-   "agemin": 12,
-   "cast": "강하은, 김민석, 김보우, 김한결, 박광서, 양희선, 연시현",
+   "d": "[공연소개] 2011년 파리에서 초연된 1인 음악극 '파리아리랑'의 후속작이 '파리아리랑 그리고 그 뒤'이다. 실연자 시당詩堂Sidang은 지난 십여년간 무대공연과 거리공연을 병행하며 이어온 '파리아리랑'을 2020년 귀국한 뒤, 민요를 다듬고 가꾸어 풍성하게 만들어서 선보인다. 꽹과…",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308899_261214_144253.png",
+   "art": "img/jeju-acoustic.webp",
+   "url": "https://booking.naver.com/booking/12/bizes/1505567",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308899",
+   "time": "목요일 ~ 금요일(19:30), 토요일(19:30)",
+   "runtime": "1시간",
+   "age": "만 8세 이상",
+   "agemin": 8,
    "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306986_202612090411560870.jpeg"
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308899_202612140242534450.png"
    ],
    "src": "kopis",
-   "seats": 100,
-   "addr": "서울특별시 성북구 성북로5길 9-3 (성북동1가)"
+   "seats": 126,
+   "addr": "인천광역시 부평구 주부토로 173 (갈산동)"
   },
   {
    "id": "kopis-pf303587",
@@ -6942,39 +6587,6 @@
    "addr": "인천광역시 중구 차이나타운로52번길 3(선린동)"
   },
   {
-   "id": "kopis-pf305887",
-   "t": "어림없는 청춘 [대학로]",
-   "cat": "musical",
-   "region": "서울",
-   "venue": "한예극장",
-   "s": "2026-12-05",
-   "e": "2026-12-13",
-   "fee": 40000,
-   "note": "R석 60,000원, S석 40,000원",
-   "tags": [
-    "대학로",
-    "데이트",
-    "창작",
-    "친구",
-    "활기"
-   ],
-   "d": "뮤지컬 · 한예극장",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305887_261109_171617.jpg",
-   "art": "img/daegu-musical.webp",
-   "url": "https://www.ticketlink.co.kr/product/66828",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF305887",
-   "time": "월요일 ~ 금요일(20:00), 토요일 ~ 일요일(15:00)",
-   "runtime": "2시간",
-   "age": "만 13세 이상",
-   "agemin": 13,
-   "cast": "김채승, 김태균, 김건우, 최주찬, 이제성",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305887_202611090516179960.jpg"
-   ],
-   "src": "kopis",
-   "addr": "서울특별시 종로구 이화장길 66(동숭동)"
-  },
-  {
    "id": "kopis-pf303908",
    "t": "오픈 더 도어 [대학로]",
    "cat": "theater",
@@ -6997,8 +6609,8 @@
    "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF303908",
    "time": "화요일 ~ 금요일(19:30), 토요일 ~ 일요일(14:00,18:00), HOL(14:00,18:00)",
    "runtime": "1시간 25분",
-   "age": "만 10세 이상",
-   "agemin": 10,
+   "age": "11세 이상",
+   "agemin": 11,
    "cast": "김성규, 이시형, 홍기준, 안우연, 오경주, 이봉준, 곽선영",
    "intro": [
     "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF303908_202610211122192850.jpg"
@@ -7039,38 +6651,6 @@
    ],
    "src": "kopis",
    "addr": "경기도 김포시 김포한강9로75번길 180 (구래동, 두원타워)"
-  },
-  {
-   "id": "kopis-pf305824",
-   "t": "존X 무의미해",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "아르코예술극장 (소극장)",
-   "s": "2026-12-05",
-   "e": "2026-12-13",
-   "fee": 40000,
-   "note": "전석 40,000원",
-   "tags": [
-    "데이트",
-    "영감",
-    "친구"
-   ],
-   "d": "연극 · 아르코예술극장 (소극장)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305824_261109_151421.gif",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015914",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF305824",
-   "time": "월요일 ~ 금요일(19:30), 토요일 ~ 일요일(15:00)",
-   "runtime": "1시간 40분",
-   "age": "만 14세 이상",
-   "agemin": 14,
-   "cast": "김해솔, 백승연, 이상훈, 이연실, 유지원, 신유승, 심안나",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305824_202611090314219550.png"
-   ],
-   "src": "kopis",
-   "seats": 110,
-   "addr": "서울특별시 종로구 대학로8길 7 (동숭동)"
   },
   {
    "id": "kopis-pf305817",
@@ -7278,72 +6858,6 @@
    "addr": "서울특별시 중구 세종대로19길 16 (정동)"
   },
   {
-   "id": "kopis-pf306826",
-   "t": "혜화동1번지 동인 페스티벌, 지역 대축제: 푸른 눈의 고고학자는 왜 연극실험실 혜화동1번지 변기 위에 앉아 있는가?",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "연극실험실 혜화동1번지",
-   "s": "2026-12-07",
-   "e": "2026-12-13",
-   "fee": 25000,
-   "note": "전석 25,000원",
-   "tags": [
-    "대학로",
-    "데이트",
-    "아이",
-    "영감",
-    "축제",
-    "친구"
-   ],
-   "d": "연극 · 연극실험실 혜화동1번지",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306826_261118_141328.jpg",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://playticket.co.kr/nav/detail.html?idx=4800",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306826",
-   "time": "월요일 ~ 금요일(20:00), 토요일 ~ 일요일(16:00)",
-   "runtime": "1시간 10분",
-   "age": "전체 관람가",
-   "agemin": 0,
-   "cast": "박현, 조예은",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306826_202611180213288990.jpeg"
-   ],
-   "src": "kopis",
-   "seats": 70,
-   "addr": "서울특별시 종로구 창경궁로35길 7 (혜화동)"
-  },
-  {
-   "id": "kopis-pf305949",
-   "t": "고통 2부작, 넉손이 X 살인의 밤",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "서울연극창작센터 (서울씨어터 101 (1F) )",
-   "s": "2026-12-08",
-   "e": "2026-12-13",
-   "fee": 40000,
-   "note": "전석 40,000원",
-   "tags": [
-    "데이트",
-    "영감",
-    "친구"
-   ],
-   "d": "연극 · 서울연극창작센터 (서울씨어터 101 (1F) )",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305949_261110_124200.gif",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016121",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF305949",
-   "time": "화요일 ~ 금요일(19:30), 토요일 ~ 일요일(15:00)",
-   "runtime": "1시간 35분",
-   "age": "만 13세 이상",
-   "agemin": 13,
-   "cast": "공아름, 김민형, 김예진, 박지영, 백혜리, 윤동성, 이유진",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305949_202611101242003080.png"
-   ],
-   "src": "kopis",
-   "addr": "서울특별시 성북구 성북로 8 (동소문동1가)"
-  },
-  {
    "id": "kopis-pf304015",
    "t": "귀여운 올렌카",
    "cat": "theater",
@@ -7408,39 +6922,6 @@
    "addr": "서울특별시 중구 동호로30길 30 (장충동2가)"
   },
   {
-   "id": "kopis-pf306720",
-   "t": "사랑의온도 [대학로]",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "코델아트홀",
-   "s": "2026-12-08",
-   "e": "2026-12-13",
-   "fee": 40000,
-   "note": "전석 40,000원",
-   "tags": [
-    "대학로",
-    "데이트",
-    "영감",
-    "친구"
-   ],
-   "d": "연극 · 코델아트홀",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306720_261117_143710.png",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://booking.naver.com/booking/12/bizes/1768239",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306720",
-   "time": "화요일 ~ 목요일(19:30), 금요일(17:00,19:30), 토요일 ~ 일요일(15:00,18:00)",
-   "runtime": "1시간 30분",
-   "age": "만 13세 이상",
-   "agemin": 13,
-   "cast": "전승현, 심지환, 배민수, 김유진, 김민지, 심예리, 김재호",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306720_202611170237107190.jpg"
-   ],
-   "src": "kopis",
-   "seats": 120,
-   "addr": "서울특별시 종로구 동숭길 78 (동숭동) 지하1층"
-  },
-  {
    "id": "kopis-pf304551",
    "t": "짧은대본",
    "cat": "theater",
@@ -7474,40 +6955,6 @@
    "src": "kopis",
    "seats": 200,
    "addr": "서울특별시 종로구 성균관로 87 (명륜1가)"
-  },
-  {
-   "id": "kopis-pf307855",
-   "t": "파온 [대학로]",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "제이원 씨어터 (구. 서완소극장, 구. 씨어터고리)",
-   "s": "2026-12-08",
-   "e": "2026-12-13",
-   "fee": 30000,
-   "note": "전석 30,000원",
-   "tags": [
-    "대학로",
-    "데이트",
-    "영감",
-    "친구"
-   ],
-   "d": "연극 · 제이원 씨어터 (구. 서완소극장, 구. 씨어터고리)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307855_261130_170849.png",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://booking.naver.com/booking/12/bizes/1786610",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307855",
-   "time": "화요일 ~ 금요일(19:30), 토요일(15:00,18:00), 일요일(15:00)",
-   "runtime": "1시간 30분",
-   "age": "19세 이상",
-   "agemin": 19,
-   "cast": "정이호",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307855_202611300508492651.png",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307855_202611300508492230.png"
-   ],
-   "src": "kopis",
-   "seats": 98,
-   "addr": "서울특별시 종로구 창경궁로34길 18-12"
   },
   {
    "id": "kopis-pf305019",
@@ -7544,38 +6991,6 @@
    "addr": "서울특별시 종로구 대학로8길 25 (동숭동)"
   },
   {
-   "id": "kopis-pf306926",
-   "t": "결혼",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "보광극장",
-   "s": "2026-12-09",
-   "e": "2026-12-13",
-   "fee": 35000,
-   "note": "전석 35,000원",
-   "tags": [
-    "데이트",
-    "영감",
-    "친구"
-   ],
-   "d": "연극 · 보광극장",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306926_261119_102702.gif",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015918",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306926",
-   "time": "수요일 ~ 금요일(19:30), 토요일(15:00,19:00), 일요일(15:00)",
-   "runtime": "1시간 30분",
-   "age": "만 13세 이상",
-   "agemin": 13,
-   "cast": "김보서, 박나리, 임선아, 고지혁, 김창민, 이건희, 이태욱",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306926_202611191027026840.jpg"
-   ],
-   "src": "kopis",
-   "seats": 30,
-   "addr": "서울특별시 용산구 장문로19길 4 (보광동)"
-  },
-  {
    "id": "kopis-pf304403",
    "t": "미안해 아빠 [대학로]",
    "cat": "theater",
@@ -7608,40 +7023,6 @@
    "src": "kopis",
    "seats": 212,
    "addr": "서울특별시 종로구 대학로10길 26(동숭동)"
-  },
-  {
-   "id": "kopis-pf307037",
-   "t": "바람",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "미래아트홀",
-   "s": "2026-12-09",
-   "e": "2026-12-13",
-   "fee": 30000,
-   "note": "전석 30,000원",
-   "tags": [
-    "대학로",
-    "데이트",
-    "아이",
-    "영감",
-    "친구"
-   ],
-   "d": "연극 · 미래아트홀",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307037_261120_104513.gif",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016641",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307037",
-   "time": "수요일 ~ 금요일(19:00), 토요일(15:00,19:00), 일요일(15:00)",
-   "runtime": "1시간 10분",
-   "age": "전체 관람가",
-   "agemin": 0,
-   "cast": "유진리, 한민아, 이한범, 황순영",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307037_202611201045136070.jpg"
-   ],
-   "src": "kopis",
-   "seats": 70,
-   "addr": "서울특별시 종로구 창경궁로35길 26 (혜화동)"
   },
   {
    "id": "kopis-pf308190",
@@ -7714,106 +7095,6 @@
    "addr": "서울특별시 종로구 성균관로3길 23 (명륜3가)"
   },
   {
-   "id": "kopis-pf306963",
-   "t": "제2회 N뮤즈페스티벌, 오늘도 빨간 불",
-   "cat": "musical",
-   "region": "서울",
-   "venue": "나인진홀 (구.청년극장) (나인진홀 3관(5F))",
-   "s": "2026-12-09",
-   "e": "2026-12-13",
-   "fee": 40000,
-   "note": "전석 40,000원",
-   "tags": [
-    "대학로",
-    "데이트",
-    "창작",
-    "축제",
-    "친구",
-    "활기"
-   ],
-   "d": "뮤지컬 · 나인진홀 (구.청년극장) (나인진홀 3관(5F))",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306963_261119_132342.gif",
-   "art": "img/daegu-musical.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016688",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306963",
-   "time": "수요일 ~ 금요일(19:30), 토요일(15:00,18:00), 일요일(15:00)",
-   "runtime": "1시간 20분",
-   "age": "12세 이상",
-   "agemin": 12,
-   "cast": "김근하, 김리, 정지영, 배하임, 이수연, 장수정, 성정문",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306963_202611190123422360.jpg"
-   ],
-   "src": "kopis",
-   "addr": "서울특별시 종로구 동숭길 47 (동숭동)"
-  },
-  {
-   "id": "kopis-pf306504",
-   "t": "제3회 심야N연극제, 수업",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "나인진홀 (구.청년극장) (나인진홀 1관)",
-   "s": "2026-12-09",
-   "e": "2026-12-13",
-   "fee": 30000,
-   "note": "전석 30,000원",
-   "tags": [
-    "대학로",
-    "데이트",
-    "영감",
-    "축제",
-    "친구"
-   ],
-   "d": "연극 · 나인진홀 (구.청년극장) (나인진홀 1관)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306504_261116_135033.gif",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://booking.naver.com/booking/12/bizes/1697001",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306504",
-   "time": "수요일 ~ 금요일(20:10), 토요일 ~ 일요일(20:10)",
-   "runtime": "1시간 40분",
-   "age": "만 14세 이상",
-   "agemin": 14,
-   "cast": "정승우, 강아름, 허혁, 원덕희",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306504_202611160150335270.jpg"
-   ],
-   "src": "kopis",
-   "seats": 94,
-   "addr": "서울특별시 종로구 동숭길 47 (동숭동)"
-  },
-  {
-   "id": "kopis-pf307691",
-   "t": "한여름밤의 꿈 [부산]",
-   "cat": "theater",
-   "region": "부산",
-   "venue": "에저또소극장 [부산]",
-   "s": "2026-12-09",
-   "e": "2026-12-13",
-   "fee": 35000,
-   "note": "전석 35,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "영감",
-    "친구"
-   ],
-   "d": "연극 · 에저또소극장 [부산]",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307691_261127_144851.gif",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016983",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307691",
-   "time": "수요일 ~ 금요일(20:00), 토요일 ~ 일요일(15:00)",
-   "runtime": "1시간 40분",
-   "age": "만 7세 이상",
-   "agemin": 7,
-   "cast": "이지훈, 김지연, 최재민, 하다현, 강규민, 김지운, 이시온",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307691_202611270248516470.jpg"
-   ],
-   "src": "kopis",
-   "addr": "부산광역시 남구 수영로293번길 42 (대연동)"
-  },
-  {
    "id": "kopis-pf306702",
    "t": "NOT, I",
    "cat": "theater",
@@ -7844,42 +7125,6 @@
    "src": "kopis",
    "seats": 128,
    "addr": "서울특별시 용산구 독서당로 111 (한남동)"
-  },
-  {
-   "id": "kopis-pf308059",
-   "t": "R & J씨어터 낭독극 페스티벌, 여음싸롱",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "R&J씨어터(구. 연진아트홀)",
-   "s": "2026-12-10",
-   "e": "2026-12-13",
-   "fee": 15000,
-   "note": "전석 15,000원",
-   "tags": [
-    "낭독",
-    "대학로",
-    "데이트",
-    "아이",
-    "영감",
-    "축제",
-    "친구"
-   ],
-   "d": "연극 · R&J씨어터(구. 연진아트홀)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308059_261203_100524.gif",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016707",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308059",
-   "time": "목요일 ~ 금요일(19:30), 토요일(14:00,18:00), 일요일(13:00)",
-   "runtime": "50분",
-   "age": "만 7세 이상",
-   "agemin": 7,
-   "cast": "전동근, 최 현",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308059_202612031007074420.jpg"
-   ],
-   "src": "kopis",
-   "seats": 127,
-   "addr": "서울특별시 종로구 낙산길 14 (동숭동)"
   },
   {
    "id": "kopis-pf305091",
@@ -7946,100 +7191,38 @@
    "addr": "서울특별시 종로구 창경궁로 253-7 (명륜2가)"
   },
   {
-   "id": "kopis-pf306581",
-   "t": "그리고, 마침표.",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "공간 서론",
-   "s": "2026-12-10",
-   "e": "2026-12-13",
-   "fee": 30000,
-   "note": "전석 30,000원",
-   "tags": [
-    "데이트",
-    "영감",
-    "친구"
-   ],
-   "d": "연극 · 공간 서론",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306581_261116_162106.gif",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016439",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306581",
-   "time": "목요일 ~ 금요일(19:00), 토요일(15:00,19:00), 일요일(17:00)",
-   "runtime": "1시간 30분",
-   "age": "만 12세 이상",
-   "agemin": 12,
-   "cast": "김우진, 김서경, 좌보배, 김수형, 이태욱",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306581_202611160421069410.jpg"
-   ],
-   "src": "kopis",
-   "seats": 50,
-   "addr": "서울특별시 성북구 동소문로 24 (동소문동2가)"
-  },
-  {
-   "id": "kopis-pf307790",
-   "t": "대리인",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "피카소소극장 (1관)",
-   "s": "2026-12-10",
-   "e": "2026-12-13",
-   "fee": 30000,
-   "note": "전석 30,000원",
-   "tags": [
-    "대학로",
-    "데이트",
-    "영감",
-    "친구"
-   ],
-   "d": "연극 · 피카소소극장 (1관)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307790_261130_142241.gif",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016987",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307790",
-   "time": "목요일(19:00), 금요일(15:00,19:00), 토요일 ~ 일요일(15:00,19:00)",
-   "runtime": "1시간 30분",
-   "age": "8세 이상",
-   "agemin": 8,
-   "cast": "김유경, 서민성, 임노아, 임지섭, 정시온, 최은영",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307790_202611300222417460.jpg"
-   ],
-   "src": "kopis",
-   "seats": 85,
-   "addr": "서울특별시 종로구 대학로11길 38-11 (명륜4가)"
-  },
-  {
-   "id": "kopis-pf308195",
-   "t": "대진대학교 연기예술학과, 다 내 아이들",
-   "cat": "theater",
+   "id": "kopis-pf308913",
+   "t": "뚝딱하니 어흥! [성남]",
+   "cat": "kids",
    "region": "경기",
-   "venue": "대진대학교 (예술관 소극장)",
+   "venue": "티엘아이 아트센터",
    "s": "2026-12-10",
-   "e": "2026-12-13",
-   "fee": 0,
+   "e": "2026-12-16",
+   "fee": 30000,
+   "note": "전석 30,000원",
    "tags": [
+    "가족",
     "데이트",
-    "영감",
-    "친구"
+    "아이",
+    "창작",
+    "친구",
+    "활기"
    ],
-   "d": "연극 · 대진대학교 (예술관 소극장)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308195_261204_130302.jpg",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://playticket.co.kr/nav/detail.html?idx=4830",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308195",
-   "time": "목요일 ~ 금요일(19:30), 토요일 ~ 일요일(13:00,18:00)",
-   "runtime": "2시간 45분",
-   "age": "만 15세 이상",
-   "agemin": 15,
-   "cast": "문선기, 임형록, 최해람, 조혜나, 김상규, 이근일, 이지민",
+   "d": "뮤지컬 · 티엘아이 아트센터",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308913_261214_151924.jpg",
+   "art": "img/gwangju-mime.webp",
+   "url": "https://booking.naver.com/booking/12/bizes/573933",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308913",
+   "time": "수요일 ~ 금요일(10:30)",
+   "runtime": "1시간",
+   "age": "24개월 이상",
+   "agemin": 2,
    "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308195_202612040103028040.jpg"
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308913_202612140319245040.jpg"
    ],
    "src": "kopis",
-   "seats": 50,
-   "addr": "경기도 포천시 호국로 1007 (선단동)"
+   "seats": 244,
+   "addr": "경기도 성남시 중원구 양현로405번길 12"
   },
   {
    "id": "kopis-pf307918",
@@ -8075,37 +7258,6 @@
    "addr": "서울특별시 종로구 이화장길 46 (이화동)"
   },
   {
-   "id": "kopis-pf307557",
-   "t": "바냐",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "성미산마을극장 향",
-   "s": "2026-12-10",
-   "e": "2026-12-13",
-   "fee": 30000,
-   "note": "전석 30,000원",
-   "tags": [
-    "데이트",
-    "영감",
-    "친구"
-   ],
-   "d": "연극 · 성미산마을극장 향",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307557_261126_144736.gif",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016709",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307557",
-   "time": "목요일 ~ 금요일(20:00), 토요일(15:00,19:00), 일요일(14:00,18:00)",
-   "runtime": "1시간 50분",
-   "age": "만 15세 이상",
-   "agemin": 15,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307557_202611260247362460.jpg"
-   ],
-   "src": "kopis",
-   "seats": 101,
-   "addr": "서울특별시 마포구 월드컵로26길 39 (성산동)"
-  },
-  {
    "id": "kopis-pf307571",
    "t": "블랙 래빗: 검은 토끼의 용감한 여행",
    "cat": "kids",
@@ -8136,105 +7288,6 @@
    "src": "kopis",
    "seats": 120,
    "addr": "전남광주통합특별시 동구 문화전당로 38 (광산동)"
-  },
-  {
-   "id": "kopis-pf307340",
-   "t": "조각조각 땃따따 쇼!",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "극장 동국",
-   "s": "2026-12-10",
-   "e": "2026-12-13",
-   "fee": 25000,
-   "note": "전석 25,000원",
-   "tags": [
-    "대학로",
-    "데이트",
-    "영감",
-    "친구"
-   ],
-   "d": "연극 · 극장 동국",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307340_261124_132517.png",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://playticket.co.kr/nav/detail.html?idx=4812",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307340",
-   "time": "목요일 ~ 금요일(20:00), 토요일 ~ 일요일(15:00,19:00)",
-   "runtime": "1시간 15분",
-   "age": "만 19세 이상",
-   "agemin": 19,
-   "cast": "이선, 이윤",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307340_202611240125176510.jpeg"
-   ],
-   "src": "kopis",
-   "seats": 82,
-   "addr": "서울특별시 종로구 창경궁로 259"
-  },
-  {
-   "id": "kopis-pf307234",
-   "t": "황금세계",
-   "cat": "musical",
-   "region": "서울",
-   "venue": "강서아트리움 (아리홀)",
-   "s": "2026-12-10",
-   "e": "2026-12-13",
-   "fee": 20000,
-   "note": "전석 20,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "창작",
-    "친구",
-    "활기"
-   ],
-   "d": "뮤지컬 · 강서아트리움 (아리홀)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307234_261123_151734.gif",
-   "art": "img/daegu-musical.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016839",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307234",
-   "time": "목요일 ~ 금요일(19:30), 토요일(14:00,17:00), 일요일(15:00)",
-   "runtime": "1시간 40분",
-   "age": "만 7세 이상",
-   "agemin": 7,
-   "cast": "백진우, 조미선, 김유나, 양동주, 권성민, 고민재, 이평",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307234_202611230317343460.jpg"
-   ],
-   "src": "kopis",
-   "seats": 215,
-   "addr": "서울특별시 강서구 가로공원로 195 (화곡동)"
-  },
-  {
-   "id": "kopis-pf304665",
-   "t": "PEPPERTONES CONCERT: OVERDRIVE [서울]",
-   "cat": "music",
-   "region": "서울",
-   "venue": "블루스퀘어 (우리WON뱅킹홀(구. SOL트래블홀) )",
-   "s": "2026-12-11",
-   "e": "2026-12-13",
-   "fee": 132000,
-   "note": "전석 132,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "친구",
-    "활기"
-   ],
-   "d": "대중음악 · 블루스퀘어 (우리WON뱅킹홀(구. SOL트래블홀) )",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304665_261028_113339.gif",
-   "art": "img/hongdae-indie.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015370",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF304665",
-   "time": "금요일(19:30), 토요일(18:00), 일요일(17:00)",
-   "runtime": "2시간",
-   "age": "만 7세 이상",
-   "agemin": 7,
-   "cast": "신재평, 이장원",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304665_202610281133397130.png"
-   ],
-   "src": "kopis",
-   "addr": "서울특별시 용산구 이태원로 294 (한남동)"
   },
   {
    "id": "kopis-pf306732",
@@ -8268,140 +7321,6 @@
    "src": "kopis",
    "seats": 151,
    "addr": "서울특별시 종로구 대학로8가길 105 (동숭동)"
-  },
-  {
-   "id": "kopis-pf304508",
-   "t": "WeSA Festival: UnTamed Sound",
-   "cat": "music",
-   "region": "서울",
-   "venue": "틸라 그라운드",
-   "s": "2026-12-11",
-   "e": "2026-12-13",
-   "fee": 44000,
-   "note": "DAY1 일반 44,000원, DAY1 언더 셀렉티드 49,000원, DAY2 일반 44,000원, DAY…",
-   "tags": [
-    "내한",
-    "데이트",
-    "아이",
-    "축제",
-    "친구",
-    "활기"
-   ],
-   "d": "대중음악 · 틸라 그라운드",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304508_261026_155232.jpg",
-   "art": "img/hongdae-indie.webp",
-   "url": "https://booking.naver.com/booking/5/bizes/1527839",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF304508",
-   "time": "금요일(19:30), 토요일 ~ 일요일(19:00)",
-   "age": "전체 관람가",
-   "agemin": 0,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304508_202610260352323821.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304508_202610260352323760.jpg"
-   ],
-   "src": "kopis",
-   "addr": "서울특별시 마포구 토정로9길 2 (상수동)"
-  },
-  {
-   "id": "kopis-pf308022",
-   "t": "공무도하가 [대구]",
-   "cat": "theater",
-   "region": "대구",
-   "venue": "아트벙커",
-   "s": "2026-12-11",
-   "e": "2026-12-13",
-   "fee": 10000,
-   "note": "전석 10,000원",
-   "tags": [
-    "데이트",
-    "영감",
-    "친구"
-   ],
-   "d": "연극 · 아트벙커",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308022_261202_141506.jpg",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://www.ticketlink.co.kr/product/67407",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308022",
-   "time": "금요일(19:30), 토요일 ~ 일요일(15:00,18:00)",
-   "runtime": "1시간 20분",
-   "age": "만 12세 이상",
-   "agemin": 12,
-   "cast": "김유하, 박나연, 박성한, 박중홍, 윤규현",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308022_202612090416206510.jpg"
-   ],
-   "src": "kopis",
-   "seats": 104,
-   "addr": "대구광역시 남구 현충로 262 (대명동)"
-  },
-  {
-   "id": "kopis-pf306545",
-   "t": "공존: Co-Existence",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "모두예술극장",
-   "s": "2026-12-11",
-   "e": "2026-12-13",
-   "fee": 30000,
-   "note": "전석 30,000원",
-   "tags": [
-    "내한",
-    "아이",
-    "영감"
-   ],
-   "d": "복합 · 모두예술극장",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306545_261116_150225.png",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016471",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306545",
-   "time": "금요일(19:30), 토요일 ~ 일요일(15:00)",
-   "runtime": "1시간 10분",
-   "age": "만 7세 이상",
-   "agemin": 7,
-   "cast": "김현우, 최병철, 니콜라스 브누아 마리아카, 정민우, 홍영훈, 엘리자베스 에몽 스티븐슨, 심규철",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306545_202611160302260830.jpg"
-   ],
-   "src": "kopis",
-   "seats": 259,
-   "addr": "서울특별시 서대문구 충정로 7 (충정로3가)"
-  },
-  {
-   "id": "kopis-pf306283",
-   "t": "기나긴 크리스마스 저녁 [대학로]",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "달밤엔씨어터",
-   "s": "2026-12-11",
-   "e": "2026-12-13",
-   "fee": 20000,
-   "note": "전석 20,000원",
-   "tags": [
-    "대학로",
-    "데이트",
-    "아이",
-    "영감",
-    "친구"
-   ],
-   "d": "연극 · 달밤엔씨어터",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306283_261112_150727.png",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://playticket.co.kr/nav/detail.html?idx=4781",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306283",
-   "time": "금요일(20:00), 토요일(15:00,18:00), 일요일(15:00)",
-   "runtime": "1시간",
-   "age": "전체 관람가",
-   "agemin": 0,
-   "cast": "김영욱, 박성헌, 배예진, 송보라, 신윤재, 양현, 최성현",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306283_202611120307279374.png",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306283_202611120307279163.png",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306283_202611120307279082.png",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306283_202611120307278981.png"
-   ],
-   "src": "kopis",
-   "seats": 109,
-   "addr": "서울특별시 종로구 대학로14길 18-2 (혜화동)"
   },
   {
    "id": "kopis-pf305549",
@@ -8473,42 +7392,6 @@
    "src": "kopis",
    "seats": 212,
    "addr": "서울특별시 광진구 능동로 216 (능동)"
-  },
-  {
-   "id": "kopis-pf307079",
-   "t": "선택할 수 없는 시대",
-   "cat": "musical",
-   "region": "서울",
-   "venue": "다케이씨어터 (구. 창조소극장)",
-   "s": "2026-12-11",
-   "e": "2026-12-13",
-   "fee": 50000,
-   "note": "전석 50,000원",
-   "tags": [
-    "대학로",
-    "데이트",
-    "창작",
-    "친구",
-    "활기"
-   ],
-   "d": "뮤지컬 · 다케이씨어터 (구. 창조소극장)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307079_261120_132724.gif",
-   "art": "img/daegu-musical.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016699",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307079",
-   "time": "금요일(19:30), 토요일(14:00,19:30), 일요일(14:00)",
-   "runtime": "1시간 40분",
-   "age": "12세 이상",
-   "agemin": 12,
-   "cast": "김보연, 김성아, 김영서, 박선우, 서영민, 오정석, 이준",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307079_202611200127501290.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307079_202611200127501491.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307079_202611200127501612.jpg"
-   ],
-   "src": "kopis",
-   "seats": 110,
-   "addr": "서울특별시 종로구 창경궁로 259 (명륜2가)"
   },
   {
    "id": "kopis-pf306583",
@@ -8677,309 +7560,6 @@
    "addr": "서울특별시 서대문구 이화여대길 52 (대현동)"
   },
   {
-   "id": "kopis-pf307488",
-   "t": "3번째 안착한 청소년극 페스티벌, 더 체리",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "마포아트센터 (플레이맥)",
-   "s": "2026-12-12",
-   "e": "2026-12-13",
-   "fee": 10000,
-   "note": "전석 10,000원",
-   "tags": [
-    "데이트",
-    "영감",
-    "축제",
-    "친구"
-   ],
-   "d": "연극 · 마포아트센터 (플레이맥)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307488_261126_102333.gif",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016613",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307488",
-   "time": "토요일(19:00), 일요일(13:00)",
-   "runtime": "1시간 15분",
-   "age": "14세 이상",
-   "agemin": 14,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307488_202611261025123510.png"
-   ],
-   "src": "kopis",
-   "seats": 201,
-   "addr": "서울특별시 마포구 대흥로20길 28 (대흥동)"
-  },
-  {
-   "id": "kopis-pf307505",
-   "t": "3번째 안착한 청소년극 페스티벌, 영원",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "마포아트센터 (스튜디오3)",
-   "s": "2026-12-12",
-   "e": "2026-12-13",
-   "fee": 10000,
-   "note": "전석 10,000원",
-   "tags": [
-    "데이트",
-    "영감",
-    "축제",
-    "친구"
-   ],
-   "d": "연극 · 마포아트센터 (스튜디오3)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307505_261126_111453.gif",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016753",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307505",
-   "time": "토요일(16:00), 일요일(13:00)",
-   "runtime": "1시간 20분",
-   "age": "만 13세 이상",
-   "agemin": 13,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307505_202611261114534724.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307505_202611261114534323.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307505_202611261114533982.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307505_202611261114533701.jpg"
-   ],
-   "src": "kopis",
-   "seats": 120,
-   "addr": "서울특별시 마포구 대흥로20길 28 (대흥동)"
-  },
-  {
-   "id": "kopis-pf307507",
-   "t": "3번째 안착한 청소년극 페스티벌, 오늘의 살인",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "마포아트센터 (갤러리맥)",
-   "s": "2026-12-12",
-   "e": "2026-12-13",
-   "fee": 10000,
-   "note": "전석 10,000원",
-   "tags": [
-    "데이트",
-    "영감",
-    "축제",
-    "친구"
-   ],
-   "d": "연극 · 마포아트센터 (갤러리맥)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307507_261126_112033.jpg",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016651",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307507",
-   "time": "토요일(16:00), 일요일(13:00)",
-   "runtime": "55분",
-   "age": "만 13세 이상",
-   "agemin": 13,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307507_202611261120340604.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307507_202611261120340433.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307507_202611261120340192.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307507_202611261120340001.jpg"
-   ],
-   "src": "kopis",
-   "addr": "서울특별시 마포구 대흥로20길 28 (대흥동)"
-  },
-  {
-   "id": "kopis-pf307508",
-   "t": "3번째 안착한 청소년극 페스티벌, 패브릭 커버 토마토 포켓 노트",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "마포아트센터 (갤러리맥)",
-   "s": "2026-12-12",
-   "e": "2026-12-13",
-   "fee": 10000,
-   "note": "전석 10,000원",
-   "tags": [
-    "데이트",
-    "영감",
-    "축제",
-    "친구"
-   ],
-   "d": "연극 · 마포아트센터 (갤러리맥)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307508_261126_112330.gif",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016652",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307508",
-   "time": "토요일(19:00), 일요일(16:00)",
-   "runtime": "1시간 20분",
-   "age": "만 13세 이상",
-   "agemin": 13,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307508_202611261123307974.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307508_202611261123307793.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307508_202611261123307602.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307508_202611261123307341.jpg"
-   ],
-   "src": "kopis",
-   "addr": "서울특별시 마포구 대흥로20길 28 (대흥동)"
-  },
-  {
-   "id": "kopis-pf307509",
-   "t": "3번째 안착한 청소년극 페스티벌, 홈릿 Homelet",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "마포아트센터 (플레이맥)",
-   "s": "2026-12-12",
-   "e": "2026-12-13",
-   "fee": 10000,
-   "note": "전석 10,000원",
-   "tags": [
-    "데이트",
-    "영감",
-    "축제",
-    "친구"
-   ],
-   "d": "연극 · 마포아트센터 (플레이맥)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307509_261126_112648.gif",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016614",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307509",
-   "time": "토요일(13:00), 일요일(16:00)",
-   "runtime": "1시간 10분",
-   "age": "만 13세 이상",
-   "agemin": 13,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307509_202611261126486913.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307509_202611261126486492.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307509_202611261126486291.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307509_202611261126486060.jpg"
-   ],
-   "src": "kopis",
-   "seats": 201,
-   "addr": "서울특별시 마포구 대흥로20길 28 (대흥동)"
-  },
-  {
-   "id": "kopis-pf306186",
-   "t": "JOVYNN: BACK IN SEOUL",
-   "cat": "music",
-   "region": "서울",
-   "venue": "CLUB PLUS82(+82)",
-   "s": "2026-12-12",
-   "e": "2026-12-13",
-   "fee": 28000,
-   "note": "얼리버드 티켓 28,000원",
-   "tags": [
-    "내한",
-    "데이트",
-    "친구",
-    "활기"
-   ],
-   "d": "대중음악 · CLUB PLUS82(+82)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306186_261112_103130.gif",
-   "art": "img/hongdae-indie.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016305",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306186",
-   "time": "토요일(22:00)",
-   "runtime": "6시간",
-   "age": "만 19세 이상",
-   "agemin": 19,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306186_202611121031309910.jpg"
-   ],
-   "src": "kopis",
-   "seats": 50,
-   "addr": "서울특별시 강남구 도산대로 539 (청담동)"
-  },
-  {
-   "id": "kopis-pf306009",
-   "t": "공연단체ON 4번째 프로젝트, 이솝이야기",
-   "cat": "musical",
-   "region": "서울",
-   "venue": "북촌창우극장",
-   "s": "2026-12-12",
-   "e": "2026-12-13",
-   "fee": 30000,
-   "note": "전석 30,000원",
-   "tags": [
-    "데이트",
-    "창작",
-    "친구",
-    "활기"
-   ],
-   "d": "뮤지컬 · 북촌창우극장",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306009_261110_152433.gif",
-   "art": "img/daegu-musical.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016145",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306009",
-   "time": "토요일 ~ 일요일(14:00,18:00)",
-   "runtime": "1시간 40분",
-   "age": "만 12세 이상",
-   "agemin": 12,
-   "cast": "이종선, 길우혁, 김다예, 박연주, 홍성민, 박성빈, 이지은",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306009_202611100324335500.jpg"
-   ],
-   "src": "kopis",
-   "seats": 100,
-   "addr": "서울특별시 종로구 창덕궁길 29-6 (원서동)"
-  },
-  {
-   "id": "kopis-pf307897",
-   "t": "그림책 ON STAGE, 슈라큘라",
-   "cat": "kids",
-   "region": "서울",
-   "venue": "북극곰소극장",
-   "s": "2026-12-12",
-   "e": "2026-12-13",
-   "fee": 18900,
-   "note": "전석 18,900원",
-   "tags": [
-    "가족",
-    "대학로",
-    "데이트",
-    "아이",
-    "영감",
-    "친구"
-   ],
-   "d": "연극 · 북극곰소극장",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307897_261201_111829.gif",
-   "art": "img/gwangju-mime.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017164",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307897",
-   "time": "토요일 ~ 일요일(14:00)",
-   "runtime": "40분",
-   "age": "만 5세 이상",
-   "agemin": 5,
-   "cast": "박연철",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307897_202612011118298370.jpg"
-   ],
-   "src": "kopis",
-   "seats": 50,
-   "addr": "서울특별시 종로구 이화장1길 24 (이화동)"
-  },
-  {
-   "id": "kopis-pf307246",
-   "t": "극단 노뜰 교실그림책극장, 망태 할아버지가 온다 [원주]",
-   "cat": "kids",
-   "region": "강원",
-   "venue": "후용공연예술센터 (교실극장)",
-   "s": "2026-12-12",
-   "e": "2026-12-13",
-   "fee": 15000,
-   "note": "전석 15,000원",
-   "tags": [
-    "가족",
-    "데이트",
-    "아이",
-    "영감",
-    "친구"
-   ],
-   "d": "연극 · 후용공연예술센터 (교실극장)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307246_261123_154245.gif",
-   "art": "img/gwangju-mime.webp",
-   "url": "https://booking.naver.com/booking/12/bizes/1473394",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307246",
-   "time": "토요일 ~ 일요일(11:00,14:00)",
-   "runtime": "50분",
-   "age": "전체 관람가",
-   "agemin": 0,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307246_202611230342453240.jpg"
-   ],
-   "src": "kopis",
-   "seats": 120,
-   "addr": "강원도 원주시 문막읍 비야동길 11"
-  },
-  {
    "id": "kopis-pf306398",
    "t": "급식왕: 스마트폰이 사라졌다",
    "cat": "kids",
@@ -9050,42 +7630,6 @@
    "addr": "경상북도 구미시 구미대로22길 11 (신평동) 롯데마트 구미점 3층"
   },
   {
-   "id": "kopis-pf307759",
-   "t": "레옹의 이상한 하루 [울산]",
-   "cat": "kids",
-   "region": "울산",
-   "venue": "쇠부리체육센터 (공연장)",
-   "s": "2026-12-12",
-   "e": "2026-12-13",
-   "fee": 7900,
-   "note": "전석 7,900원",
-   "tags": [
-    "가족",
-    "마술",
-    "아이",
-    "활기"
-   ],
-   "d": "서커스/마술 · 쇠부리체육센터 (공연장)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307759_261130_131504.jpg",
-   "art": "img/gwangju-mime.webp",
-   "url": "https://ticket.yes24.com/Perf/61317",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307759",
-   "time": "토요일 ~ 일요일(11:00,14:00)",
-   "runtime": "1시간 20분",
-   "age": "4세 이상",
-   "agemin": 4,
-   "cast": "이반디, 김서연, 김효정, 정여진, 김호성",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307759_202611300115047483.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307759_202611300115047362.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307759_202611300115047281.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307759_202611300115047080.jpg"
-   ],
-   "src": "kopis",
-   "seats": 233,
-   "addr": "울산광역시 북구 천곡남로 86 (천곡동)"
-  },
-  {
    "id": "kopis-pf306251",
    "t": "멸망의 로맨스",
    "cat": "theater",
@@ -9148,37 +7692,6 @@
    ],
    "src": "kopis",
    "addr": "서울특별시 송파구 송이로32길 19 (문정동)"
-  },
-  {
-   "id": "kopis-pf308064",
-   "t": "바디즈, 죽음",
-   "cat": "theater",
-   "region": "경기",
-   "venue": "열혈스튜디오",
-   "s": "2026-12-12",
-   "e": "2026-12-13",
-   "fee": 8000,
-   "note": "전석 8,000원",
-   "tags": [
-    "데이트",
-    "영감",
-    "친구"
-   ],
-   "d": "연극 · 열혈스튜디오",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308064_261203_102121.png",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://booking.naver.com/booking/5/bizes/1785998",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308064",
-   "time": "토요일 ~ 일요일(18:00)",
-   "runtime": "1시간 15분",
-   "age": "18세 이상",
-   "agemin": 18,
-   "cast": "김수환, 한혜민, 임호경, 지웅, 송지우, 우선영, 정진",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308064_202612031021217940.png"
-   ],
-   "src": "kopis",
-   "addr": "경기도 양주시 광사로 131-131 (광사동)"
   },
   {
    "id": "kopis-pf307681",
@@ -9247,6 +7760,40 @@
    "addr": "인천광역시 계양구 방축로 21(방축동 108-1) 인천어린이과학관"
   },
   {
+   "id": "kopis-pf308321",
+   "t": "산타의 웃음 선물 [의정부]",
+   "cat": "kids",
+   "region": "경기",
+   "venue": "우리소극장 [의정부]",
+   "s": "2026-12-12",
+   "e": "2026-12-27",
+   "fee": 20000,
+   "note": "전석 20,000원",
+   "tags": [
+    "가족",
+    "데이트",
+    "아이",
+    "영감",
+    "친구"
+   ],
+   "d": "[공연소개] 이리저리~ 왔다갔다~ 정신없이 바쁜 산타가 하나 남은 선물을 주고 가야 겨울 나라로 갈 수 있는데 누구에게 선물을 안 줬는지 헛갈리다 덩달이 집에 다시 들어온다. 눈이 잘 안보이는 산타 할아버지는 집안 곳곳의 물건으로 재미있고 어이없는 일을 당하고 만다. 시끄러운 소음때문…",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308321_261207_132541.jpg",
+   "art": "img/gwangju-mime.webp",
+   "url": "https://booking.naver.com/booking/12/bizes/1789852",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308321",
+   "time": "토요일(11:00,14:00), 일요일(12:00,15:00), HOL(11:00,13:30,15:30)",
+   "runtime": "50분",
+   "age": "전체 관람가",
+   "agemin": 0,
+   "cast": "박용우",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308321_202612070125417440.jpg"
+   ],
+   "src": "kopis",
+   "seats": 50,
+   "addr": "경기도 의정부시 용민로 483 (민락동)"
+  },
+  {
    "id": "kopis-pf306533",
    "t": "산타의 크리스마스 [김포]",
    "cat": "kids",
@@ -9279,39 +7826,6 @@
    "src": "kopis",
    "seats": 110,
    "addr": "경기도 김포시 양촌읍 석모로 103 (석모리)"
-  },
-  {
-   "id": "kopis-pf301594",
-   "t": "산타클로스와 브레멘음악대 [부산]",
-   "cat": "kids",
-   "region": "부산",
-   "venue": "신세계 문화홀 [센텀시티]",
-   "s": "2026-12-12",
-   "e": "2026-12-13",
-   "fee": 40000,
-   "note": "전석 40,000원",
-   "tags": [
-    "가족",
-    "데이트",
-    "아이",
-    "창작",
-    "친구",
-    "활기"
-   ],
-   "d": "뮤지컬 · 신세계 문화홀 [센텀시티]",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF301594_260922_145042.jpg",
-   "art": "img/gwangju-mime.webp",
-   "url": "https://booking.naver.com/booking/12/bizes/1742193",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF301594",
-   "time": "토요일 ~ 일요일(11:00,14:00,16:00)",
-   "runtime": "55분",
-   "age": "24개월 이상",
-   "agemin": 2,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF301594_202609220250423070.jpg"
-   ],
-   "src": "kopis",
-   "addr": "부산광역시 해운대구 센텀남대로 35 (우동)"
   },
   {
    "id": "kopis-pf307218",
@@ -9381,40 +7895,6 @@
    "src": "kopis",
    "seats": 200,
    "addr": "경기도 광명시 하안로288번길 15 (하안동)"
-  },
-  {
-   "id": "kopis-pf303894",
-   "t": "스크루지의 크리스마스 캐롤 [서울 강북]",
-   "cat": "kids",
-   "region": "서울",
-   "venue": "꿈의숲아트센터 (퍼포먼스홀)",
-   "s": "2026-12-12",
-   "e": "2026-12-13",
-   "fee": 40000,
-   "note": "전석 40,000원",
-   "tags": [
-    "가족",
-    "데이트",
-    "아이",
-    "창작",
-    "친구",
-    "활기"
-   ],
-   "d": "뮤지컬 · 꿈의숲아트센터 (퍼포먼스홀)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303894_261020_135330.gif",
-   "art": "img/gwangju-mime.webp",
-   "url": "https://booking.naver.com/booking/12/bizes/1756018",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF303894",
-   "time": "토요일 ~ 일요일(11:00,14:00,16:30)",
-   "runtime": "55분",
-   "age": "24개월 이상",
-   "agemin": 2,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF303894_202610200153306580.jpg"
-   ],
-   "src": "kopis",
-   "seats": 283,
-   "addr": "서울특별시 강북구 월계로 173 (번동)"
   },
   {
    "id": "kopis-pf305850",
@@ -9515,140 +7995,6 @@
    "addr": "인천광역시 서해구 가석로 30 (가좌동)"
   },
   {
-   "id": "kopis-pf307417",
-   "t": "이름이 많은 개 [화성]",
-   "cat": "kids",
-   "region": "경기",
-   "venue": "화성시어린이문화센터 아이누리극장",
-   "s": "2026-12-12",
-   "e": "2026-12-13",
-   "fee": 10000,
-   "note": "전석 10,000원",
-   "tags": [
-    "가족",
-    "데이트",
-    "아이",
-    "영감",
-    "친구"
-   ],
-   "d": "[공연소개] “내 이름이 뭐냐고? 글쎄, 이름이 좀 많아!” 서해 바다의 어느 작은 섬마을. 이곳에는 조금 특별한 개가 살고 있습니다. 누군가는 배추라고 부르고, 누군가는 번개, 또 누군가는 뽀꼬라고 부르지요. 이름도 다르고, 이름을 부르는 사람도 다른데, 모두 같은 개라고요? 도대체…",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307417_261125_130231.jpg",
-   "art": "img/gwangju-mime.webp",
-   "url": "https://booking.naver.com/booking/12/bizes/1758205",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307417",
-   "time": "토요일 ~ 일요일(13:00)",
-   "runtime": "1시간",
-   "age": "만 3세 이상",
-   "agemin": 3,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307417_202611250102317580.jpg"
-   ],
-   "src": "kopis",
-   "seats": 224,
-   "addr": "경기도 화성시 봉담읍 동화길 146"
-  },
-  {
-   "id": "kopis-pf305806",
-   "t": "작은겨울아동극 축제: 여우야, 누이야 [춘천]",
-   "cat": "kids",
-   "region": "강원",
-   "venue": "소극장 여우",
-   "s": "2026-12-12",
-   "e": "2026-12-13",
-   "fee": 15000,
-   "note": "전석 15,000원",
-   "tags": [
-    "가족",
-    "데이트",
-    "아이",
-    "영감",
-    "축제",
-    "친구"
-   ],
-   "d": "연극 · 소극장 여우",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305806_261109_144231.gif",
-   "art": "img/gwangju-mime.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014013",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF305806",
-   "time": "토요일(11:00,14:00), 일요일(11:00)",
-   "runtime": "45분",
-   "age": "만 8세 이상",
-   "agemin": 8,
-   "cast": "조혜연, 심상학",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305806_202611090242310540.png"
-   ],
-   "src": "kopis",
-   "seats": 100,
-   "addr": "강원도 춘천시 공지로 121-1 (석사동) 삼원빌딩 지하"
-  },
-  {
-   "id": "kopis-pf306156",
-   "t": "제4회 정: 지페스티벌 살롱극, 생존자",
-   "cat": "theater",
-   "region": "서울",
-   "venue": "인혜야",
-   "s": "2026-12-12",
-   "e": "2026-12-13",
-   "fee": 20000,
-   "note": "전석 20,000원",
-   "tags": [
-    "데이트",
-    "영감",
-    "축제",
-    "친구"
-   ],
-   "d": "연극 · 인혜야",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306156_261111_160530.jpg",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://playticket.co.kr/nav/detail.html?idx=4762",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306156",
-   "time": "토요일 ~ 일요일(17:00)",
-   "runtime": "1시간",
-   "age": "만 13세 이상",
-   "agemin": 13,
-   "cast": "홍유리",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306156_202611110405300322.jpeg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306156_202611110405300291.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306156_202611110405300260.jpg"
-   ],
-   "src": "kopis",
-   "addr": "서울특별시 성북구 동소문로2길 31 (동소문동2가)"
-  },
-  {
-   "id": "kopis-pf306661",
-   "t": "찬민 EP 발매기념 단독공연: 呼吸法 호흡법",
-   "cat": "music",
-   "region": "서울",
-   "venue": "KT&G 상상마당 라이브홀 [마포]",
-   "s": "2026-12-12",
-   "e": "2026-12-13",
-   "fee": 66000,
-   "note": "전석 66,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "친구",
-    "활기"
-   ],
-   "d": "대중음악 · KT&G 상상마당 라이브홀 [마포]",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306661_261117_104256.png",
-   "art": "img/hongdae-indie.webp",
-   "url": "https://ticket.melon.com/performance/index.htm?prodId=214282",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306661",
-   "time": "토요일(18:00), 일요일(17:00)",
-   "runtime": "1시간 50분",
-   "age": "전체 관람가",
-   "agemin": 0,
-   "cast": "박찬민",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306661_202611171042563000.jpg"
-   ],
-   "src": "kopis",
-   "addr": "서울특별시 마포구 어울마당로 65 (서교동)"
-  },
-  {
    "id": "kopis-pf307853",
    "t": "크리스마스 라이즈 [부산]",
    "cat": "theater",
@@ -9685,39 +8031,6 @@
    "addr": "부산광역시 부산진구 서전로37번길 14-1(전포동)"
   },
   {
-   "id": "kopis-pf307450",
-   "t": "하늘바라기 6집 발매 기념 공연: 희망의 순례자들 [대구]",
-   "cat": "music",
-   "region": "대구",
-   "venue": "꿈꾸는씨어터",
-   "s": "2026-12-12",
-   "e": "2026-12-13",
-   "fee": 30000,
-   "note": "전석 30,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "친구",
-    "활기"
-   ],
-   "d": "대중음악 · 꿈꾸는씨어터",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307450_261125_141158.jpg",
-   "art": "img/hongdae-indie.webp",
-   "url": "https://booking.naver.com/booking/5/bizes/1781606",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307450",
-   "time": "토요일(19:00), 일요일(15:00)",
-   "runtime": "2시간",
-   "age": "전체 관람가",
-   "agemin": 0,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307450_202611250211584491.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307450_202611250211584240.jpg"
-   ],
-   "src": "kopis",
-   "seats": 120,
-   "addr": "대구광역시 남구 현충로 148 (대명동)"
-  },
-  {
    "id": "kopis-pf306553",
    "t": "해금아 놀자 [화성]",
    "cat": "kids",
@@ -9749,392 +8062,6 @@
    "src": "kopis",
    "seats": 100,
    "addr": "경기도 화성시 효행로1040번길 14 (진안동)"
-  },
-  {
-   "id": "kopis-pf308007",
-   "t": "EUPHORIC ERROR: The new replicant",
-   "cat": "music",
-   "region": "서울",
-   "venue": "아스트라홀",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 22000,
-   "note": "사전예약 22,000원, 현장판매 25,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "친구",
-    "활기"
-   ],
-   "d": "대중음악 · 아스트라홀",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308007_261202_133041.jpg",
-   "art": "img/hongdae-indie.webp",
-   "url": "https://azito.kr/genba/4619",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308007",
-   "time": "일요일(17:50)",
-   "runtime": "4시간 10분",
-   "age": "전체 관람가",
-   "agemin": 0,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308007_202612020130411010.jpg"
-   ],
-   "src": "kopis",
-   "seats": 150,
-   "addr": "서울특별시 마포구 동교로22길 14 (서교동)"
-  },
-  {
-   "id": "kopis-pf305849",
-   "t": "GMC Chamber Series, 첼리스트 윤설 [부산]",
-   "cat": "classic",
-   "region": "부산",
-   "venue": "F1963 (GMC금난새뮤직센터)",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 20000,
-   "note": "전석 20,000원",
-   "tags": [
-    "데이트",
-    "조용한"
-   ],
-   "d": "[공연소개] 12월 13일 'GMC Chamber Series' 에서는 섬세한 음악성과 탄탄한 연주력을 바탕으로 국내외 독주 및 실내악 등 다양한 무대에서 활발한 연주 활동을 이어가고 있는 첼리스트 윤설의 독주회 무대가 열립니다. 첼리스트 윤설은 베를린 펠릭스 멘델스존 바르톨디 콩쿠르…",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305849_261109_160302.jpg",
-   "art": "img/house-quartet.webp",
-   "url": "https://booking.naver.com/booking/12/bizes/638550",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF305849",
-   "time": "일요일(17:00)",
-   "runtime": "1시간 30분",
-   "age": "만 13세 이상",
-   "agemin": 13,
-   "cast": "윤설, 박영성",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305849_202611090403022520.jpg"
-   ],
-   "src": "kopis",
-   "seats": 120,
-   "addr": "부산광역시 수영구 구락로123번길 20 (망미동)"
-  },
-  {
-   "id": "kopis-pf308041",
-   "t": "HIDDEN TRACKS",
-   "cat": "music",
-   "region": "서울",
-   "venue": "후케즈 (공연장)",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 30000,
-   "note": "사전예약 30,000원, 현장판매 35,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "친구",
-    "활기"
-   ],
-   "d": "[공연소개] HIDDEN TRACKS dear you, press play 그대에게, 재생 버튼을 눌러주세요. 좋아하는 음악을 발견하면 문득 누군가에게 들려주고 싶어질 때가 있습니다. 몇 번이고 돌려 듣던 노래를 카세트테이프에 담아 건네는 마음으로, 후케즈가 애정하는 네 팀의 음악을…",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308041_261202_145458.png",
-   "art": "img/hongdae-indie.webp",
-   "url": "https://booking.naver.com/booking/5/bizes/651415",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308041",
-   "time": "일요일(17:30)",
-   "age": "전체 관람가",
-   "agemin": 0,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308041_202612020254583080.png"
-   ],
-   "src": "kopis",
-   "seats": 30,
-   "addr": "서울특별시 영등포구 경인로 715(문래동2가)"
-  },
-  {
-   "id": "kopis-pf307441",
-   "t": "LIVE AT GFM: Yuki Futami Trio",
-   "cat": "music",
-   "region": "경남",
-   "venue": "음악이주는선물",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 20000,
-   "note": "전석 20,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "재즈",
-    "친구",
-    "피아노",
-    "활기"
-   ],
-   "d": "[공연소개] 일본의 정통 재즈 피아니스트 **유키 후타미(Yuki Futami)**는 오스카 피터슨을 연상시키는 깊은 스윙감과 섬세한 터치로 국내외에서 활동하고 있는 재즈 피아니스트이다. 2017년 첫 내한 이후 꾸준히 한국을 찾으며, 베이시스트 박진교와 드러머 이성구와 함께 오랜 시…",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307441_261125_135427.png",
-   "art": "img/hongdae-indie.webp",
-   "url": "https://booking.naver.com/booking/12/bizes/1623762",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307441",
-   "time": "일요일(17:00)",
-   "runtime": "1시간 20분",
-   "age": "만 5세 이상",
-   "agemin": 5,
-   "cast": "유키 후타미, 박진교, 이성구",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307441_202611250154279950.png"
-   ],
-   "src": "kopis",
-   "addr": "경상남도 김해시 강동로 81 (강동)"
-  },
-  {
-   "id": "kopis-pf303603",
-   "t": "Merry Coucou-mas’ by Madame Coucou",
-   "cat": "kids",
-   "region": "서울",
-   "venue": "푸르지오아트홀",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 30000,
-   "note": "전석 30,000원",
-   "tags": [
-    "가족",
-    "데이트",
-    "아이",
-    "친구",
-    "활기"
-   ],
-   "d": "대중음악 · 푸르지오아트홀",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303603_261207_090000.png",
-   "art": "img/gwangju-mime.webp",
-   "url": "https://ticket.melon.com/performance/index.htm?prodId=214086",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF303603",
-   "time": "일요일(14:00,17:00)",
-   "runtime": "1시간",
-   "age": "24개월 이상",
-   "agemin": 2,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF303603_202612070858328160.png"
-   ],
-   "src": "kopis",
-   "seats": 280,
-   "addr": "서울특별시 중구 을지로 170 (을지로4가)"
-  },
-  {
-   "id": "kopis-pf307146",
-   "t": "ON.NOTE 1st 단독 콘서트: FIRST PAGE",
-   "cat": "music",
-   "region": "서울",
-   "venue": "카야스테이지",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 10000,
-   "note": "VIP석 10,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "친구",
-    "활기"
-   ],
-   "d": "대중음악 · 카야스테이지",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307146_261123_105657.gif",
-   "art": "img/hongdae-indie.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016710",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307146",
-   "time": "일요일(17:00)",
-   "runtime": "1시간",
-   "age": "전체 관람가",
-   "agemin": 0,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307146_202611231056573580.jpg"
-   ],
-   "src": "kopis",
-   "addr": "서울특별시 강남구 논현로34길 11 (도곡동)"
-  },
-  {
-   "id": "kopis-pf308025",
-   "t": "SC BRIGHT 크리스마스 비밀 콘서트: 온가족 콘서트 (12.13)",
-   "cat": "kids",
-   "region": "서울",
-   "venue": "SC BRIGHT HALL",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 30000,
-   "note": "전석 30,000원",
-   "tags": [
-    "가족",
-    "데이트",
-    "아이",
-    "조용한"
-   ],
-   "d": "서양음악(클래식) · SC BRIGHT HALL",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308025_261202_141808.png",
-   "art": "img/gwangju-mime.webp",
-   "url": "https://booking.naver.com/booking/5/bizes/1740644",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308025",
-   "time": "일요일(16:00)",
-   "runtime": "50분",
-   "age": "전체 관람가",
-   "agemin": 0,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308025_202612020218080630.png"
-   ],
-   "src": "kopis",
-   "seats": 30,
-   "addr": "서울특별시 강남구 압구정로34길 11 (신사동)"
-  },
-  {
-   "id": "kopis-pf307392",
-   "t": "TONE STUDIO LIVE, Kangziwon",
-   "cat": "music",
-   "region": "서울",
-   "venue": "톤스튜디오 서울 (A ROOM)",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 55000,
-   "note": "전석 55,000원",
-   "tags": [
-    "데이트",
-    "친구",
-    "활기"
-   ],
-   "d": "대중음악 · 톤스튜디오 서울 (A ROOM)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307392_261125_110344.jpg",
-   "art": "img/hongdae-indie.webp",
-   "url": "https://ticket.melon.com/performance/index.htm?prodId=214328",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307392",
-   "time": "일요일(18:00)",
-   "runtime": "1시간 20분",
-   "age": "8세 이상",
-   "agemin": 8,
-   "cast": "강지원",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307392_202611251103449870.jpg"
-   ],
-   "src": "kopis",
-   "seats": 39,
-   "addr": "서울특별시 마포구 성미산로 64-5 (성산동)"
-  },
-  {
-   "id": "kopis-pf307653",
-   "t": "WINTER TOGETHER",
-   "cat": "music",
-   "region": "서울",
-   "venue": "우무지",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 30000,
-   "note": "스탠딩(예매가) 30,000원, 스탠딩(현매가) 33,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "친구",
-    "활기"
-   ],
-   "d": "대중음악 · 우무지",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307653_261127_121552.jpg",
-   "art": "img/hongdae-indie.webp",
-   "url": "https://ticket.melon.com/performance/index.htm?prodId=214413",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307653",
-   "time": "일요일(19:00)",
-   "runtime": "3시간",
-   "age": "전체 관람가",
-   "agemin": 0,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307653_202611271215521190.jpg"
-   ],
-   "src": "kopis",
-   "seats": 100,
-   "addr": "서울특별시 마포구 독막로8길 7 (합정동)"
-  },
-  {
-   "id": "kopis-pf305094",
-   "t": "YOU ME DREAM CONCERT",
-   "cat": "music",
-   "region": "서울",
-   "venue": "구름아래소극장",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 110000,
-   "note": "전석 110,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "친구",
-    "활기"
-   ],
-   "d": "대중음악 · 구름아래소극장",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305094_261102_142653.gif",
-   "art": "img/hongdae-indie.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015265",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF305094",
-   "time": "일요일(17:00)",
-   "runtime": "2시간",
-   "age": "전체 관람가",
-   "agemin": 0,
-   "cast": "오유미",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305094_202611020226534780.jpg"
-   ],
-   "src": "kopis",
-   "seats": 200,
-   "addr": "서울특별시 마포구 와우산로29가길 15 (서교동)"
-  },
-  {
-   "id": "kopis-pf304930",
-   "t": "김뜻돌 클럽 투어: 하나에게 [부산]",
-   "cat": "music",
-   "region": "부산",
-   "venue": "금사락",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 77000,
-   "note": "전석 77,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "친구",
-    "활기"
-   ],
-   "d": "대중음악 · 금사락",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304930_261030_132242.png",
-   "art": "img/hongdae-indie.webp",
-   "url": "https://ticket.melon.com/performance/index.htm?prodId=214194",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF304930",
-   "time": "일요일(17:00)",
-   "runtime": "1시간 40분",
-   "age": "만 6세 이상",
-   "agemin": 6,
-   "cast": "김지민",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304930_202610300122422490.png"
-   ],
-   "src": "kopis",
-   "seats": 200,
-   "addr": "부산광역시 금정구 개좌로 162 (회동동) 예술지구 내 금사락"
-  },
-  {
-   "id": "kopis-pf306386",
-   "t": "김반월키 단독 콘서트: 다른 겨울에 접어들 무렵",
-   "cat": "music",
-   "region": "서울",
-   "venue": "Vel.R 벨르 (구. 벨로주 [홍대])",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 50000,
-   "note": "전석 50,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "친구",
-    "활기"
-   ],
-   "d": "대중음악 · Vel.R 벨르 (구. 벨로주 [홍대])",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306386_261113_145608.png",
-   "art": "img/hongdae-indie.webp",
-   "url": "https://ticket.melon.com/performance/index.htm?prodId=214262",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306386",
-   "time": "일요일(18:00)",
-   "runtime": "1시간 30분",
-   "age": "전체 관람가",
-   "agemin": 0,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306386_202611130256083040.jpg"
-   ],
-   "src": "kopis",
-   "seats": 123,
-   "addr": "서울특별시 마포구 잔다리로 46 (서교동)"
   },
   {
    "id": "kopis-pf302399",
@@ -10171,37 +8098,6 @@
    "addr": "서울특별시 중구 청계천로 40"
   },
   {
-   "id": "kopis-pf303442",
-   "t": "도비비 전국투어: 광광 [광주]",
-   "cat": "music",
-   "region": "광주·전남",
-   "venue": "보헤미안 소극장",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 55000,
-   "note": "스탠딩 55,000원",
-   "tags": [
-    "데이트",
-    "친구",
-    "활기"
-   ],
-   "d": "대중음악 · 보헤미안 소극장",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303442_261015_132633.png",
-   "art": "img/hongdae-indie.webp",
-   "url": "https://ticket.melon.com/performance/index.htm?prodId=214048",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF303442",
-   "time": "일요일(18:00)",
-   "runtime": "2시간",
-   "age": "만 12세 이상",
-   "agemin": 12,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF303442_202610150126330460.png"
-   ],
-   "src": "kopis",
-   "seats": 100,
-   "addr": "전남광주통합특별시 동구 문화전당로 43 (광산동)"
-  },
-  {
    "id": "kopis-pf306822",
    "t": "돌아온다 [대학로]",
    "cat": "theater",
@@ -10236,71 +8132,6 @@
    "addr": "서울특별시 종로구 동숭길 123 (동숭동)"
   },
   {
-   "id": "kopis-pf302586",
-   "t": "루돌프와 산타클로스 [대전]",
-   "cat": "kids",
-   "region": "대전",
-   "venue": "대전평송청소년문화센터 (어울림홀(소극장))",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 40000,
-   "note": "전석 40,000원",
-   "tags": [
-    "가족",
-    "데이트",
-    "아이",
-    "창작",
-    "친구",
-    "활기"
-   ],
-   "d": "뮤지컬 · 대전평송청소년문화센터 (어울림홀(소극장))",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302586_261006_155539.png",
-   "art": "img/gwangju-mime.webp",
-   "url": "https://booking.naver.com/booking/12/bizes/1742199",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF302586",
-   "time": "일요일(13:00,15:00,17:00)",
-   "runtime": "55분",
-   "age": "24개월 이상",
-   "agemin": 2,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF302586_202610060355397600.jpg"
-   ],
-   "src": "kopis",
-   "addr": "대전광역시 서구 둔산대로 201 (만년동)"
-  },
-  {
-   "id": "kopis-pf307276",
-   "t": "망상유희, ACT 8: DRAMATIS PERSONAE",
-   "cat": "music",
-   "region": "서울",
-   "venue": "프리즘홀 (프리즘플러스)",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 20000,
-   "note": "사전예약 20,000원, 현장판매 25,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "친구",
-    "활기"
-   ],
-   "d": "대중음악 · 프리즘홀 (프리즘플러스)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307276_261123_165639.png",
-   "art": "img/hongdae-indie.webp",
-   "url": "https://booking.naver.com/booking/5/bizes/1720266",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307276",
-   "time": "일요일(18:10)",
-   "runtime": "4시간",
-   "age": "전체 관람가",
-   "agemin": 0,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307276_202611230456399860.png"
-   ],
-   "src": "kopis",
-   "seats": 120,
-   "addr": "서울특별시 마포구 양화로12길 6 (서교동)"
-  },
-  {
    "id": "kopis-pf307969",
    "t": "모아모아 프로덕션, 황혜영: Beyond the Gaze",
    "cat": "classic",
@@ -10332,920 +8163,6 @@
    "src": "kopis",
    "seats": 50,
    "addr": "서울특별시 성동구 독서당로 191 (옥수동, 옥수동극동아파트)"
-  },
-  {
-   "id": "kopis-pf308044",
-   "t": "박소현의 출간기념 북콘서트, 미술관을 다시 찾은 클래식: 명화와 함께 듣는 클래식 이야기",
-   "cat": "classic",
-   "region": "서울",
-   "venue": "음악의집",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 20000,
-   "note": "전석 20,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "조용한"
-   ],
-   "d": "서양음악(클래식) · 음악의집",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308044_261202_151109.jpg",
-   "art": "img/house-quartet.webp",
-   "url": "https://booking.naver.com/booking/12/bizes/1620850",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308044",
-   "time": "일요일(16:00)",
-   "runtime": "1시간 10분",
-   "age": "전체 관람가",
-   "agemin": 0,
-   "cast": "박소현, 키타무라 아사미",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308044_202612020311097224.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308044_202612020311096433.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308044_202612020311095792.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308044_202612020311095531.jpg"
-   ],
-   "src": "kopis",
-   "addr": "서울특별시 서초구 언남길 15-13 (양재동, 파크하우스)"
-  },
-  {
-   "id": "kopis-pf307026",
-   "t": "밤하늘의 피마카세 (12.13)",
-   "cat": "classic",
-   "region": "서울",
-   "venue": "피오레아트앤엔터(피오레움) (공연장)",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 20000,
-   "note": "전석 20,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "조용한",
-    "피아노"
-   ],
-   "d": "[공연소개] 피아노 인플루언서 밤하늘의 피마카세 그 마지막 공연이 12월 13일 피오레움에서 펼쳐집니다. 마지막 공연인 만큼 관객들을 위한 밤하늘의 클래식 무대와 피마카세 전매특허 신청곡 연주가 함께 구성되어 있는 만큼 보러 오신 관객분들에게 마지막 좋은 추억으로 남기를 바랍니다. 여…",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307026_261120_100734.png",
-   "art": "img/house-quartet.webp",
-   "url": "https://booking.naver.com/booking/5/bizes/1595824",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307026",
-   "time": "일요일(19:00)",
-   "runtime": "1시간 30분",
-   "age": "만 6세 이상",
-   "agemin": 6,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307026_202611201007341150.png"
-   ],
-   "src": "kopis",
-   "addr": "서울특별시 서초구 효령로52길 16 (서초동)"
-  },
-  {
-   "id": "kopis-pf308123",
-   "t": "베이비스 콘서트 (Babys Concert) : Miracles in December",
-   "cat": "music",
-   "region": "서울",
-   "venue": "K-POP STAGE (구. 윤형빈소극장 [홍대] )",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 25000,
-   "note": "전석 25,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "친구",
-    "활기"
-   ],
-   "d": "대중음악 · K-POP STAGE (구. 윤형빈소극장 [홍대] )",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308123_261203_134652.gif",
-   "art": "img/hongdae-indie.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017297",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308123",
-   "time": "일요일(18:30)",
-   "runtime": "1시간",
-   "age": "전체 관람가",
-   "agemin": 0,
-   "cast": "손서유, 손예서, 강수연",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308123_202612030146520420.jpg"
-   ],
-   "src": "kopis",
-   "seats": 147,
-   "addr": "서울특별시 마포구 와우산로21길 29 (서교동)"
-  },
-  {
-   "id": "kopis-pf305902",
-   "t": "빨간모자와 늑대 [인천 검단]",
-   "cat": "kids",
-   "region": "인천",
-   "venue": "검단복지회관 (공연장(대강당))",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 50000,
-   "note": "전석 50,000원",
-   "tags": [
-    "가족",
-    "데이트",
-    "아이",
-    "창작",
-    "친구",
-    "활기"
-   ],
-   "d": "뮤지컬 · 검단복지회관 (공연장(대강당))",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305902_261109_175948.jpg",
-   "art": "img/gwangju-mime.webp",
-   "url": "https://www.ticketlink.co.kr/product/66821",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF305902",
-   "time": "일요일(11:00,14:00,16:00)",
-   "runtime": "1시간",
-   "age": "20개월 이상",
-   "agemin": 1,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305902_202611090559488730.jpg"
-   ],
-   "src": "kopis",
-   "seats": 200,
-   "addr": "인천광역시 서구 완정로92번길 18 (마전동)"
-  },
-  {
-   "id": "kopis-pf303164",
-   "t": "빨간코 루돌프와 산타크로스 [아산]",
-   "cat": "kids",
-   "region": "충남",
-   "venue": "아산시 평생학습관(아산아트홀) (아산아트홀(아산시평생학습관))",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 50000,
-   "note": "전석 50,000원",
-   "tags": [
-    "가족",
-    "데이트",
-    "아이",
-    "창작",
-    "친구",
-    "활기"
-   ],
-   "d": "뮤지컬 · 아산시 평생학습관(아산아트홀) (아산아트홀(아산시평생학습관))",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303164_261013_131014.jpg",
-   "art": "img/gwangju-mime.webp",
-   "url": "https://www.ticketlink.co.kr/product/66188",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF303164",
-   "time": "일요일(11:00,13:00,15:00)",
-   "runtime": "55분",
-   "age": "24개월 이상",
-   "agemin": 2,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF303164_202610130110142820.jpg"
-   ],
-   "src": "kopis",
-   "addr": "충청남도 아산시 남부로 92 (용화동)"
-  },
-  {
-   "id": "kopis-pf306763",
-   "t": "선데이콘서트, 엘림 리사이틀 시리즈: 김상원 피아노 독주회 [인천]",
-   "cat": "classic",
-   "region": "인천",
-   "venue": "엘림아트센터 (엘림홀)",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 10000,
-   "note": "전석 10,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "조용한",
-    "피아노"
-   ],
-   "d": "서양음악(클래식) · 엘림아트센터 (엘림홀)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306763_261118_103245.gif",
-   "art": "img/house-quartet.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013072",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306763",
-   "time": "일요일(16:30)",
-   "runtime": "1시간 20분",
-   "age": "만 7세 이상",
-   "agemin": 7,
-   "cast": "김상원",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306763_202611181032459000.jpg"
-   ],
-   "src": "kopis",
-   "seats": 298,
-   "addr": "인천광역시 서구 크리스탈로 78 (경서동)"
-  },
-  {
-   "id": "kopis-pf305286",
-   "t": "소프라노 이은미 리사이틀: NONOSTANTE",
-   "cat": "classic",
-   "region": "서울",
-   "venue": "거암아트홀",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 20000,
-   "note": "전석 20,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "조용한"
-   ],
-   "d": "서양음악(클래식) · 거암아트홀",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305286_261103_143933.png",
-   "art": "img/house-quartet.webp",
-   "url": "https://www.tinyticket.net/event/EVdCirl74gdu",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF305286",
-   "time": "일요일(16:00)",
-   "runtime": "1시간 10분",
-   "age": "만 7세 이상",
-   "agemin": 7,
-   "cast": "이은미, 황희태",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305286_202611030242106060.png"
-   ],
-   "src": "kopis",
-   "seats": 144,
-   "addr": "서울특별시 강남구 강남대로 652(신사동)"
-  },
-  {
-   "id": "kopis-pf306060",
-   "t": "숨비 데뷔 6주년 단독공연: 베짱이가 나가신다 길을 비켜라",
-   "cat": "music",
-   "region": "서울",
-   "venue": "CJ아지트 광흥창",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 55000,
-   "note": "사전예약 55,000원, 현장판매 57,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "친구",
-    "활기"
-   ],
-   "d": "대중음악 · CJ아지트 광흥창",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306060_261111_122809.jpg",
-   "art": "img/hongdae-indie.webp",
-   "url": "https://ticket.melon.com/performance/index.htm?prodId=214237",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306060",
-   "time": "일요일(17:00)",
-   "runtime": "2시간",
-   "age": "전체 관람가",
-   "agemin": 0,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306060_202611111228094620.jpg"
-   ],
-   "src": "kopis",
-   "seats": 250,
-   "addr": "서울특별시 마포구 창전로 14 (신정동) CJ아지트"
-  },
-  {
-   "id": "kopis-pf306981",
-   "t": "숲세권 라이브, 블낫블 단독 공연: 세계수",
-   "cat": "music",
-   "region": "서울",
-   "venue": "숲세권 라이브 카인드스퀘어점",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 44000,
-   "note": "현장판매 50,000원, 사전예약 44,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "친구",
-    "활기"
-   ],
-   "d": "대중음악 · 숲세권 라이브 카인드스퀘어점",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306981_261119_141309.jpg",
-   "art": "img/hongdae-indie.webp",
-   "url": "https://ticket.melon.com/performance/index.htm?prodId=214320",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306981",
-   "time": "일요일(17:00)",
-   "runtime": "1시간 30분",
-   "age": "만 7세 이상",
-   "agemin": 7,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306981_202611190213091360.jpg"
-   ],
-   "src": "kopis",
-   "seats": 120,
-   "addr": "서울특별시 종로구 사직로 8 (교북동)"
-  },
-  {
-   "id": "kopis-pf303695",
-   "t": "신데렐라 [보령]",
-   "cat": "kids",
-   "region": "충남",
-   "venue": "보령문화의전당 (대강당)",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 11900,
-   "note": "현장판매 35,000원, 사전예약 11,900원",
-   "tags": [
-    "가족",
-    "데이트",
-    "아이",
-    "창작",
-    "친구",
-    "활기"
-   ],
-   "d": "뮤지컬 · 보령문화의전당 (대강당)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303695_261019_113207.jpg",
-   "art": "img/gwangju-mime.webp",
-   "url": "https://booking.naver.com/booking/12/bizes/1751498",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF303695",
-   "time": "일요일(11:00,14:00)",
-   "runtime": "50분",
-   "age": "전체 관람가",
-   "agemin": 0,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF303695_202610191132076490.jpg"
-   ],
-   "src": "kopis",
-   "seats": 229,
-   "addr": "충청남도 보령시 대흥로 63 (대천동)"
-  },
-  {
-   "id": "kopis-pf308677",
-   "t": "쌀롱드무지끄, Winter Healing",
-   "cat": "classic",
-   "region": "서울",
-   "venue": "쌀롱드무지끄",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 28000,
-   "note": "전석 28,000원",
-   "tags": [
-    "데이트",
-    "조용한",
-    "피아노"
-   ],
-   "d": "[공연소개] 하얀 눈으로 포근하게 덮인 숲, 나뭇가지 사이로 스며드는 부드러운 햇살 , 고요한 겨울날의 맑고 투명한 공기. 이번 공연은 작곡가 헤르만 비프팅크의 작품을 중심으로 피아노와 플루트가 만들어내는 따뜻한 선율을 통해 겨울의 다채로운 풍경을 그려냅니다. 때로는 신비로운 숲속을…",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308677_261210_140729.jpg",
-   "art": "img/house-quartet.webp",
-   "url": "https://booking.naver.com/booking/12/bizes/205605",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308677",
-   "time": "일요일(14:00)",
-   "runtime": "1시간",
-   "age": "만 8세 이상",
-   "agemin": 8,
-   "cast": "마들렌 포군트케, 김진아",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308677_202612100207293630.jpg"
-   ],
-   "src": "kopis",
-   "seats": 20,
-   "addr": "서울특별시 종로구 창의문로 129 (부암동)"
-  },
-  {
-   "id": "kopis-pf307986",
-   "t": "쌀롱드무지끄, 리코더 콰르텟의 특별한 겨울",
-   "cat": "classic",
-   "region": "서울",
-   "venue": "쌀롱드무지끄",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 22000,
-   "note": "전석 22,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "조용한"
-   ],
-   "d": "[PROGRAM] * J.S.Bach (1685-1750) / Chora from Cantata BWV140 Wachtet auf, ruft uns die Stimme * Paul Leenhouts (*1957) / When shall the sun shine? (1980) * Arc…",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307986_261202_124624.jpg",
-   "art": "img/house-quartet.webp",
-   "url": "https://booking.naver.com/booking/12/bizes/205605",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307986",
-   "time": "일요일(18:00)",
-   "runtime": "1시간",
-   "age": "만 5세 이상",
-   "agemin": 5,
-   "cast": "문예림, 유서현, 서동주, 이은별",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307986_202612021246244160.jpg"
-   ],
-   "src": "kopis",
-   "seats": 20,
-   "addr": "서울특별시 종로구 창의문로 129 (부암동)"
-  },
-  {
-   "id": "kopis-pf305455",
-   "t": "앳모스피어 뮤직 시리즈, WINTER VOICE: 테너 존노 크리스마스 콘서트 [남양주]",
-   "cat": "classic",
-   "region": "경기",
-   "venue": "앳모스피어 뮤직홀",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 70000,
-   "note": "전석 70,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "조용한"
-   ],
-   "d": "서양음악(클래식) · 앳모스피어 뮤직홀",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305455_261104_140108.png",
-   "art": "img/house-quartet.webp",
-   "url": "https://booking.naver.com/booking/12/bizes/1443938",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF305455",
-   "time": "일요일(13:00)",
-   "runtime": "1시간 10분",
-   "age": "전체 관람가",
-   "agemin": 0,
-   "cast": "노종윤, 최진우",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305455_202611040201085064.png",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305455_202611040201084983.png",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305455_202611040201084942.png",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305455_202611040201084811.png"
-   ],
-   "src": "kopis",
-   "addr": "경기도 남양주시 수동면 축령산로165번길 44"
-  },
-  {
-   "id": "kopis-pf307001",
-   "t": "예인열전, 강은일: 지성무식 (至誠無息)",
-   "cat": "classic",
-   "region": "서울",
-   "venue": "한국문화의집 KOUS",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 20000,
-   "note": "전석 20,000원",
-   "tags": [
-    "가족",
-    "국악",
-    "아이",
-    "조용한"
-   ],
-   "d": "한국음악(국악) · 한국문화의집 KOUS",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307001_261119_151433.jpg",
-   "art": "img/jeju-acoustic.webp",
-   "url": "https://booking.naver.com/booking/12/bizes/677689",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307001",
-   "time": "일요일(17:00)",
-   "runtime": "1시간 30분",
-   "age": "만 7세 이상",
-   "agemin": 7,
-   "cast": "강은일, 장사익, 박정자",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307001_202611190314330170.jpg"
-   ],
-   "src": "kopis",
-   "seats": 230,
-   "addr": "서울특별시 강남구 테헤란로92길 12-9 (대치동)"
-  },
-  {
-   "id": "kopis-pf306840",
-   "t": "이지함 단독 콘서트: YEAR-END PARTY 2026",
-   "cat": "music",
-   "region": "서울",
-   "venue": "스튜디오 엔텐바흐(Studio ENTENBACH) (스튜디오 엔텐바흐(B1))",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 66000,
-   "note": "전석 66,000원",
-   "tags": [
-    "데이트",
-    "친구",
-    "활기"
-   ],
-   "d": "대중음악 · 스튜디오 엔텐바흐(Studio ENTENBACH) (스튜디오 엔텐바흐(B1))",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306840_261118_144811.png",
-   "art": "img/hongdae-indie.webp",
-   "url": "https://ticket.melon.com/performance/index.htm?prodId=214289",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306840",
-   "time": "일요일(17:30)",
-   "runtime": "1시간 30분",
-   "age": "8세 이상",
-   "agemin": 8,
-   "cast": "이지함",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306840_202611180248116770.png"
-   ],
-   "src": "kopis",
-   "addr": "서울특별시 마포구 동교로 178 (동교동)"
-  },
-  {
-   "id": "kopis-pf307732",
-   "t": "이지형 연말콘서트: 스몰토크 앤 더 라이브크리스마스",
-   "cat": "music",
-   "region": "서울",
-   "venue": "칼디커피",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 55000,
-   "note": "전석 55,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "친구",
-    "활기"
-   ],
-   "d": "대중음악 · 칼디커피",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307732_261130_112746.jpg",
-   "art": "img/hongdae-indie.webp",
-   "url": "https://booking.naver.com/booking/12/bizes/1780688",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307732",
-   "time": "일요일(17:00)",
-   "runtime": "2시간",
-   "age": "전체 관람가",
-   "agemin": 0,
-   "cast": "이지형",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307732_202611301127466870.jpg"
-   ],
-   "src": "kopis",
-   "addr": "서울특별시 마포구 와우산로29길 54 (서교동)"
-  },
-  {
-   "id": "kopis-pf307470",
-   "t": "인더뮤직 시리즈 6, 신지은 피아노 독주회",
-   "cat": "classic",
-   "region": "서울",
-   "venue": "예술의전당 [서울] (인춘아트홀)",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 20000,
-   "note": "전석 20,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "조용한",
-    "피아노"
-   ],
-   "d": "[프로그램] C. P. E. Bach: Freye Fantasie von CPE Bach fürs Clavier (fis-Moll, Wq. 67 / H. 300) F. Mendelssohn: Fantasie (Sonate écossaise) in fis-Moll, op. 28 F. C…",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307470_261125_151703.png",
-   "art": "img/house-quartet.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016873",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307470",
-   "time": "일요일(14:00)",
-   "runtime": "1시간 20분",
-   "age": "만 7세 이상",
-   "agemin": 7,
-   "cast": "신지은",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307470_202612070422348540.jpg"
-   ],
-   "src": "kopis",
-   "seats": 100,
-   "addr": "서울특별시 서초구 남부순환로 2406 (서초동)"
-  },
-  {
-   "id": "kopis-pf308184",
-   "t": "제12회 대구색소폰콰이어 정기연주회: 클래식아카이브 with saxophone [대구]",
-   "cat": "classic",
-   "region": "대구",
-   "venue": "수성아트피아 (소극장 (소공연장) )",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 10000,
-   "note": "전석 10,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "조용한"
-   ],
-   "d": "서양음악(클래식) · 수성아트피아 (소극장 (소공연장) )",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308184_261204_112809.jpg",
-   "art": "img/house-quartet.webp",
-   "url": "https://www.ticketlink.co.kr/product/67474",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308184",
-   "time": "일요일(17:00)",
-   "runtime": "1시간 20분",
-   "age": "만 5세 이상",
-   "agemin": 5,
-   "cast": "남경림, 허수연, 안효주, 박현수, 윤대원, 황요한, 유주형",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308184_202612041128094614.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308184_202612041128094463.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308184_202612041128094122.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308184_202612041128093401.jpg"
-   ],
-   "src": "kopis",
-   "addr": "대구광역시 수성구 무학로 180 (지산동)"
-  },
-  {
-   "id": "kopis-pf308202",
-   "t": "제1회 송포유 콰이어 정기연주회: 송포유 콰이어의 사계",
-   "cat": "classic",
-   "region": "서울",
-   "venue": "로데아트센터 (콘서트홀)",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 0,
-   "tags": [
-    "데이트",
-    "아이",
-    "조용한"
-   ],
-   "d": "서양음악(클래식) · 로데아트센터 (콘서트홀)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308202_261204_132505.jpg",
-   "art": "img/house-quartet.webp",
-   "url": "https://www.enticket.com:469/pfm/sub01_view.html?p_idx=4533",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308202",
-   "time": "일요일(19:00)",
-   "runtime": "1시간 20분",
-   "age": "전체 관람가",
-   "agemin": 0,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308202_202612040125056380.jpg"
-   ],
-   "src": "kopis",
-   "seats": 209,
-   "addr": "서울특별시 서초구 남부순환로317길 79 (서초동)"
-  },
-  {
-   "id": "kopis-pf307550",
-   "t": "제3회 앙상블활 정기연주회: 활의 대화 [대전]",
-   "cat": "classic",
-   "region": "대전",
-   "venue": "김인홀(KIMIN HALL) (공연장)",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 20000,
-   "note": "전석 20,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "조용한"
-   ],
-   "d": "서양음악(클래식) · 김인홀(KIMIN HALL) (공연장)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307550_261126_143038.gif",
-   "art": "img/house-quartet.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016930",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307550",
-   "time": "일요일(17:00)",
-   "runtime": "1시간 30분",
-   "age": "만 5세 이상",
-   "agemin": 5,
-   "cast": "고윤경, 김진명, 유인선, 이미미, 이윤소, 김선흥, 박준",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307550_202611260230384260.png"
-   ],
-   "src": "kopis",
-   "addr": "대전광역시 유성구 북유성대로 93 (지족동)"
-  },
-  {
-   "id": "kopis-pf305768",
-   "t": "제3회 중고제 심상건 가야금산조 보존회 정기연주회",
-   "cat": "classic",
-   "region": "서울",
-   "venue": "국립국악원 (풍류사랑방)",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 0,
-   "tags": [
-    "가족",
-    "국악",
-    "아이",
-    "조용한"
-   ],
-   "d": "한국음악(국악) · 국립국악원 (풍류사랑방)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305768_261201_170638.png",
-   "art": "img/jeju-acoustic.webp",
-   "url": "https://www.gugak.go.kr/site/program/performance/detail?menuid=001001001001&performance_id=37471",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF305768",
-   "time": "일요일(17:00)",
-   "runtime": "1시간",
-   "age": "7세 이상",
-   "agemin": 7,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305768_202612010506386150.png"
-   ],
-   "src": "kopis",
-   "seats": 130,
-   "addr": "서울특별시 서초구 남부순환로 2364 (서초동) 국립국악원"
-  },
-  {
-   "id": "kopis-pf307156",
-   "t": "진소리 플루트 독주회, SORI: Sound in Motion [전주]",
-   "cat": "classic",
-   "region": "전북",
-   "venue": "한국소리문화의전당 (명인홀)",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 20000,
-   "note": "전석 20,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "재즈",
-    "조용한",
-    "피아노"
-   ],
-   "d": "[PROGRAM] Jacques Ibert (1890~1962) Entr'acte (간주곡) Gary Schocker (b. 1959) Regrets and Resolutions (후회와 결심) Claude Bolling (1930~2020) Suite for Flute and Jaz…",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307156_261123_112112.gif",
-   "art": "img/house-quartet.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016726",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307156",
-   "time": "일요일(18:00)",
-   "runtime": "1시간 5분",
-   "age": "만 7세 이상",
-   "agemin": 7,
-   "cast": "진소리, 박성수, 한수정, 홍지형",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307156_202611231121127830.jpg"
-   ],
-   "src": "kopis",
-   "seats": 206,
-   "addr": "전라북도 전주시 덕진구 소리로 31 (덕진동1가) 소리문화전당"
-  },
-  {
-   "id": "kopis-pf307998",
-   "t": "찾아가는 낭만보이스 성우씨어터 [양구]",
-   "cat": "theater",
-   "region": "강원",
-   "venue": "버드나무 예술창고 (공연장)",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 0,
-   "tags": [
-    "데이트",
-    "아이",
-    "영감",
-    "친구"
-   ],
-   "d": "연극 · 버드나무 예술창고 (공연장)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307998_261202_131528.jpg",
-   "art": "img/daehakro-duo.webp",
-   "url": "https://ygcf.or.kr/Home/H10000/H10200/concertDetail?conct_no=2888",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307998",
-   "time": "일요일(16:00)",
-   "runtime": "1시간 30분",
-   "age": "전체 관람가",
-   "agemin": 0,
-   "cast": "권혁수, 정옥주, 박태호, 김영진, 송두석, 홍영란, 지미애",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307998_202612020115289851.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307998_202612020115289460.jpg"
-   ],
-   "src": "kopis",
-   "addr": "강원특별자치도 양구군 양구읍 중심로 110-2"
-  },
-  {
-   "id": "kopis-pf307462",
-   "t": "피아노수다 15주년 기념 음악회: 차이코프스키 3대 발레 판타지 [대전]",
-   "cat": "classic",
-   "region": "대전",
-   "venue": "대전예술가의집 (누리홀)",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 20000,
-   "note": "전석 20,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "조용한",
-    "피아노"
-   ],
-   "d": "서양음악(클래식) · 대전예술가의집 (누리홀)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307462_261125_143804.gif",
-   "art": "img/house-quartet.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016846",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307462",
-   "time": "일요일(15:00)",
-   "runtime": "1시간 10분",
-   "age": "만 7세 이상",
-   "agemin": 7,
-   "cast": "김미영, 김민수, 김연주, 김정인, 박문일, 박주원, 유지수",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307462_202611250238050300.jpg"
-   ],
-   "src": "kopis",
-   "seats": 140,
-   "addr": "대전광역시 중구 중앙로 32 (문화동)"
-  },
-  {
-   "id": "kopis-pf308049",
-   "t": "행복은 페스타 [대전]",
-   "cat": "music",
-   "region": "대전",
-   "venue": "인터플레이 [대전]",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 13000,
-   "note": "전석 13,000원",
-   "tags": [
-    "데이트",
-    "아이",
-    "축제",
-    "친구",
-    "활기"
-   ],
-   "d": "대중음악 · 인터플레이 [대전]",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308049_261202_153310.gif",
-   "art": "img/hongdae-indie.webp",
-   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017202",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308049",
-   "time": "일요일(17:30)",
-   "runtime": "3시간",
-   "age": "전체 관람가",
-   "agemin": 0,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308049_202612020333102550.jpg"
-   ],
-   "src": "kopis",
-   "seats": 80,
-   "addr": "대전광역시 서구 대덕대로162번길 11 (갈마동)"
-  },
-  {
-   "id": "kopis-pf303948",
-   "t": "호두까기 인형 [성남]",
-   "cat": "kids",
-   "region": "경기",
-   "venue": "바른아트센터 (바른아트홀)",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 14900,
-   "note": "사전예약 14,900원",
-   "tags": [
-    "가족",
-    "데이트",
-    "아이",
-    "창작",
-    "친구",
-    "활기"
-   ],
-   "d": "뮤지컬 · 바른아트센터 (바른아트홀)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303948_261021_102033.png",
-   "art": "img/gwangju-mime.webp",
-   "url": "https://booking.naver.com/booking/12/bizes/1737150",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF303948",
-   "time": "일요일(11:00,14:00,16:00)",
-   "runtime": "50분",
-   "age": "전체 관람가",
-   "agemin": 0,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF303948_202610211020333300.png"
-   ],
-   "src": "kopis",
-   "seats": 180,
-   "addr": "경기도 성남시 분당구 야탑로75번길 5 (야탑동)"
-  },
-  {
-   "id": "kopis-pf302606",
-   "t": "호두까기인형 [안양]",
-   "cat": "kids",
-   "region": "경기",
-   "venue": "롯데식품관 문화홀 [평촌]",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 9900,
-   "note": "네이버 1인권 판매석 14,900원, 네이버 특가 판매석 9,900원",
-   "tags": [
-    "가족",
-    "데이트",
-    "아이",
-    "창작",
-    "친구",
-    "활기"
-   ],
-   "d": "뮤지컬 · 롯데식품관 문화홀 [평촌]",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302606_261006_162839.png",
-   "art": "img/gwangju-mime.webp",
-   "url": "https://booking.naver.com/booking/12/bizes/1737096",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF302606",
-   "time": "일요일(11:00,14:00)",
-   "runtime": "50분",
-   "age": "전체 관람가",
-   "agemin": 0,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF302606_202610060428394730.png"
-   ],
-   "src": "kopis",
-   "seats": 50,
-   "addr": "경기도 안양시 동안구 시민대로160번길 20 (호계동)"
-  },
-  {
-   "id": "kopis-pf299848",
-   "t": "홈커밍스 내한 공연: You are you, even if no one fill in about you.",
-   "cat": "music",
-   "region": "서울",
-   "venue": "무신사 개러지 (구. 왓챠홀)",
-   "s": "2026-12-13",
-   "e": "2026-12-13",
-   "fee": 88000,
-   "note": "전석 스탠딩 88,000원",
-   "tags": [
-    "내한",
-    "데이트",
-    "아이",
-    "친구",
-    "활기"
-   ],
-   "d": "대중음악 · 무신사 개러지 (구. 왓챠홀)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF299848_260901_141354.png",
-   "art": "img/hongdae-indie.webp",
-   "url": "https://ticket.29cm.co.kr/catalog/4173556",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF299848",
-   "time": "일요일(17:00)",
-   "runtime": "1시간 30분",
-   "age": "만 7세 이상",
-   "agemin": 7,
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF299848_202609010213546840.png"
-   ],
-   "src": "kopis",
-   "seats": 144,
-   "addr": "서울특별시 마포구 잔다리로 32(서교동)"
   },
   {
    "id": "kopis-pf307180",
@@ -12498,6 +9415,39 @@
    "addr": "서울특별시 서대문구 연세로7안길 26 (창천동)"
   },
   {
+   "id": "kopis-pf308926",
+   "t": "산타를 믿어요?",
+   "cat": "theater",
+   "region": "서울",
+   "venue": "다케이씨어터 (구. 창조소극장)",
+   "s": "2026-12-16",
+   "e": "2026-12-20",
+   "fee": 30000,
+   "note": "전석 30,000원",
+   "tags": [
+    "대학로",
+    "데이트",
+    "영감",
+    "친구"
+   ],
+   "d": "연극 · 다케이씨어터 (구. 창조소극장)",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308926_261214_160845.gif",
+   "art": "img/daehakro-duo.webp",
+   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017582",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308926",
+   "time": "수요일 ~ 금요일(19:30), 토요일(15:00,19:30), 일요일(14:30)",
+   "runtime": "1시간 35분",
+   "age": "만 8세 이상",
+   "agemin": 8,
+   "cast": "김찬영, 김수연, 이금비, 최용욱, 김하연, 강이수, 이나래",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308926_202612140408456350.png"
+   ],
+   "src": "kopis",
+   "seats": 110,
+   "addr": "서울특별시 종로구 창경궁로 259 (명륜2가)"
+  },
+  {
    "id": "kopis-pf306205",
    "t": "샤이닝 [대학로]",
    "cat": "musical",
@@ -12687,6 +9637,40 @@
    "src": "kopis",
    "seats": 100,
    "addr": "대구광역시 남구 계명중앙1길 39-4 (대명동)"
+  },
+  {
+   "id": "kopis-pf308881",
+   "t": "인생탈춤: 존재의 경계에서 [안동]",
+   "cat": "classic",
+   "region": "경북",
+   "venue": "소천권태호 음악관 (강당)",
+   "s": "2026-12-16",
+   "e": "2026-12-16",
+   "fee": 10000,
+   "note": "전석 10,000원",
+   "tags": [
+    "가족",
+    "국악",
+    "아이",
+    "조용한"
+   ],
+   "d": "한국음악(국악) · 소천권태호 음악관 (강당)",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308881_261214_135526.gif",
+   "art": "img/jeju-acoustic.webp",
+   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016729",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308881",
+   "time": "수요일(19:00)",
+   "runtime": "1시간",
+   "age": "만 7세 이상",
+   "agemin": 7,
+   "cast": "이시온, 서진교, 구경훈, 홍준표",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308881_202612140155265811.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308881_202612140155265770.jpg"
+   ],
+   "src": "kopis",
+   "seats": 300,
+   "addr": "경상북도 안동시 관광단지로 303 (성곡동)"
   },
   {
    "id": "kopis-pf308303",
@@ -12986,6 +9970,39 @@
    "addr": "서울특별시 종로구 동숭길 122(동숭동)"
   },
   {
+   "id": "kopis-pf308635",
+   "t": "클래시카 서울 기획공연: 도연수 피아노 리사이틀",
+   "cat": "classic",
+   "region": "서울",
+   "venue": "클래시카 서울",
+   "s": "2026-12-16",
+   "e": "2026-12-16",
+   "fee": 20000,
+   "note": "전석 20,000원",
+   "tags": [
+    "데이트",
+    "아이",
+    "조용한",
+    "피아노"
+   ],
+   "d": "[프로그램] Part I Joseph Haydn (1732–1809) Fantasia in C major, Hob. XVII:4 Béla Bartók (1881–1945) Three Burlesques, Op. 8c, Sz. 47 I. Quarrel (Presto) II. Slight…",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308635_261209_162917.png",
+   "art": "img/house-quartet.webp",
+   "url": "https://booking.naver.com/booking/5/bizes/1483222",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308635",
+   "time": "수요일(19:30)",
+   "runtime": "1시간 30분",
+   "age": "전체 관람가",
+   "agemin": 0,
+   "cast": "도연수",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308635_202612090429177850.png"
+   ],
+   "src": "kopis",
+   "seats": 120,
+   "addr": "서울특별시 서초구 반포대로30길 32 (서초동)"
+  },
+  {
    "id": "kopis-pf307990",
    "t": "푸르지오 아트홀 수요초대석 51. 교감, 열정, 바램",
    "cat": "classic",
@@ -13111,6 +10128,36 @@
    "src": "kopis",
    "seats": 150,
    "addr": "서울특별시 강남구 논현로4길 36 (개포동)"
+  },
+  {
+   "id": "kopis-pf308901",
+   "t": "PROJECT EXP (12.17)",
+   "cat": "music",
+   "region": "서울",
+   "venue": "감마홀 [홍대]",
+   "s": "2026-12-17",
+   "e": "2026-12-17",
+   "fee": 15000,
+   "note": "전석 15,000원",
+   "tags": [
+    "데이트",
+    "친구",
+    "활기"
+   ],
+   "d": "대중음악 · 감마홀 [홍대]",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308901_261214_144726.png",
+   "art": "img/hongdae-indie.webp",
+   "url": "https://booking.naver.com/booking/5/bizes/1208279",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308901",
+   "time": "목요일(19:10)",
+   "runtime": "5시간",
+   "age": "만 12세 이상",
+   "agemin": 12,
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308901_202612140247264250.png"
+   ],
+   "src": "kopis",
+   "addr": "서울특별시 마포구 와우산로21길 19-11 (서교동)"
   },
   {
    "id": "kopis-pf305743",
@@ -14431,6 +11478,38 @@
    "addr": "서울특별시 마포구 와우산로21길 31 (서교동)"
   },
   {
+   "id": "kopis-pf308856",
+   "t": "DION CONCERT, DION: THE FIRST PAGE [성남]",
+   "cat": "classic",
+   "region": "경기",
+   "venue": "티엘아이 아트센터",
+   "s": "2026-12-18",
+   "e": "2026-12-18",
+   "fee": 30000,
+   "note": "전석 30,000원",
+   "tags": [
+    "데이트",
+    "아이",
+    "조용한"
+   ],
+   "d": "서양음악(클래식) · 티엘아이 아트센터",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308856_261214_130128.gif",
+   "art": "img/house-quartet.webp",
+   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017176",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308856",
+   "time": "금요일(19:30)",
+   "runtime": "1시간 30분",
+   "age": "만 5세 이상",
+   "agemin": 5,
+   "cast": "이지혜, 김한나, 김향은, 윤진태, 김정훈, 최원혁, 양태갑",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308856_202612140101289000.jpg"
+   ],
+   "src": "kopis",
+   "seats": 244,
+   "addr": "경기도 성남시 중원구 양현로405번길 12"
+  },
+  {
    "id": "kopis-pf307660",
    "t": "EARLY MERRY NIGHT: 스타트라인 X 조이풀스 X 메리헤이데이",
    "cat": "music",
@@ -14593,6 +11672,38 @@
    "addr": "서울특별시 마포구 어울마당로 65 (서교동)"
   },
   {
+   "id": "kopis-pf308934",
+   "t": "RAP HOUSE VOL.57",
+   "cat": "music",
+   "region": "서울",
+   "venue": "플렉스라운지 (구. 스테이라운지, 구. 인디팍)",
+   "s": "2026-12-18",
+   "e": "2026-12-18",
+   "fee": 38000,
+   "note": "스탠딩 38,000원",
+   "tags": [
+    "데이트",
+    "친구",
+    "활기"
+   ],
+   "d": "대중음악 · 플렉스라운지 (구. 스테이라운지, 구. 인디팍)",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308934_261214_164008.gif",
+   "art": "img/hongdae-indie.webp",
+   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017620",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308934",
+   "time": "금요일(20:30)",
+   "runtime": "1시간 40분",
+   "age": "12세 이상",
+   "agemin": 12,
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308934_202612140440089921.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308934_202612140440089870.jpg"
+   ],
+   "src": "kopis",
+   "seats": 150,
+   "addr": "서울특별시 마포구 양화로 100-10 (서교동)"
+  },
+  {
    "id": "kopis-pf308501",
    "t": "Trio Amour, Beyond Classical: 클래식, 그 너머의 세계",
    "cat": "classic",
@@ -14749,6 +11860,37 @@
    "src": "kopis",
    "seats": 150,
    "addr": "서울특별시 종로구 창경궁로 227(명륜4가)"
+  },
+  {
+   "id": "kopis-pf308830",
+   "t": "구미 영 솔리스트 콘서트 (Gumi Young Solist Concert)",
+   "cat": "classic",
+   "region": "경북",
+   "venue": "구미시문화예술회관 (소공연장)",
+   "s": "2026-12-18",
+   "e": "2026-12-18",
+   "fee": 0,
+   "tags": [
+    "데이트",
+    "아이",
+    "조용한"
+   ],
+   "d": "서양음악(클래식) · 구미시문화예술회관 (소공연장)",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308830_261214_105431.png",
+   "art": "img/house-quartet.webp",
+   "url": "https://www.ticketlink.co.kr/product/67577",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308830",
+   "time": "금요일(19:00)",
+   "runtime": "1시간 20분",
+   "age": "전체 관람가",
+   "agemin": 0,
+   "cast": "손영훈, 석민준, 김호겸, 최준서, 안시은, 김새암, 김민지",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308830_202612141054318430.png"
+   ],
+   "src": "kopis",
+   "seats": 283,
+   "addr": "경상북도 구미시 송정대로 89 (송정동 75)"
   },
   {
    "id": "kopis-pf308550",
@@ -15264,6 +12406,40 @@
    "addr": "전남광주통합특별시 동구 중앙로160번길 22 (황금동)"
   },
   {
+   "id": "kopis-pf308644",
+   "t": "수상한스테이지 (12.18)",
+   "cat": "music",
+   "region": "서울",
+   "venue": "수상한창고",
+   "s": "2026-12-18",
+   "e": "2026-12-18",
+   "fee": 14000,
+   "note": "현장판매 16,000원, 사전예약 14,000원",
+   "tags": [
+    "데이트",
+    "친구",
+    "활기"
+   ],
+   "d": "대중음악 · 수상한창고",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308644_261210_104554.png",
+   "art": "img/hongdae-indie.webp",
+   "url": "https://booking.naver.com/booking/5/bizes/726879",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308644",
+   "time": "금요일(20:00)",
+   "runtime": "2시간",
+   "age": "만 15세 이상",
+   "agemin": 15,
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308644_202612101045548153.png",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308644_202612101045548112.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308644_202612101045548071.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308644_202612101045548020.jpg"
+   ],
+   "src": "kopis",
+   "seats": 35,
+   "addr": "서울특별시 금천구 금하로24길 7(시흥동)"
+  },
+  {
    "id": "kopis-pf308694",
    "t": "쌀롱드무지끄, 고요하고 기쁘고 거룩한 밤",
    "cat": "classic",
@@ -15458,6 +12634,39 @@
    "addr": "부산광역시 금정구 금강로 280 (장전동)"
   },
   {
+   "id": "kopis-pf308831",
+   "t": "이게, 로맨스?! [부산]",
+   "cat": "theater",
+   "region": "부산",
+   "venue": "나다소극장",
+   "s": "2026-12-18",
+   "e": "2026-12-31",
+   "fee": 30000,
+   "note": "전석 30,000원",
+   "tags": [
+    "데이트",
+    "로맨스",
+    "영감",
+    "친구"
+   ],
+   "d": "연극 · 나다소극장",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308831_261214_105914.jpg",
+   "art": "img/daehakro-duo.webp",
+   "url": "https://booking.naver.com/booking/12/bizes/1773705",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308831",
+   "time": "화요일 ~ 금요일(20:00), 토요일 ~ 일요일(14:00,17:00)",
+   "runtime": "1시간 30분",
+   "age": "만 12세 이상",
+   "agemin": 12,
+   "cast": "박준현, 김주연, 강우혁, 황태현, 이정민, 권영호, 하현우",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308831_202612141059147340.jpg"
+   ],
+   "src": "kopis",
+   "seats": 80,
+   "addr": "부산광역시 남구 용소로40번길 11 (대연동)"
+  },
+  {
    "id": "kopis-pf307940",
    "t": "인천시립무용단 연말 기획: Dancer's Playlist [인천]",
    "cat": "dance",
@@ -15586,6 +12795,40 @@
    "src": "kopis",
    "seats": 175,
    "addr": "서울특별시 종로구 창경궁로35길 29 (혜화동) JCC 아트센터"
+  },
+  {
+   "id": "kopis-pf308919",
+   "t": "제4회 정: 지페스티벌 살롱극, 소풍",
+   "cat": "theater",
+   "region": "서울",
+   "venue": "인혜야",
+   "s": "2026-12-18",
+   "e": "2026-12-19",
+   "fee": 20000,
+   "note": "전석 20,000원",
+   "tags": [
+    "데이트",
+    "아이",
+    "영감",
+    "축제",
+    "친구"
+   ],
+   "d": "연극 · 인혜야",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308919_261214_152705.jpg",
+   "art": "img/daehakro-duo.webp",
+   "url": "https://playticket.co.kr/nav/detail.html?idx=4763",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308919",
+   "time": "금요일(18:00), 토요일(17:00)",
+   "runtime": "1시간",
+   "age": "만 7세 이상",
+   "agemin": 7,
+   "cast": "이정연, 홍지혜, 조규희, 곽찬우",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308919_202612140327058711.jpeg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308919_202612140327058650.png"
+   ],
+   "src": "kopis",
+   "addr": "서울특별시 성북구 동소문로2길 31 (동소문동2가)"
   },
   {
    "id": "kopis-pf308386",
@@ -16725,6 +13968,41 @@
    "addr": "서울특별시 서초구 언남길 15-13 (양재동, 파크하우스)"
   },
   {
+   "id": "kopis-pf308522",
+   "t": "공간결 하우스 콘서트, 음악그룹 결: 1st 연말결산 [부산]",
+   "cat": "classic",
+   "region": "부산",
+   "venue": "공간결 (공연장)",
+   "s": "2026-12-19",
+   "e": "2026-12-19",
+   "fee": 10000,
+   "note": "전석 10,000원",
+   "tags": [
+    "가족",
+    "국악",
+    "아이",
+    "조용한"
+   ],
+   "d": "한국음악(국악) · 공간결 (공연장)",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308522_261209_100259.jpg",
+   "art": "img/jeju-acoustic.webp",
+   "url": "https://booking.naver.com/booking/5/bizes/1644681",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308522",
+   "time": "토요일(17:00)",
+   "runtime": "1시간",
+   "age": "5세 이상",
+   "agemin": 5,
+   "cast": "장세연, 백진주, 황지원, 성초연, 전영주, 우승연, 최현수",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308522_202612091003001653.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308522_202612091003001232.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308522_202612091003001031.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308522_202612091003000640.jpg"
+   ],
+   "src": "kopis",
+   "addr": "부산광역시 수영구 광안해변로370번길 9-8 (민락동)"
+  },
+  {
    "id": "kopis-pf307874",
    "t": "극단아리랑 40주년 기념 릴레이 페스티벌, 장롱인건가",
    "cat": "theater",
@@ -17546,40 +14824,6 @@
    "addr": "경기도 수원시 팔달구 정조로886번길 12 (북수동)"
   },
   {
-   "id": "kopis-pf308321",
-   "t": "산타의 웃음 선물 [의정부]",
-   "cat": "kids",
-   "region": "경기",
-   "venue": "우리소극장 [의정부]",
-   "s": "2026-12-19",
-   "e": "2026-12-27",
-   "fee": 20000,
-   "note": "전석 20,000원",
-   "tags": [
-    "가족",
-    "데이트",
-    "아이",
-    "영감",
-    "친구"
-   ],
-   "d": "[공연소개] 이리저리~ 왔다갔다~ 정신없이 바쁜 산타가 하나 남은 선물을 주고 가야 겨울 나라로 갈 수 있는데 누구에게 선물을 안 줬는지 헛갈리다 덩달이 집에 다시 들어온다. 눈이 잘 안보이는 산타 할아버지는 집안 곳곳의 물건으로 재미있고 어이없는 일을 당하고 만다. 시끄러운 소음때문…",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308321_261207_132541.jpg",
-   "art": "img/gwangju-mime.webp",
-   "url": "https://booking.naver.com/booking/12/bizes/1789852",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308321",
-   "time": "토요일(11:00,14:00), 일요일(12:00,15:00), HOL(11:00,13:30,15:30)",
-   "runtime": "50분",
-   "age": "전체 관람가",
-   "agemin": 0,
-   "cast": "박용우",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308321_202612070125417440.jpg"
-   ],
-   "src": "kopis",
-   "seats": 50,
-   "addr": "경기도 의정부시 용민로 483 (민락동)"
-  },
-  {
    "id": "kopis-pf301852",
    "t": "산타클로스와 브레멘음악대 [대구]",
    "cat": "kids",
@@ -17643,6 +14887,38 @@
    "src": "kopis",
    "seats": 60,
    "addr": "서울특별시 마포구 와우산로33길 26 (서교동)"
+  },
+  {
+   "id": "kopis-pf308475",
+   "t": "세 명의 배우, 세 편의 작품: 관리의 죽음",
+   "cat": "theater",
+   "region": "강원",
+   "venue": "후용공연예술센터 (교실극장)",
+   "s": "2026-12-19",
+   "e": "2026-12-20",
+   "fee": 25000,
+   "note": "전석 25,000원",
+   "tags": [
+    "데이트",
+    "영감",
+    "친구"
+   ],
+   "d": "연극 · 후용공연예술센터 (교실극장)",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308475_261214_165205.jpg",
+   "art": "img/daehakro-duo.webp",
+   "url": "https://booking.naver.com/booking/12/bizes/1473394",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308475",
+   "time": "토요일(15:00,19:00), 일요일(15:00)",
+   "runtime": "1시간 10분",
+   "age": "8세 이상",
+   "agemin": 8,
+   "cast": "이혁재, 이혜진, 홍서해",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308475_202612140452052190.jpg"
+   ],
+   "src": "kopis",
+   "seats": 120,
+   "addr": "강원도 원주시 문막읍 비야동길 11"
   },
   {
    "id": "kopis-pf308020",
@@ -18571,6 +15847,40 @@
    "addr": "강원특별자치도 원주시 지정면 신평로 132"
   },
   {
+   "id": "kopis-pf308895",
+   "t": "코미디 클라운 서커스",
+   "cat": "kids",
+   "region": "서울",
+   "venue": "송파어린이문화회관 (아이소리홀)",
+   "s": "2026-12-19",
+   "e": "2026-12-19",
+   "fee": 16000,
+   "note": "전석 16,000원",
+   "tags": [
+    "가족",
+    "마술",
+    "아이",
+    "웃음",
+    "축제",
+    "활기"
+   ],
+   "d": "[공연소개] 3년 연속 부산국제매직페스티벌 클라운 챔피언! 국내 유일의 국제클라운페스티벌 예술감독 클라운 진의 클라운 벌룬공연 코미디 클라운 서커스 웃음은 최고의 선물! 풍선과 웃음으로 관객과 소통하는 벌룬퍼포머 클라운 진의 가족 공연입니다. 형형색색의 풍선 작품에 마임, 마술, 저글…",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308895_261214_142842.png",
+   "art": "img/gwangju-mime.webp",
+   "url": "https://booking.naver.com/booking/12/bizes/959441",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308895",
+   "time": "토요일(15:00,17:00)",
+   "runtime": "40분",
+   "age": "30개월 이상",
+   "agemin": 2,
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308895_202612140228425250.png"
+   ],
+   "src": "kopis",
+   "seats": 154,
+   "addr": "서울특별시 송파구 중대로 235(오금동)"
+  },
+  {
    "id": "kopis-pf307291",
    "t": "포스트 컨템포러리 써커스 쑈, 쑈쑈쑈: 이태 [고양]",
    "cat": "dance",
@@ -18965,6 +16275,39 @@
    ],
    "src": "kopis",
    "addr": "서울특별시 마포구 와우산로29길 64 (서교동)"
+  },
+  {
+   "id": "kopis-pf308865",
+   "t": "PATCHWORK Vol.4 뷰렛 x 취향상점 x AIRY",
+   "cat": "music",
+   "region": "서울",
+   "venue": "우무지",
+   "s": "2026-12-20",
+   "e": "2026-12-20",
+   "fee": 35000,
+   "note": "현장판매 40,000원, 사전예약 35,000원",
+   "tags": [
+    "데이트",
+    "아이",
+    "친구",
+    "활기"
+   ],
+   "d": "대중음악 · 우무지",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308865_261214_131955.png",
+   "art": "img/hongdae-indie.webp",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214505",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308865",
+   "time": "일요일(17:00)",
+   "runtime": "2시간 20분",
+   "age": "전체 관람가",
+   "agemin": 0,
+   "cast": "문혜원, 강정혜, 도제현, 주지호, 박예찬",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308865_202612140119553090.png"
+   ],
+   "src": "kopis",
+   "seats": 100,
+   "addr": "서울특별시 마포구 독막로8길 7 (합정동)"
   },
   {
    "id": "kopis-pf307712",
@@ -19783,6 +17126,38 @@
    "addr": "서울특별시 중구 을지로 170 (을지로4가)"
   },
   {
+   "id": "kopis-pf308842",
+   "t": "소리랑아이랑 음악회 with 소리랑앙상블: 겨울 & 크리스마스 음악회 (12월) [청주]",
+   "cat": "kids",
+   "region": "충북",
+   "venue": "안단테음악학원 (안단테음악학원(2F))",
+   "s": "2026-12-20",
+   "e": "2026-12-20",
+   "fee": 20000,
+   "note": "전석 20,000원",
+   "tags": [
+    "가족",
+    "데이트",
+    "아이",
+    "조용한"
+   ],
+   "d": "서양음악(클래식) · 안단테음악학원 (안단테음악학원(2F))",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308842_261214_112532.png",
+   "art": "img/gwangju-mime.webp",
+   "url": "https://booking.naver.com/booking/12/bizes/1601818",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308842",
+   "time": "일요일(14:00)",
+   "runtime": "50분",
+   "age": "전체 관람가",
+   "agemin": 0,
+   "cast": "신사라, 김세영, 정예빈, 이선화",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308842_202612141125325720.png"
+   ],
+   "src": "kopis",
+   "addr": "충청북도 청주시 흥덕구 송화로108번길 30 (송절동)"
+  },
+  {
    "id": "kopis-pf308716",
    "t": "숲세권 라이브, 임영민 단독 공연: Holly",
    "cat": "music",
@@ -20379,6 +17754,38 @@
    "addr": "서울특별시 마포구 망원로 66 (망원동)"
   },
   {
+   "id": "kopis-pf308828",
+   "t": "크리스마스 마술쇼 [청주]",
+   "cat": "kids",
+   "region": "충북",
+   "venue": "더퍼포머 마술극장",
+   "s": "2026-12-20",
+   "e": "2026-12-29",
+   "fee": 40000,
+   "note": "전석 40,000원",
+   "tags": [
+    "가족",
+    "감동",
+    "마술",
+    "아이",
+    "활기"
+   ],
+   "d": "[공연소개] 드디어 돌아왔다! 따뜻한 스토리, 빵 터지는 웃음까지! 아이도 어른도 함께 즐기는 참여형 매직으로 크리스마스의 설렘을 무대 위에서 그대로 선물해 드릴게요~ 올해도? 네, 늘 그렇듯 '빨리 예매하신 분'이 웃습니다. 크리스마스 매직쇼는 매년 회차 매진! 12월 한정! 회차…",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308828_261214_104912.png",
+   "art": "img/gwangju-mime.webp",
+   "url": "https://booking.naver.com/booking/12/bizes/827687",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308828",
+   "time": "월요일 ~ 목요일(20:30), 토요일 ~ 일요일(11:00,15:00), HOL(11:00,14:00,20:30)",
+   "runtime": "1시간",
+   "age": "전체 관람가",
+   "agemin": 0,
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308828_202612141049127950.png"
+   ],
+   "src": "kopis",
+   "addr": "충청북도 청주시 상당구 사직대로 379 (북문로2가)"
+  },
+  {
    "id": "kopis-pf302604",
    "t": "호두까기인형 [전남광주]",
    "cat": "kids",
@@ -20708,6 +18115,39 @@
    "addr": "서울특별시 마포구 와우산로 157 (서교동)"
   },
   {
+   "id": "kopis-pf308860",
+   "t": "웰컴크리스마스 [대학로]",
+   "cat": "musical",
+   "region": "서울",
+   "venue": "예그린씨어터",
+   "s": "2026-12-21",
+   "e": "2026-12-21",
+   "fee": 77000,
+   "note": "전석 77,000원",
+   "tags": [
+    "대학로",
+    "데이트",
+    "친구",
+    "활기"
+   ],
+   "d": "뮤지컬 · 예그린씨어터",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308860_261214_130858.png",
+   "art": "img/daegu-musical.webp",
+   "url": "https://www.ticketlink.co.kr/product/67542",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308860",
+   "time": "월요일(16:00,20:00)",
+   "runtime": "1시간 40분",
+   "age": "14세 이상",
+   "agemin": 14,
+   "cast": "이경수, 도은우, 김석주, 김담현",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308860_202612140108582190.jpg"
+   ],
+   "src": "kopis",
+   "seats": 202,
+   "addr": "서울특별시 종로구 동숭길 130-5 (동숭동)"
+  },
+  {
    "id": "kopis-pf305004",
    "t": "채혜연 피아노 독주회",
    "cat": "classic",
@@ -21004,6 +18444,44 @@
    ],
    "src": "kopis",
    "addr": "서울특별시 종로구 동숭길 47 (동숭동)"
+  },
+  {
+   "id": "kopis-pf308849",
+   "t": "빈방 있습니까 [대학로]",
+   "cat": "kids",
+   "region": "서울",
+   "venue": "후암스테이지 (후암스테이지 (구. 마라카 3관, 오씨어터))",
+   "s": "2026-12-22",
+   "e": "2026-12-27",
+   "fee": 27000,
+   "note": "사전예약 27,000원",
+   "tags": [
+    "가족",
+    "대학로",
+    "데이트",
+    "아이",
+    "영감",
+    "친구"
+   ],
+   "d": "연극 · 후암스테이지 (후암스테이지 (구. 마라카 3관, 오씨어터))",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308849_261214_122737.gif",
+   "art": "img/gwangju-mime.webp",
+   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017289",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308849",
+   "time": "화요일 ~ 목요일(19:30), 토요일 ~ 일요일(15:00,18:00), HOL(15:00,18:00)",
+   "runtime": "1시간 40분",
+   "age": "만 5세 이상",
+   "agemin": 5,
+   "cast": "김충실, 박재련, 구서하, 박득환, 공주현, 김서진, 박제니",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308849_202612141227375523.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308849_202612141227375492.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308849_202612141227375461.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308849_202612141227375430.jpg"
+   ],
+   "src": "kopis",
+   "seats": 115,
+   "addr": "서울특별시 종로구 대학로11길 23 (명륜4가)"
   },
   {
    "id": "kopis-pf306677",
@@ -21372,6 +18850,38 @@
    "src": "kopis",
    "seats": 160,
    "addr": "인천광역시 남구 수봉안길 78 (숭의동)"
+  },
+  {
+   "id": "kopis-pf308918",
+   "t": "12만KM [대구]",
+   "cat": "theater",
+   "region": "대구",
+   "venue": "꿈꾸는씨어터",
+   "s": "2026-12-23",
+   "e": "2026-12-27",
+   "fee": 30000,
+   "note": "전석 30,000원",
+   "tags": [
+    "데이트",
+    "영감",
+    "친구"
+   ],
+   "d": "연극 · 꿈꾸는씨어터",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308918_261214_152625.gif",
+   "art": "img/daehakro-duo.webp",
+   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017476",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308918",
+   "time": "수요일 ~ 목요일(20:00), 토요일(15:00,19:30), 일요일(15:00), HOL(15:00,19:30)",
+   "runtime": "1시간 40분",
+   "age": "만 12세 이상",
+   "agemin": 12,
+   "cast": "이연진, 정성태, 변준성, 남준우, 조용채, 김태영, 김예린",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308918_202612140326259160.jpg"
+   ],
+   "src": "kopis",
+   "seats": 120,
+   "addr": "대구광역시 남구 현충로 148 (대명동)"
   },
   {
    "id": "kopis-pf307512",
@@ -22226,6 +19736,38 @@
    "addr": "서울특별시 중구 을지로 170 (을지로4가)"
   },
   {
+   "id": "kopis-pf308887",
+   "t": "하회: 신령한 탈 이야기 [안동]",
+   "cat": "dance",
+   "region": "경북",
+   "venue": "안동문화예술의전당 (백조홀)",
+   "s": "2026-12-23",
+   "e": "2026-12-23",
+   "fee": 5000,
+   "note": "전석 5,000원",
+   "tags": [
+    "아이",
+    "영감",
+    "조용한"
+   ],
+   "d": "무용(서양/한국무용) · 안동문화예술의전당 (백조홀)",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308887_261214_141007.png",
+   "art": "img/gwangju-mime.webp",
+   "url": "https://www.ticketlink.co.kr/product/67610",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308887",
+   "time": "수요일(19:00)",
+   "runtime": "1시간 10분",
+   "age": "7세 이상",
+   "agemin": 7,
+   "cast": "이호준, 이은솔, 이현석, 조성진, 석지은, 구민재, 김시은",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308887_202612140210073800.jpg"
+   ],
+   "src": "kopis",
+   "seats": 276,
+   "addr": "경상북도 안동시 축제장길 66 (안흥동)"
+  },
+  {
    "id": "kopis-pf305692",
    "t": "황수미X이동규: 이토록 아름다운 겨울 [울산]",
    "cat": "classic",
@@ -22768,41 +20310,6 @@
    "addr": "서울특별시 마포구 독막로19길 46 (상수동)"
   },
   {
-   "id": "kopis-pf308483",
-   "t": "고전맞춤 다시, 쓰기 프로젝트 2. 이골 RIGOL 리딩쇼케이스",
-   "cat": "musical",
-   "region": "대전",
-   "venue": "별별마당 우금치 (관용극장)",
-   "s": "2026-12-24",
-   "e": "2026-12-26",
-   "fee": 20000,
-   "note": "전석 20,000원",
-   "tags": [
-    "데이트",
-    "창작",
-    "친구",
-    "활기"
-   ],
-   "d": "뮤지컬 · 별별마당 우금치 (관용극장)",
-   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308483_261208_132345.jpg",
-   "art": "img/daegu-musical.webp",
-   "url": "https://booking.naver.com/booking/12/bizes/1108419",
-   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308483",
-   "time": "목요일(19:30), 금요일(19:30), 토요일(19:30)",
-   "runtime": "1시간 15분",
-   "age": "12세 이상",
-   "agemin": 12,
-   "cast": "남명옥, 이우진, 김경탁, 최은정, 심지혜, 최한솔, 김혜란",
-   "intro": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308483_202612080120450002.png",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308483_202612080120449521.png",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308483_202612080120449400.png"
-   ],
-   "src": "kopis",
-   "seats": 100,
-   "addr": "대전광역시 중구 중앙로112번길 15(대흥동)"
-  },
-  {
    "id": "kopis-pf308606",
    "t": "공간결 하우스 콘서트 vol.9, 플레이하우스: Christmas Concert [부산]",
    "cat": "classic",
@@ -22835,6 +20342,42 @@
    ],
    "src": "kopis",
    "addr": "부산광역시 수영구 광안해변로370번길 9-8 (민락동)"
+  },
+  {
+   "id": "kopis-pf308878",
+   "t": "굿바이, 네버랜드",
+   "cat": "musical",
+   "region": "서울",
+   "venue": "모두예술극장",
+   "s": "2026-12-24",
+   "e": "2026-12-27",
+   "fee": 30000,
+   "note": "전석 30,000원",
+   "tags": [
+    "데이트",
+    "아이",
+    "창작",
+    "친구",
+    "활기"
+   ],
+   "d": "뮤지컬 · 모두예술극장",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308878_261214_134722.jpg",
+   "art": "img/daegu-musical.webp",
+   "url": "https://www.moduarttheater.or.kr/product/performance/253054",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308878",
+   "time": "목요일(19:00), 금요일(14:00,19:00), 토요일 ~ 일요일(14:00)",
+   "runtime": "1시간 20분",
+   "age": "7세 이상",
+   "agemin": 7,
+   "cast": "이한길, 한소라, 정범진, 채승원, 이영석, 정현수, 안휘목",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308878_202612140147224632.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308878_202612140147224571.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308878_202612140147224450.png"
+   ],
+   "src": "kopis",
+   "seats": 259,
+   "addr": "서울특별시 서대문구 충정로 7 (충정로3가)"
   },
   {
    "id": "kopis-pf308388",
@@ -22968,6 +20511,42 @@
    "src": "kopis",
    "seats": 187,
    "addr": "서울특별시 강남구 선릉로111길 6 (논현동)"
+  },
+  {
+   "id": "kopis-pf308483",
+   "t": "낭독쇼케이스, 이골 RIGOL",
+   "cat": "musical",
+   "region": "대전",
+   "venue": "별별마당 우금치 (관용극장)",
+   "s": "2026-12-24",
+   "e": "2026-12-26",
+   "fee": 20000,
+   "note": "전석 20,000원",
+   "tags": [
+    "낭독",
+    "데이트",
+    "창작",
+    "친구",
+    "활기"
+   ],
+   "d": "뮤지컬 · 별별마당 우금치 (관용극장)",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308483_261208_132345.jpg",
+   "art": "img/daegu-musical.webp",
+   "url": "https://booking.naver.com/booking/12/bizes/1108419",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308483",
+   "time": "목요일(19:30), 금요일(19:30), 토요일(19:30)",
+   "runtime": "1시간 15분",
+   "age": "12세 이상",
+   "agemin": 12,
+   "cast": "남명옥, 이우진, 김경탁, 최은정, 심지혜, 최한솔, 김혜란",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308483_202612080120450002.png",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308483_202612080120449521.png",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308483_202612080120449400.png"
+   ],
+   "src": "kopis",
+   "seats": 100,
+   "addr": "대전광역시 중구 중앙로112번길 15(대흥동)"
   },
   {
    "id": "kopis-pf298204",
@@ -24627,6 +22206,39 @@
    "addr": "경상북도 포항시 남구 희망대로 850 (대도동)"
   },
   {
+   "id": "kopis-pf308832",
+   "t": "로맨틱 펀치 단독 공연: 118번째 로맨틱 파티 [서울]",
+   "cat": "music",
+   "region": "서울",
+   "venue": "사운드시티 (라이브홀 )",
+   "s": "2026-12-25",
+   "e": "2026-12-25",
+   "fee": 55000,
+   "note": "전석 55,000원",
+   "tags": [
+    "데이트",
+    "로맨스",
+    "친구",
+    "활기"
+   ],
+   "d": "대중음악 · 사운드시티 (라이브홀 )",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308832_261214_110320.jpg",
+   "art": "img/hongdae-indie.webp",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214493",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308832",
+   "time": "금요일(18:00)",
+   "runtime": "3시간",
+   "age": "12세 이상",
+   "agemin": 12,
+   "cast": "배인혁, 강호윤, 권영환, 고용진, 정성원, 손효민, 하경호",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308832_202612141103202180.jpg"
+   ],
+   "src": "kopis",
+   "seats": 200,
+   "addr": "서울특별시 서대문구 명물길 40 (창천동)"
+  },
+  {
    "id": "kopis-pf304280",
    "t": "루돌프와 산타할아버지 [서울 강북]",
    "cat": "kids",
@@ -24653,6 +22265,7 @@
    "runtime": "1시간",
    "age": "24개월 이상",
    "agemin": 2,
+   "cast": "유병선, 이선호, 조우리, 김도하, 강지영",
    "intro": [
     "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304280_202610231238354270.jpg"
    ],
@@ -25257,6 +22870,40 @@
    "addr": "서울특별시 종로구 대학로12길 63 (동숭동)"
   },
   {
+   "id": "kopis-pf308928",
+   "t": "알사탕 [천안]",
+   "cat": "kids",
+   "region": "충남",
+   "venue": "천안어린이꿈누리터 (구. 천안시 어린이 회관) (꿈누리대공연장)",
+   "s": "2026-12-25",
+   "e": "2026-12-27",
+   "fee": 10000,
+   "note": "전석 10,000원",
+   "tags": [
+    "가족",
+    "데이트",
+    "아이",
+    "창작",
+    "친구",
+    "활기"
+   ],
+   "d": "뮤지컬 · 천안어린이꿈누리터 (구. 천안시 어린이 회관) (꿈누리대공연장)",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308928_261214_162039.png",
+   "art": "img/gwangju-mime.webp",
+   "url": "https://www.cachildren.kr/prog/pfm/kor/sub06_02/view.do?moon_p_idx=375",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308928",
+   "time": "금요일(11:00,15:00), 토요일 ~ 일요일(11:00,15:00)",
+   "runtime": "1시간",
+   "age": "만 4세 이상",
+   "agemin": 4,
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308928_202612140420397870.png"
+   ],
+   "src": "kopis",
+   "seats": 296,
+   "addr": "충청남도 천안시 동남구 옛시청길 39 (문화동)"
+  },
+  {
    "id": "kopis-pf306727",
    "t": "어린이 마술콘서트 [대구 달성]",
    "cat": "kids",
@@ -25516,6 +23163,41 @@
    "src": "kopis",
    "seats": 60,
    "addr": "대구광역시 달성군 화원읍 비슬로520길 6"
+  },
+  {
+   "id": "kopis-pf308639",
+   "t": "춘천 실내악 페스티벌, 바리톤 고재선 독창회: 겨울의 노래",
+   "cat": "classic",
+   "region": "강원",
+   "venue": "예나아트홀 (공연장)",
+   "s": "2026-12-25",
+   "e": "2026-12-25",
+   "fee": 20000,
+   "note": "전석 20,000원",
+   "tags": [
+    "데이트",
+    "아이",
+    "조용한",
+    "축제"
+   ],
+   "d": "서양음악(클래식) · 예나아트홀 (공연장)",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308639_261210_102825.jpg",
+   "art": "img/house-quartet.webp",
+   "url": "https://booking.naver.com/booking/5/bizes/961677",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308639",
+   "time": "금요일(17:00)",
+   "runtime": "1시간",
+   "age": "만 7세 이상",
+   "agemin": 7,
+   "cast": "고재선, 강혜인, 이효영, 정다운",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308639_202612101028250852.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308639_202612101028250811.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308639_202612101028250760.jpg"
+   ],
+   "src": "kopis",
+   "seats": 80,
+   "addr": "강원특별자치도 춘천시 동면 노루목길 8-5"
   },
   {
    "id": "kopis-pf308727",
@@ -27012,6 +24694,39 @@
    "addr": "서울특별시 강서구 가로공원로 195 (화곡동)"
   },
   {
+   "id": "kopis-pf308356",
+   "t": "오발탄",
+   "cat": "theater",
+   "region": "서울",
+   "venue": "창작플랫폼 경험과 상상",
+   "s": "2026-12-26",
+   "e": "2027-01-03",
+   "fee": 40000,
+   "note": "전석 40,000원",
+   "tags": [
+    "데이트",
+    "영감",
+    "친구"
+   ],
+   "d": "연극 · 창작플랫폼 경험과 상상",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308356_261207_143223.gif",
+   "art": "img/daehakro-duo.webp",
+   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017235",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308356",
+   "time": "월요일 ~ 목요일(19:30), 토요일 ~ 일요일(16:00), HOL(16:00)",
+   "runtime": "1시간 25분",
+   "age": "14세 이상",
+   "agemin": 14,
+   "cast": "강지은, 구태민, 김가빈, 김민성, 박서영, 연송하, 유독현",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308356_202612140430067140.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308356_202612140430067211.jpg"
+   ],
+   "src": "kopis",
+   "seats": 50,
+   "addr": "서울특별시 영등포구 선유동2로 56 (당산동5가, 유원제일2차아파트)"
+  },
+  {
    "id": "kopis-pf307309",
    "t": "오직목소리 연말공연: 목소리만",
    "cat": "music",
@@ -27072,6 +24787,40 @@
    ],
    "src": "kopis",
    "addr": "서울특별시 강남구 영동대로131길 14 (청담동, 청담동테라스)"
+  },
+  {
+   "id": "kopis-pf308847",
+   "t": "웨어 해드 잇 곤? [대학로]",
+   "cat": "theater",
+   "region": "서울",
+   "venue": "미래아트홀",
+   "s": "2026-12-26",
+   "e": "2026-12-27",
+   "fee": 20000,
+   "note": "전석 20,000원",
+   "tags": [
+    "대학로",
+    "데이트",
+    "아이",
+    "영감",
+    "친구"
+   ],
+   "d": "연극 · 미래아트홀",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308847_261214_114221.jpg",
+   "art": "img/daehakro-duo.webp",
+   "url": "https://playticket.co.kr/nav/detail.html?idx=4766",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308847",
+   "time": "토요일(15:00,19:00), 일요일(15:00)",
+   "runtime": "1시간 10분",
+   "age": "만 7세 이상",
+   "agemin": 7,
+   "cast": "임석현, 김민채, 장하영, 김현동, 고유진, 이서연",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308847_202612141142211210.jpg"
+   ],
+   "src": "kopis",
+   "seats": 70,
+   "addr": "서울특별시 종로구 창경궁로35길 26 (혜화동)"
   },
   {
    "id": "kopis-pf307984",
@@ -28295,6 +26044,37 @@
    "addr": "서울특별시 마포구 어울마당로 65 (서교동)"
   },
   {
+   "id": "kopis-pf308844",
+   "t": "우체국 소년 아말과 빈 침대의 아이들 [춘천]",
+   "cat": "theater",
+   "region": "강원",
+   "venue": "KT&G 상상마당 [춘천] (로비)",
+   "s": "2026-12-27",
+   "e": "2026-12-27",
+   "fee": 20000,
+   "note": "전석 20,000원",
+   "tags": [
+    "데이트",
+    "영감",
+    "친구"
+   ],
+   "d": "연극 · KT&G 상상마당 [춘천] (로비)",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308844_261214_113429.png",
+   "art": "img/daehakro-duo.webp",
+   "url": "https://playticket.co.kr/nav/detail.html?idx=4840",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308844",
+   "time": "일요일(17:15,19:00)",
+   "runtime": "50분",
+   "age": "10세 이상",
+   "agemin": 10,
+   "cast": "장예지, 김현섭, 여설희, 신인선",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308844_202612141134290330.jpg"
+   ],
+   "src": "kopis",
+   "addr": "강원도 춘천시 스포츠타운길399번길 25 (삼천동)"
+  },
+  {
    "id": "kopis-pf307668",
    "t": "이병찬 연말 단독 콘서트: Rollinghall Stage",
    "cat": "music",
@@ -28652,6 +26432,73 @@
    ],
    "src": "kopis",
    "addr": "서울특별시 성북구 동소문로 65-2 (동소문동4가)"
+  },
+  {
+   "id": "kopis-pf308910",
+   "t": "먼데이프로젝트 시즌9, SHOUT OUT: ATO X 피싱걸스 X 화노",
+   "cat": "music",
+   "region": "서울",
+   "venue": "우무지",
+   "s": "2026-12-28",
+   "e": "2026-12-28",
+   "fee": 33000,
+   "note": "스탠딩 33,000원",
+   "tags": [
+    "데이트",
+    "아이",
+    "친구",
+    "활기"
+   ],
+   "d": "대중음악 · 우무지",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308910_261214_150823.jpg",
+   "art": "img/hongdae-indie.webp",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214501",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308910",
+   "time": "월요일(19:30)",
+   "runtime": "2시간 20분",
+   "age": "전체 관람가",
+   "agemin": 0,
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308910_202612140308235860.jpg"
+   ],
+   "src": "kopis",
+   "seats": 100,
+   "addr": "서울특별시 마포구 독막로8길 7 (합정동)"
+  },
+  {
+   "id": "kopis-pf308936",
+   "t": "피아니스트 고다연, Beyond Dimensions: 차원을 넘어",
+   "cat": "classic",
+   "region": "서울",
+   "venue": "콘서트홀 나누",
+   "s": "2026-12-28",
+   "e": "2026-12-28",
+   "fee": 20000,
+   "note": "전석 20,000원",
+   "tags": [
+    "데이트",
+    "아이",
+    "조용한"
+   ],
+   "d": "서양음악(클래식) · 콘서트홀 나누",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308936_261214_165359.jpg",
+   "art": "img/house-quartet.webp",
+   "url": "https://booking.naver.com/booking/12/bizes/1269745",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308936",
+   "time": "월요일(17:00)",
+   "runtime": "1시간",
+   "age": "전체 관람가",
+   "agemin": 0,
+   "cast": "고다연",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308936_202612140453591144.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308936_202612140453591093.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308936_202612140453591062.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308936_202612140453590941.jpg"
+   ],
+   "src": "kopis",
+   "seats": 50,
+   "addr": "서울특별시 마포구 망원로 66 (망원동)"
   },
   {
    "id": "kopis-pf307903",
@@ -29141,6 +26988,37 @@
    "src": "kopis",
    "seats": 231,
    "addr": "서울특별시 서초구 남부순환로 2364 (서초동) 국립국악원"
+  },
+  {
+   "id": "kopis-pf308823",
+   "t": "제3회 대구플루트앙상블 정기연주회: 겨울이야기 [대구]",
+   "cat": "classic",
+   "region": "대구",
+   "venue": "대구콘서트하우스 (챔버홀 (소공연장) )",
+   "s": "2026-12-29",
+   "e": "2026-12-29",
+   "fee": 10000,
+   "note": "전석 10,000원",
+   "tags": [
+    "데이트",
+    "아이",
+    "조용한"
+   ],
+   "d": "서양음악(클래식) · 대구콘서트하우스 (챔버홀 (소공연장) )",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308823_261214_103032.jpg",
+   "art": "img/house-quartet.webp",
+   "url": "https://booking.naver.com/booking/12/bizes/1800530",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308823",
+   "time": "화요일(19:30)",
+   "runtime": "1시간 30분",
+   "age": "만 5세 이상",
+   "agemin": 5,
+   "cast": "최희원, 김윤여, 임종필, 변기섭, 나채은, 김진아, 이수정",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308823_202612141030329170.jpg"
+   ],
+   "src": "kopis",
+   "addr": "대구광역시 중구 태평로 141 (태평로2가)"
   },
   {
    "id": "kopis-pf306671",
@@ -29665,6 +27543,41 @@
    "addr": "서울특별시 서초구 남부순환로317길 31 (서초동)"
   },
   {
+   "id": "kopis-pf308896",
+   "t": "클라리네티스트 이한나 & 피아니스트 정은송, 우리에게 익숙한 음악, 조금은 새로운 이야기",
+   "cat": "classic",
+   "region": "서울",
+   "venue": "콘서트홀 나누",
+   "s": "2026-12-30",
+   "e": "2026-12-30",
+   "fee": 20000,
+   "note": "전석 20,000원",
+   "tags": [
+    "데이트",
+    "아이",
+    "조용한"
+   ],
+   "d": "서양음악(클래식) · 콘서트홀 나누",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308896_261214_143517.jpg",
+   "art": "img/house-quartet.webp",
+   "url": "https://booking.naver.com/booking/12/bizes/1269745",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308896",
+   "time": "수요일(19:00)",
+   "runtime": "1시간",
+   "age": "전체 관람가",
+   "agemin": 0,
+   "cast": "이한나, 정은송",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308896_202612140235170260.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308896_202612140235170301.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308896_202612140235170322.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308896_202612140235170353.jpg"
+   ],
+   "src": "kopis",
+   "seats": 50,
+   "addr": "서울특별시 마포구 망원로 66 (망원동)"
+  },
+  {
    "id": "kopis-pf307232",
    "t": "푸르지오 아트홀 수요초대석 53. 조한 플룻트 독주회: 플루트가 노래하는 오페라, Opera in the Air",
    "cat": "classic",
@@ -29914,6 +27827,37 @@
    "addr": "서울특별시 강남구 남부순환로378길 34-9 (도곡동)"
   },
   {
+   "id": "kopis-pf308915",
+   "t": "The Kandle [시흥]",
+   "cat": "classic",
+   "region": "경기",
+   "venue": "시흥ABC행복학습센터 (어울림소극장)",
+   "s": "2026-12-31",
+   "e": "2026-12-31",
+   "fee": 40000,
+   "note": "전석 40,000원",
+   "tags": [
+    "데이트",
+    "아이",
+    "조용한"
+   ],
+   "d": "[공연소개] 12월, The Kandle in 시흥 어울림소극장 2026년의 마지막 날, 수많은 캔들의 따뜻한 불빛과 아름다운 클래식 선율이 함께하는 더캔들 송년 콘서트가 시흥을 찾아갑니다. 지브리와 디즈니의 명곡부터 아름다운 캐롤까지, 소중한 사람들과 함께 특별한 한 해의 마지막을…",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308915_261214_152227.png",
+   "art": "img/house-quartet.webp",
+   "url": "https://booking.naver.com/booking/12/bizes/941937",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308915",
+   "time": "목요일(19:00)",
+   "runtime": "1시간",
+   "age": "만 5세 이상",
+   "agemin": 5,
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308915_202612140322276350.png"
+   ],
+   "src": "kopis",
+   "seats": 85,
+   "addr": "경기도 시흥시 소래산길 11 (대야동)"
+  },
+  {
    "id": "kopis-pf305211",
    "t": "김사월 연말 단독 공연: 밖은 너무 추워 나는",
    "cat": "music",
@@ -30146,6 +28090,38 @@
    "src": "kopis",
    "seats": 109,
    "addr": "서울특별시 종로구 대학로14길 18-2 (혜화동)"
+  },
+  {
+   "id": "kopis-pf308859",
+   "t": "FLIP PLAY VOL.9",
+   "cat": "music",
+   "region": "서울",
+   "venue": "아스트라홀",
+   "s": "2027-01-01",
+   "e": "2027-01-01",
+   "fee": 25000,
+   "note": "현장판매 30,000원, 사전예약 25,000원",
+   "tags": [
+    "데이트",
+    "아이",
+    "친구",
+    "활기"
+   ],
+   "d": "대중음악 · 아스트라홀",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308859_261214_130857.jpg",
+   "art": "img/hongdae-indie.webp",
+   "url": "https://azito.kr/genba/4691",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308859",
+   "time": "금요일(16:30)",
+   "runtime": "3시간 20분",
+   "age": "전체 관람가",
+   "agemin": 0,
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308859_202612140108577640.jpg"
+   ],
+   "src": "kopis",
+   "seats": 150,
+   "addr": "서울특별시 마포구 동교로22길 14 (서교동)"
   },
   {
    "id": "kopis-pf307091",
@@ -30446,6 +28422,40 @@
    "src": "kopis",
    "seats": 190,
    "addr": "경기도 수원시 팔달구 인계로 123 (인계동)"
+  },
+  {
+   "id": "kopis-pf308864",
+   "t": "알라딘과 요술램프 [창원]",
+   "cat": "kids",
+   "region": "경남",
+   "venue": "창원과학체험관 (다목적강당)",
+   "s": "2027-01-02",
+   "e": "2027-02-28",
+   "fee": 35000,
+   "note": "전석 35,000원",
+   "tags": [
+    "가족",
+    "데이트",
+    "아이",
+    "창작",
+    "친구",
+    "활기"
+   ],
+   "d": "뮤지컬 · 창원과학체험관 (다목적강당)",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308864_261214_131619.png",
+   "art": "img/gwangju-mime.webp",
+   "url": "https://booking.naver.com/booking/12/bizes/1391926",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308864",
+   "time": "토요일 ~ 일요일(11:00,14:00), HOL(11:00,14:00)",
+   "runtime": "45분",
+   "age": "전체 관람가",
+   "agemin": 0,
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308864_202612140116196090.jpg"
+   ],
+   "src": "kopis",
+   "seats": 160,
+   "addr": "경상남도 창원시 성산구 충혼로72번길 16 (중앙동)"
   },
   {
    "id": "kopis-pf305907",
@@ -30775,6 +28785,38 @@
    "addr": "대구광역시 달서구 공원순환로 201 (성당동)"
   },
   {
+   "id": "kopis-pf308924",
+   "t": "타르튀프: 위선자의 몸",
+   "cat": "theater",
+   "region": "서울",
+   "venue": "서강대 메리홀 (소극장)",
+   "s": "2027-01-03",
+   "e": "2027-01-14",
+   "fee": 40000,
+   "note": "R석 60,000원, S석 40,000원",
+   "tags": [
+    "데이트",
+    "영감",
+    "친구"
+   ],
+   "d": "연극 · 서강대 메리홀 (소극장)",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308924_261214_155621.gif",
+   "art": "img/daehakro-duo.webp",
+   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017678",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308924",
+   "time": "월요일 ~ 금요일(19:00), 토요일 ~ 일요일(16:00)",
+   "runtime": "2시간 35분",
+   "age": "만 16세 이상",
+   "agemin": 16,
+   "cast": "류태영, 장세현, 조이제, 이시환, 채정우, 곽수진, 이보영",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308924_202612140356212670.jpg"
+   ],
+   "src": "kopis",
+   "seats": 100,
+   "addr": "서울특별시 마포구 백범로 35 서강대학교"
+  },
+  {
    "id": "kopis-pf307828",
    "t": "PIXEL PARTY vol.4",
    "cat": "music",
@@ -31078,6 +29120,38 @@
    "addr": "서울특별시 종로구 대학로12길 63 (동숭동)"
   },
   {
+   "id": "kopis-pf308911",
+   "t": "헤르만아트홀 기획연주, EON 콰르텟 리사이틀",
+   "cat": "classic",
+   "region": "서울",
+   "venue": "헤르만아트홀",
+   "s": "2027-01-06",
+   "e": "2027-01-06",
+   "fee": 30000,
+   "note": "전석 30,000원",
+   "tags": [
+    "데이트",
+    "아이",
+    "조용한"
+   ],
+   "d": "[PROGRAM] Dmitri Shostakovich (1906-1975) String Quartet No. 8 in C minor, Op. 110 I. Largo II. Allegro molto III. Allegretto IV. Largo V. Largo INTERMISSION M…",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308911_261214_150857.png",
+   "art": "img/house-quartet.webp",
+   "url": "https://booking.naver.com/booking/5/bizes/1417626",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308911",
+   "time": "수요일(19:30)",
+   "runtime": "1시간 30분",
+   "age": "전체 관람가",
+   "agemin": 0,
+   "cast": "이우일, 이근화, 권오현, 유완",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308911_202612140308572740.png"
+   ],
+   "src": "kopis",
+   "seats": 120,
+   "addr": "서울특별시 성동구 상원6나길 24(성수동1가, 청호 서울숲 뜨레피움 오피스텔)"
+  },
+  {
    "id": "kopis-pf308081",
    "t": "Frost Children Live in Seoul",
    "cat": "music",
@@ -31139,6 +29213,40 @@
    "src": "kopis",
    "seats": 260,
    "addr": "대구광역시 중구 교동길 15 (화전동)"
+  },
+  {
+   "id": "kopis-pf308879",
+   "t": "시그널 [청주]",
+   "cat": "theater",
+   "region": "충북",
+   "venue": "소명아트홀 (구.메가폴리스아트홀)",
+   "s": "2027-01-07",
+   "e": "2027-04-25",
+   "fee": 40000,
+   "note": "전석 40,000원",
+   "tags": [
+    "데이트",
+    "영감",
+    "친구"
+   ],
+   "d": "연극 · 소명아트홀 (구.메가폴리스아트홀)",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308879_261214_135141.jpg",
+   "art": "img/daehakro-duo.webp",
+   "url": "https://nol.yanolja.com/ticket/products/26017398",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308879",
+   "time": "월요일(17:00), 목요일 ~ 금요일(17:00), 토요일(14:30,17:00), 일요일(14:30)",
+   "runtime": "1시간 10분",
+   "age": "만 13세 이상",
+   "agemin": 13,
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308879_202612140151420183.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308879_202612140151420162.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308879_202612140151420121.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308879_202612140151420010.jpg"
+   ],
+   "src": "kopis",
+   "seats": 112,
+   "addr": "충청북도 청주시 상당구 중앙로 30 (북문로2가)"
   },
   {
    "id": "kopis-pf305040",
@@ -31692,6 +29800,42 @@
    "addr": "충청남도 아산시 남부로 92 (용화동)"
   },
   {
+   "id": "kopis-pf308839",
+   "t": "겨울이야기 [전남광주]",
+   "cat": "kids",
+   "region": "광주·전남",
+   "venue": "광주디자인센터 (이벤트홀)",
+   "s": "2027-01-09",
+   "e": "2027-01-09",
+   "fee": 30000,
+   "note": "전석 30,000원",
+   "tags": [
+    "가족",
+    "데이트",
+    "아이",
+    "창작",
+    "친구",
+    "활기"
+   ],
+   "d": "뮤지컬 · 광주디자인센터 (이벤트홀)",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308839_261214_112016.jpg",
+   "art": "img/gwangju-mime.webp",
+   "url": "https://www.ticketlink.co.kr/product/67573",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308839",
+   "time": "토요일(11:00,13:00,15:00)",
+   "runtime": "1시간",
+   "age": "전체 관람가",
+   "agemin": 0,
+   "cast": "한혁수, 이근희, 이희광, 김세준, 신민철, 이형석, 한은선",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308839_202612141120169541.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308839_202612141120169450.jpg"
+   ],
+   "src": "kopis",
+   "seats": 300,
+   "addr": "전남광주통합특별시 북구 첨단과기로176번길 27 (오룡동)"
+  },
+  {
    "id": "kopis-pf308668",
    "t": "그_냥 단독 콘서트: 시_지 : 때맞춰 이르다",
    "cat": "music",
@@ -31891,6 +30035,41 @@
    "addr": "경기도 안산시 상록구 본오로 182 (본오동)"
   },
   {
+   "id": "kopis-pf308837",
+   "t": "오리지널 과학마술콘서트 시즌1 [전주]",
+   "cat": "kids",
+   "region": "전북",
+   "venue": "전주한벽문화관 (한벽공연장)",
+   "s": "2027-01-09",
+   "e": "2027-01-30",
+   "fee": 40000,
+   "note": "전석 40,000원",
+   "tags": [
+    "가족",
+    "마술",
+    "아이",
+    "활기"
+   ],
+   "d": "서커스/마술 · 전주한벽문화관 (한벽공연장)",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308837_261214_111329.gif",
+   "art": "img/gwangju-mime.webp",
+   "url": "https://booking.naver.com/booking/12/bizes/1665404",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308837",
+   "time": "화요일 ~ 목요일(11:00), 금요일(11:00,14:00), 토요일(11:00,14:00,16:30)",
+   "runtime": "1시간 5분",
+   "age": "24개월 이상",
+   "agemin": 2,
+   "cast": "장종우",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308837_202612141115040970.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308837_202612141113293611.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308837_202612141113293360.jpg"
+   ],
+   "src": "kopis",
+   "seats": 235,
+   "addr": "전라북도 전주시 완산구 전주천동로 20 - 0 전통문화센터"
+  },
+  {
    "id": "kopis-pf306373",
    "t": "월간연주자, 클래식 기타리스트 장준화 (1월)",
    "cat": "classic",
@@ -31920,6 +30099,37 @@
    ],
    "src": "kopis",
    "addr": "서울특별시 강남구 영동대로131길 14 (청담동, 청담동테라스)"
+  },
+  {
+   "id": "kopis-pf308866",
+   "t": "이야기해결단 모여라! (1월)",
+   "cat": "theater",
+   "region": "서울",
+   "venue": "Bibistudio",
+   "s": "2027-01-09",
+   "e": "2027-01-09",
+   "fee": 35000,
+   "note": "전석 35,000원",
+   "tags": [
+    "데이트",
+    "영감",
+    "친구"
+   ],
+   "d": "연극 · Bibistudio",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308866_261214_131955.png",
+   "art": "img/daehakro-duo.webp",
+   "url": "https://booking.naver.com/booking/12/bizes/237407",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308866",
+   "time": "토요일(10:30)",
+   "runtime": "2시간",
+   "age": "만 8세 이상",
+   "agemin": 8,
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308866_202612140119557660.png"
+   ],
+   "src": "kopis",
+   "seats": 12,
+   "addr": "서울특별시 은평구 갈현로 250 (갈현동)"
   },
   {
    "id": "kopis-pf305083",
@@ -32618,6 +30828,41 @@
    "addr": "서울특별시 마포구 어울마당로 35 (서교동) 지하 1층"
   },
   {
+   "id": "kopis-pf308836",
+   "t": "British GROOVE: 영국 재즈기타리스트 Lee Jones 내한 그루브공연",
+   "cat": "music",
+   "region": "서울",
+   "venue": "재즈클럽 그루브",
+   "s": "2027-01-15",
+   "e": "2027-01-15",
+   "fee": 20000,
+   "note": "전석 20,000원",
+   "tags": [
+    "내한",
+    "데이트",
+    "아이",
+    "재즈",
+    "친구",
+    "활기"
+   ],
+   "d": "대중음악 · 재즈클럽 그루브",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308836_261214_111328.gif",
+   "art": "img/hongdae-indie.webp",
+   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017650",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308836",
+   "time": "금요일(20:00)",
+   "runtime": "1시간 40분",
+   "age": "전체 관람가",
+   "agemin": 0,
+   "cast": "이지은, 신의성, 손승우",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308836_202612141113289540.jpg"
+   ],
+   "src": "kopis",
+   "seats": 70,
+   "addr": "서울특별시 서초구 신반포로47길 52 (잠원동)"
+  },
+  {
    "id": "kopis-pf307957",
    "t": "그 집앞 이재성의 추억찾기",
    "cat": "music",
@@ -32880,6 +31125,40 @@
    "src": "kopis",
    "seats": 200,
    "addr": "경기도 광명시 하안로288번길 15 (하안동)"
+  },
+  {
+   "id": "kopis-pf308900",
+   "t": "미국 프린스턴대 아카펠라 그룹 카젠재머스 내한공연",
+   "cat": "music",
+   "region": "서울",
+   "venue": "아트센터 림 (아트홀)",
+   "s": "2027-01-16",
+   "e": "2027-01-16",
+   "fee": 25000,
+   "note": "전석 25,000원",
+   "tags": [
+    "내한",
+    "데이트",
+    "친구",
+    "활기"
+   ],
+   "d": "대중음악 · 아트센터 림 (아트홀)",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308900_261214_144520.gif",
+   "art": "img/hongdae-indie.webp",
+   "url": "https://www.ticketlink.co.kr/product/67601",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308900",
+   "time": "토요일(16:00)",
+   "runtime": "1시간",
+   "age": "만 8세 이상",
+   "agemin": 8,
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308900_202612140245205832.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308900_202612140245205781.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308900_202612140245205730.jpg"
+   ],
+   "src": "kopis",
+   "seats": 120,
+   "addr": "서울특별시 종로구 율곡로3길 77 (소격동)"
   },
   {
    "id": "kopis-pf307046",
@@ -33541,6 +31820,40 @@
    "addr": "부산광역시 강서구 명지국제1로 141 (명지동)"
   },
   {
+   "id": "kopis-pf308875",
+   "t": "달콤팡팡 솜사탕 마법공장 [하남]",
+   "cat": "kids",
+   "region": "경기",
+   "venue": "한홀 소극장",
+   "s": "2027-01-19",
+   "e": "2027-01-31",
+   "fee": 40000,
+   "note": "전석 40,000원",
+   "tags": [
+    "가족",
+    "마술",
+    "아이",
+    "활기"
+   ],
+   "d": "서커스/마술 · 한홀 소극장",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308875_261214_133921.png",
+   "art": "img/gwangju-mime.webp",
+   "url": "https://booking.naver.com/booking/12/bizes/1048555",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308875",
+   "time": "토요일 ~ 일요일(11:00,14:00)",
+   "age": "24개월 이상",
+   "agemin": 2,
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308875_202612140139215034.png",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308875_202612140139214963.png",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308875_202612140139214872.png",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308875_202612140139214821.png"
+   ],
+   "src": "kopis",
+   "seats": 96,
+   "addr": "경기도 하남시 신장로 58(천현동)"
+  },
+  {
    "id": "kopis-pf308162",
    "t": "낙동아트센터 개관1주년 페스티벌, 시그니처 아티스트 Ⅱ. 여명의 확장: 세계로 향하는 젊은 음악가들의 만남, 열정과 감동의 하모니 [부산]",
    "cat": "classic",
@@ -33773,6 +32086,38 @@
    "addr": "경기도 구리시 아차산로 453"
   },
   {
+   "id": "kopis-pf308852",
+   "t": "마술사 제이티의 과학실험실: 과학마술쇼 [구미]",
+   "cat": "kids",
+   "region": "경북",
+   "venue": "구미시문화예술회관 (소공연장)",
+   "s": "2027-01-23",
+   "e": "2027-01-23",
+   "fee": 25000,
+   "note": "전석 25,000원",
+   "tags": [
+    "가족",
+    "마술",
+    "아이",
+    "활기"
+   ],
+   "d": "서커스/마술 · 구미시문화예술회관 (소공연장)",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308852_261214_123937.jpg",
+   "art": "img/gwangju-mime.webp",
+   "url": "https://booking.naver.com/booking/12/bizes/840121",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308852",
+   "time": "토요일(14:00)",
+   "runtime": "1시간",
+   "age": "전체 관람가",
+   "agemin": 0,
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308852_202612141239373180.jpg"
+   ],
+   "src": "kopis",
+   "seats": 283,
+   "addr": "경상북도 구미시 송정대로 89 (송정동 75)"
+  },
+  {
    "id": "kopis-pf307742",
    "t": "매직랜드 하이라이트쇼 [울산]",
    "cat": "kids",
@@ -34001,6 +32346,38 @@
    "src": "kopis",
    "seats": 160,
    "addr": "서울특별시 마포구 와우산로25길 6 (서교동)"
+  },
+  {
+   "id": "kopis-pf308897",
+   "t": "마술사 제이티의 과학실험실: 과학마술쇼 [인천]",
+   "cat": "kids",
+   "region": "인천",
+   "venue": "트라이보울 (공연장 (2층) )",
+   "s": "2027-01-24",
+   "e": "2027-01-24",
+   "fee": 25000,
+   "note": "전석 25,000원",
+   "tags": [
+    "가족",
+    "마술",
+    "아이",
+    "활기"
+   ],
+   "d": "서커스/마술 · 트라이보울 (공연장 (2층) )",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308897_261214_143142.jpg",
+   "art": "img/gwangju-mime.webp",
+   "url": "https://booking.naver.com/booking/12/bizes/840121",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308897",
+   "time": "일요일(14:00)",
+   "runtime": "1시간",
+   "age": "전체 관람가",
+   "agemin": 0,
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308897_202612140231424440.jpg"
+   ],
+   "src": "kopis",
+   "seats": 300,
+   "addr": "인천광역시 연수구 인천타워대로 250 (송도동)"
   },
   {
    "id": "kopis-pf305782",
@@ -34827,6 +33204,39 @@
    "addr": "대구광역시 수성구 달구벌대로 2881 (연호동)"
   },
   {
+   "id": "kopis-pf308868",
+   "t": "R.CooL 졸업기념 단독콘서트: 졸업했는데 이제 뭐하지?",
+   "cat": "music",
+   "region": "서울",
+   "venue": "파랑새극장(구. 샘터파랑새극장) (2관)",
+   "s": "2027-02-13",
+   "e": "2027-02-13",
+   "fee": 10000,
+   "note": "현장판매 15,000원, 사전예약 10,000원",
+   "tags": [
+    "대학로",
+    "데이트",
+    "친구",
+    "활기"
+   ],
+   "d": "대중음악 · 파랑새극장(구. 샘터파랑새극장) (2관)",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308868_261214_132646.jpg",
+   "art": "img/hongdae-indie.webp",
+   "url": "https://dash.gongki.com/reserve?eventId=1796964246",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308868",
+   "time": "토요일(18:00)",
+   "runtime": "2시간",
+   "age": "만 12세 이상",
+   "agemin": 12,
+   "cast": "임동욱",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308868_202612140126469010.jpg"
+   ],
+   "src": "kopis",
+   "seats": 110,
+   "addr": "서울특별시 종로구 대학로 116 (동숭동)"
+  },
+  {
    "id": "kopis-pf307642",
    "t": "겨울왕국 [울산]",
    "cat": "kids",
@@ -35054,6 +33464,39 @@
    ],
    "src": "kopis",
    "addr": "대전광역시 서구 둔산대로 201 (만년동)"
+  },
+  {
+   "id": "kopis-pf308151",
+   "t": "장성 피아노 리사이틀",
+   "cat": "classic",
+   "region": "서울",
+   "venue": "페리지홀",
+   "s": "2027-02-20",
+   "e": "2027-02-20",
+   "fee": 30000,
+   "note": "R석 70,000원, S석 50,000원, A석 30,000원",
+   "tags": [
+    "데이트",
+    "아이",
+    "조용한",
+    "피아노"
+   ],
+   "d": "[PROGRAM] Franz Liszt (1811-1886) Mephisto Waltz No. 1, S. 514 Trois etudes de concert, S. 144 No. 3 in D-flat major - Un sospiro Consolations, S. 172 No. 3 in…",
+   "img": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308151_261203_150538.gif",
+   "art": "img/house-quartet.webp",
+   "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017265",
+   "info": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308151",
+   "time": "토요일(17:00)",
+   "runtime": "2시간 15분",
+   "age": "만 5세 이상",
+   "agemin": 5,
+   "cast": "장성",
+   "intro": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308151_202612030305381980.gif"
+   ],
+   "src": "kopis",
+   "seats": 202,
+   "addr": "서울특별시 서초구 반포대로 18 (서초동)"
   },
   {
    "id": "kopis-pf308460",
