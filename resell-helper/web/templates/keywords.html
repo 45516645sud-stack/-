@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card">
+  <h1>기준값</h1>
+  <form method="post" action="/settings" class="form-grid">
+    <label>최소 순이익(원)<input type="number" name="min_profit" min="0" step="1000" value="{{ cfg.profit.min_profit }}"></label>
+    <label>번개장터 택배비(원)<input type="number" name="bunjang_shipping" min="0" step="100" value="{{ cfg.sites.bunjang.shipping_fee }}"></label>
+    <label>번개장터 수수료(%)<input type="number" name="bunjang_fee_pct" min="0" max="99" step="0.1" value="{{ (cfg.sites.bunjang.fee_rate * 100) | round(2) }}"></label>
+    <button class="primary">저장</button>
+  </form>
+</section>
+
+<section class="card">
+  <h2>키워드 추가</h2>
+  <form method="post" action="/keywords/add" class="form-grid">
+    <label>카테고리<input name="category" list="cats" required placeholder="예: 무선 이어폰"></label>
+    <datalist id="cats">{% for c in categories %}<option value="{{ c }}">{% endfor %}</datalist>
+    <label>키워드<input name="keyword" required placeholder="예: 에어팟 프로 2세대"></label>
+    <label>필수 단어 <span class="muted small">(쉼표로 구분, 비우면 키워드 단어 전부)</span><input name="must" placeholder="예: 에어팟, 프로, 2세대"></label>
+    <label>제외어 <span class="muted small">(쉼표로 구분)</span><input name="exclude" placeholder="예: 한쪽, 본체, 유닛"></label>
+    <button class="primary">추가</button>
+  </form>
+</section>
+
+<section>
+  <h2>키워드 목록 <span class="count">{{ rules | length }}</span></h2>
+  {% for r in rules %}
+  <article class="card kw">
+    <div class="row between">
+      <div><span class="tag">{{ r.category }}</span> <b>{{ r.keyword }}</b></div>
+      <form method="post" action="/keywords/delete" onsubmit="return confirm('{{ r.keyword }} 키워드를 삭제할까요?')">
+        <input type="hidden" name="keyword" value="{{ r.keyword }}"><button class="btn danger">삭제</button>
+      </form>
+    </div>
+    <p class="small muted">필수: {{ r.must | join(', ') }}<br>제외: {{ r.exclude | join(', ') }}</p>
+  </article>
+  {% endfor %}
+</section>
+{% endblock %}

@@ -1,0 +1,157 @@
+"""HTML 화면."""
+from __future__ import annotations
+
+from pathlib import Path
+
+from fastapi import APIRouter, Form, Request
+from fastapi.responses import HTMLResponse, RedirectResponse
+from fastapi.templating import Jinja2Templates
+
+from core import db
+from core.config import settings, update_setting
+from core.keywords import add_keyword, load_rules, remove_keyword
+from web import auth, queries
+from web.jobs import survey_job
+
+templates = Jinja2Templates(directory=Path(__file__).resolve().parent.parent / "templates")
+templates.env.filters["won"] = lambda v: "-" if v is None else f"{int(v):,}원"
+router = APIRouter()
+
+SOURCE_NAMES = {"bunjang": "번개장터", "daangn": "당근"}
+templates.env.globals["source_name"] = lambda s: SOURCE_NAMES.get(s, s)
+
+
+def flash(request: Request, msg: str, kind: str = "ok") -> None:
+    request.session.setdefault("flash", []).append([kind, msg])
+
+
+def render(request: Request, name: str, **ctx) -> HTMLResponse:
+    messages = request.session.pop("flash", [])
+    return templates.TemplateResponse(request, name, {"messages": messages, **ctx})
+
+
+def back(url: str) -> RedirectResponse:
+    return RedirectResponse(url, status_code=303)
+
+
+# ---- 로그인 -------------------------------------------------------------
+@router.get("/login")
+def login_page(request: Request):
+    if not auth.password():
+        return render(request, "login.html", no_password=True)
+    return render(request, "login.html", no_password=False)
+
+
+@router.post("/login")
+def login(request: Request, password: str = Form("")):
+    if auth.check_login(request, password):
+        return back("/")
+    msg = ("로그인 시도가 너무 많아 10분간 잠겼습니다." if auth.is_locked(auth.client_ip(request))
+           else "비밀번호가 맞지 않습니다.")
+    flash(request, msg, "err")
+    return back("/login")
+
+
+@router.post("/logout")
+def logout(request: Request):
+    request.session.clear()
+    return back("/login")
+
+
+# ---- 메인: 조사 버튼 + 결과 -----------------------------------------------
+@router.get("/")
+def index(request: Request):
+    with db.session() as conn:
+        deals = queries.deals(conn)
+        stats = queries.price_stats(conn)
+    return render(request, "index.html", deals=deals, stats=stats,
+                  job=survey_job.snapshot(), cfg=settings())
+
+
+# ---- 키워드·기준값 관리 ----------------------------------------------------
+@router.get("/keywords")
+def keywords_page(request: Request):
+    rules = load_rules()
+    categories = sorted({r.category for r in rules})
+    return render(request, "keywords.html", rules=rules, categories=categories, cfg=settings())
+
+
+@router.post("/keywords/add")
+def keywords_add(request: Request, category: str = Form(...), keyword: str = Form(...),
+                 must: str = Form(""), exclude: str = Form("")):
+    try:
+        add_keyword(category, keyword, must, exclude)
+        flash(request, f"'{keyword.strip()}' 추가했습니다. 다음 조사부터 수집합니다.")
+    except ValueError as e:
+        flash(request, str(e), "err")
+    return back("/keywords")
+
+
+@router.post("/keywords/delete")
+def keywords_delete(request: Request, keyword: str = Form(...)):
+    remove_keyword(keyword)
+    flash(request, f"'{keyword}' 삭제했습니다.")
+    return back("/keywords")
+
+
+@router.post("/settings")
+def settings_save(request: Request, min_profit: int = Form(...),
+                  bunjang_shipping: int = Form(...), bunjang_fee_pct: float = Form(...)):
+    if min_profit < 0 or bunjang_shipping < 0 or not 0 <= bunjang_fee_pct < 100:
+        flash(request, "값을 다시 확인해 주세요.", "err")
+        return back("/keywords")
+    update_setting("profit", "min_profit", min_profit)
+    update_setting("sites.bunjang", "shipping_fee", bunjang_shipping)
+    update_setting("sites.bunjang", "fee_rate", round(bunjang_fee_pct / 100, 4))
+    flash(request, "기준값을 저장했습니다. 순이익은 다음 조사 때 다시 계산됩니다.")
+    return back("/keywords")
+
+
+# ---- 감시 목록 -------------------------------------------------------------
+@router.get("/watch")
+def watch_page(request: Request):
+    with db.session() as conn:
+        items = queries.watch_list(conn)
+    return render(request, "watch.html", items=items)
+
+
+@router.post("/watch/{listing_id}")
+def watch_add(request: Request, listing_id: int):
+    with db.session() as conn:
+        row = queries.listing(conn, listing_id)
+        if row:
+            conn.execute("INSERT OR IGNORE INTO watch (listing_id, last_status) VALUES (?, ?)",
+                         (listing_id, row["status"]))
+            flash(request, "감시 목록에 넣었습니다. 내 게시글 링크를 입력해 두세요.")
+    return back("/watch")
+
+
+@router.post("/watch/{listing_id}/post-url")
+def watch_post_url(request: Request, listing_id: int, my_post_url: str = Form("")):
+    url = my_post_url.strip()
+    if url and not url.startswith(("http://", "https://")):
+        flash(request, "링크는 http:// 또는 https:// 로 시작해야 합니다.", "err")
+        return back("/watch")
+    with db.session() as conn:
+        conn.execute("UPDATE watch SET my_post_url = ? WHERE listing_id = ?", (url or None, listing_id))
+    flash(request, "내 게시글 링크를 저장했습니다.")
+    return back("/watch")
+
+
+@router.post("/watch/{listing_id}/delete")
+def watch_delete(request: Request, listing_id: int):
+    with db.session() as conn:
+        conn.execute("DELETE FROM watch WHERE listing_id = ?", (listing_id,))
+    flash(request, "감시를 해제했습니다.")
+    return back("/watch")
+
+
+# ---- 게시글 쓰기 (AI 연결은 6단계) ----------------------------------------
+@router.get("/draft/{listing_id}")
+def draft_page(request: Request, listing_id: int):
+    with db.session() as conn:
+        row = queries.listing(conn, listing_id)
+    if not row:
+        flash(request, "매물을 찾을 수 없습니다.", "err")
+        return back("/")
+    return render(request, "draft.html", item=row)

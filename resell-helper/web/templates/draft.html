@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card">
+  <h1>게시글 쓰기</h1>
+  <p><span class="tag">{{ item.keyword }}</span> <a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.title }}</a></p>
+  <p class="small muted">원본 가격 {{ item.price | won }} · 시세 {{ item.market_price | won }}</p>
+  <p class="warn">AI 게시글 초안은 6단계에서 연결됩니다.</p>
+  <p class="small">초안에는 항상 이 문구가 들어갑니다: <b>“대표 이미지입니다. 실물 사진과 상태는 채팅으로 보내드려요.”</b></p>
+</section>
+{% endblock %}

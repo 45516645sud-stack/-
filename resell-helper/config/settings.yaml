@@ -7,6 +7,7 @@ profit:
 pricing:
   min_samples: 5             # 표본이 이보다 적으면 시세 계산 안 함
   trim_ratio: 0.10           # 상·하위 10% 이상치 제거
+  window_days: 30            # 최근 N일 안에 수집한 매물로만 시세 계산
 
 sites:
   bunjang:

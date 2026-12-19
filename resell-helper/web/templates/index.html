@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card" id="survey" data-running="{{ 'true' if job.running else 'false' }}">
+  <div class="row between">
+    <div>
+      <h1>저평가 매물 조사</h1>
+      <p class="muted">최소 순이익 {{ cfg.profit.min_profit | won }} 이상 · 버튼을 누를 때만 수집합니다</p>
+    </div>
+    <button id="start-btn" class="primary big" {{ 'disabled' if job.running }}>
+      {{ '조사 중…' if job.running else '조사 시작' }}
+    </button>
+  </div>
+  <div id="progress" class="progress {{ '' if job.running else 'hidden' }}">
+    <div class="bar"><span style="width: {{ (100 * job.current / job.total) | round if job.total else 0 }}%"></span></div>
+    <p id="progress-msg" class="muted">{{ job.message }}</p>
+  </div>
+  {% if job.summary and not job.running %}
+    <p class="muted">지난 조사: 매물 {{ job.summary.collected }}건 수집 · 후보 {{ job.summary.deals }}건 · 알림 {{ job.summary.notified }}건</p>
+    {% for e in job.summary.errors %}<p class="warn">⚠️ {{ e }}</p>{% endfor %}
+  {% endif %}
+  {% if job.error %}<p class="warn">오류: {{ job.error }}</p>{% endif %}
+</section>
+
+<section>
+  <h2>후보 매물 <span class="count">{{ deals | length }}</span></h2>
+  {% if not deals %}<p class="muted card">아직 후보가 없습니다. [조사 시작]을 눌러 보세요.</p>{% endif %}
+  <div class="grid">
+  {% for d in deals %}
+    <article class="card deal {{ 'scam' if d.scam_suspect }}">
+      <div class="row between">
+        <span class="tag">{{ d.keyword }}</span>
+        <span class="muted small">{{ source_name(d.source) }}</span>
+      </div>
+      <a class="title" href="{{ d.url }}" target="_blank" rel="noopener">{{ d.title }}</a>
+      <dl class="nums">
+        <div><dt>가격</dt><dd>{{ d.price | won }}</dd></div>
+        <div><dt>시세{% if d.basis and d.basis != '판매완료' %}<small>(참고)</small>{% endif %}</dt><dd>{{ d.market_price | won }}</dd></div>
+        <div><dt>예상 순이익</dt><dd class="profit">{{ d.expected_profit | won }}</dd></div>
+      </dl>
+      {% if d.scam_suspect %}<p class="warn small">⚠️ 시세보다 너무 쌉니다 — 사기·미끼 매물 의심</p>{% endif %}
+      <p class="small">AI 판정: {% if d.ai_verdict %}<b class="v-{{ d.ai_verdict }}">{{ d.ai_verdict }}</b> {{ d.ai_reason or '' }}{% else %}<span class="muted">대기 (6단계)</span>{% endif %}</p>
+      <div class="row actions">
+        {% if d.watching %}
+          <a class="btn" href="/watch">감시 중</a>
+        {% else %}
+          <form method="post" action="/watch/{{ d.listing_id }}"><button class="btn">감시 등록</button></form>
+        {% endif %}
+        <a class="btn" href="/draft/{{ d.listing_id }}">게시글 쓰기</a>
+        {% if d.notified_at %}<span class="muted small">알림 보냄</span>{% endif %}
+      </div>
+    </article>
+  {% endfor %}
+  </div>
+</section>
+
+<section>
+  <h2>키워드별 시세</h2>
+  <div class="card">
+  <table class="stats">
+    <thead><tr><th>키워드</th><th>시세</th><th>표본</th></tr></thead>
+    <tbody>
+    {% for s in stats %}
+      <tr>
+        <td>{{ s.keyword }}<br><span class="muted small">{{ s.category }} · 수집 {{ s.listings }}건</span></td>
+        <td>{% if s.median_price %}{{ s.median_price | won }}{% if s.basis != '판매완료' %}<br><span class="muted small">판매중 기준(참고용)</span>{% endif %}{% else %}<span class="muted">표본 부족</span>{% endif %}</td>
+        <td>{{ s.sample_count }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+</section>
+<p class="reminder">※ 구매자 결제는 원본 확보 후에! 내 판매글 등록·수정·판매완료 처리는 직접 하세요.</p>
+{% endblock %}

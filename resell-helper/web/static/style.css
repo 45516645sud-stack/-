@@ -1,0 +1,61 @@
+:root {
+  --bg: #f6f7f9; --card: #fff; --text: #1d2129; --muted: #6b7280; --line: #e5e7eb;
+  --primary: #1f6feb; --good: #16a34a; --warn: #b45309; --bad: #dc2626;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text);
+  font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+main { max-width: 1100px; margin: 0 auto; padding: 12px 12px calc(24px + env(safe-area-inset-bottom)); }
+h1 { font-size: 1.25rem; margin: 0 0 4px; } h2 { font-size: 1.05rem; margin: 20px 4px 8px; }
+a { color: var(--primary); }
+.top { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; justify-content: space-between;
+  gap: 8px; padding: 10px 14px; padding-top: calc(10px + env(safe-area-inset-top));
+  background: var(--card); border-bottom: 1px solid var(--line); }
+.brand { font-weight: 700; color: var(--text); text-decoration: none; }
+.top nav { display: flex; gap: 4px; }
+.top nav a { padding: 6px 12px; border-radius: 999px; text-decoration: none; color: var(--muted); }
+.top nav a.on { background: #e8f0fe; color: var(--primary); font-weight: 600; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; margin-bottom: 10px; }
+.card.narrow { max-width: 380px; margin: 15vh auto 0; }
+.grid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.grid .card { margin: 0; }
+.row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.between { justify-content: space-between; }
+.stack { display: grid; gap: 10px; }
+.muted { color: var(--muted); } .small { font-size: .85rem; }
+.warn { color: var(--warn); } .hidden { display: none; }
+.count { font-size: .85rem; color: var(--muted); font-weight: 400; }
+.tag { display: inline-block; font-size: .78rem; padding: 2px 8px; border-radius: 999px; background: #eef2f7; color: #374151; }
+button, .btn { font: inherit; border: 1px solid var(--line); background: #fff; color: var(--text);
+  padding: 8px 14px; border-radius: 8px; cursor: pointer; text-decoration: none; display: inline-block; min-height: 40px; }
+button:disabled { opacity: .6; cursor: default; }
+.primary { background: var(--primary); border-color: var(--primary); color: #fff; font-weight: 600; }
+.big { padding: 12px 22px; font-size: 1.05rem; }
+.danger { color: var(--bad); }
+input { font: inherit; width: 100%; padding: 9px 10px; border: 1px solid var(--line); border-radius: 8px; margin-top: 4px; }
+.row input { flex: 1; min-width: 160px; margin: 0; }
+label { display: block; font-size: .9rem; }
+.form-grid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); align-items: end; }
+.flash { padding: 10px 12px; border-radius: 8px; margin-bottom: 10px; background: #e7f6ec; color: #166534; }
+.flash.err { background: #fdecec; color: #991b1b; }
+.progress { margin-top: 12px; }
+.bar { height: 8px; background: #eef2f7; border-radius: 99px; overflow: hidden; }
+.bar span { display: block; height: 100%; background: var(--primary); transition: width .4s; }
+.deal .title, .card > .title { display: block; margin: 8px 0; font-weight: 600; color: var(--text); text-decoration: none; }
+.nums { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin: 0 0 8px; }
+.nums dt { font-size: .75rem; color: var(--muted); } .nums dd { margin: 0; font-weight: 600; }
+.profit { color: var(--good); }
+.deal.scam, .card.scam { border-color: #f5c27a; background: #fffaf2; }
+.actions { margin-top: 6px; } .actions form { margin: 0; }
+.v-적합 { color: var(--good); } .v-주의 { color: var(--warn); } .v-제외 { color: var(--bad); }
+.status { font-size: .8rem; font-weight: 600; } .s-예약중, .s-판매완료, .s-삭제됨 { color: var(--bad); }
+table.stats { width: 100%; border-collapse: collapse; }
+.stats th, .stats td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.stats th { font-size: .8rem; color: var(--muted); font-weight: 500; }
+.reminder { text-align: center; font-size: .85rem; color: var(--warn); margin: 20px 0; }
+code { background: #eef2f7; padding: 1px 5px; border-radius: 4px; }
+@media (max-width: 520px) {
+  .top nav a { padding: 6px 9px; }
+  .big { width: 100%; }
+  .grid { grid-template-columns: 1fr; }
+}

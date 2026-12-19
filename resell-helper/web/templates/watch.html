@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<section>
+  <h1>감시 목록 <span class="count">{{ items | length }}</span></h1>
+  <p class="muted">원본 매물이 예약중·판매완료로 바뀌면 텔레그램으로 알립니다. (자동 확인은 7단계에서 켜집니다)</p>
+  {% if not items %}<p class="card muted">감시 중인 매물이 없습니다. 조사 화면에서 [감시 등록]을 누르세요.</p>{% endif %}
+  {% for w in items %}
+  <article class="card {{ 'scam' if w.alerted }}">
+    <div class="row between">
+      <span class="tag">{{ w.keyword }}</span>
+      <span class="status s-{{ w.last_status or w.status }}">{{ w.last_status or w.status }}</span>
+    </div>
+    <a class="title" href="{{ w.url }}" target="_blank" rel="noopener">{{ w.title }}</a>
+    <p class="small muted">{{ w.price | won }} · 마지막 확인 {{ w.last_checked_at or '아직 없음' }}</p>
+    <form method="post" action="/watch/{{ w.listing_id }}/post-url" class="row">
+      <input name="my_post_url" type="url" placeholder="내 판매글 링크" value="{{ w.my_post_url or '' }}">
+      <button class="btn">저장</button>
+    </form>
+    <form method="post" action="/watch/{{ w.listing_id }}/delete" class="row actions">
+      <button class="btn danger">감시 해제</button>
+    </form>
+  </article>
+  {% endfor %}
+</section>
+{% endblock %}

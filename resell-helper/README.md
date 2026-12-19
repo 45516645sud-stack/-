@@ -1,0 +1,71 @@
+# 리셀 도우미
+
+중고거래 사이트에서 시세보다 싼 매물을 찾아 텔레그램으로 알려 주는 개인용 도구입니다.
+화면은 FastAPI 웹사이트라서 PC 브라우저와 폰 모두에서 쓸 수 있습니다.
+
+## 내 PC에서 실행
+
+```bash
+pip install -r requirements.txt
+cp .env.example .env        # 텔레그램·AI 키, 로그인 비밀번호 입력
+uvicorn web.main:app --reload
+```
+
+브라우저에서 http://localhost:8000 을 엽니다. `.env`에 `APP_PASSWORD`가 비어 있으면 로그인 없이
+이 PC에서만 열립니다.
+
+터미널에서 쓰는 명령:
+
+| 명령 | 하는 일 |
+|---|---|
+| `python -m core.db` | DB와 테이블 만들기 |
+| `python -m collectors.bunjang "에어팟 3세대"` | 키워드 하나 수집 |
+| `python -m core.detector` | 시세 계산 + 후보 매물 출력 |
+| `python -m core.pipeline` | [조사 시작] 버튼과 같은 전체 흐름 |
+| `python -m pytest` | 테스트 |
+
+## 폴더 구조
+
+```
+collectors/   사이트별 수집기 (사이트가 바뀌면 여기만 고침)
+core/         DB, 시세·순이익, 저평가 탐지, 알림, 전체 흐름(pipeline)
+web/          웹사이트
+  main.py       앱 생성, 로그인 검사, 세션
+  auth.py       비밀번호 로그인 (5회 실패 시 10분 잠금)
+  jobs.py       [조사 시작]을 백그라운드로 실행하고 진행률 보관
+  queries.py    화면·API가 같이 쓰는 조회
+  routes/pages.py  HTML 화면 (조사 / 감시 / 설정 / 게시글 쓰기)
+  routes/api.py    JSON API (/api/survey, /api/deals, /api/stats, /api/watch)
+  templates/ static/   화면 틀과 스타일 (모바일 우선, 홈 화면에 추가 가능)
+config/       keywords.yaml, settings.yaml (웹의 [설정]에서도 수정)
+deploy/       서버 배포용 docker-compose, Caddy(HTTPS) 설정
+```
+
+## 서버에 올려서 폰으로 접속하기
+
+### 방법 A — 클라우드 서버 + 도메인 (어디서나 접속)
+
+1. 리눅스 서버(가능하면 서울 리전)를 하나 만들고 Docker를 설치합니다.
+2. 도메인의 DNS A 레코드를 서버 IP로 지정합니다.
+3. 서버에서 저장소를 받은 뒤:
+   ```bash
+   cd resell-helper
+   cp .env.example .env            # APP_PASSWORD는 길게, SECRET_KEY도 반드시 입력
+   cp deploy/.env.example deploy/.env   # DOMAIN=내도메인
+   cd deploy && docker compose up -d --build
+   ```
+4. 폰에서 `https://내도메인` 접속 → 로그인 → 브라우저 메뉴의 "홈 화면에 추가"를 누르면 앱처럼 쓸 수 있습니다.
+
+Caddy가 HTTPS 인증서를 자동으로 받습니다. 앱(8000번 포트)은 밖으로 직접 열지 않습니다.
+
+### 방법 B — 집 PC에서 돌리고 Tailscale로 접속 (도메인·서버 비용 없음)
+
+PC와 폰에 [Tailscale](https://tailscale.com)을 설치해 같은 계정으로 로그인하고, PC에서
+`HOST=0.0.0.0 python -m web` 로 실행한 뒤 폰에서 `http://PC의-tailscale-IP:8000` 으로 접속합니다.
+인터넷에 공개되지 않아 더 안전합니다. 이 경우에도 `APP_PASSWORD`는 설정하세요.
+
+### 꼭 지킬 것
+
+- **서버 프로세스는 1개**로 실행합니다(`--workers 1`). 조사 진행 상황과 7단계 감시 작업이 메모리에 있습니다.
+- `data/`(DB)와 `config/`(키워드·기준값)는 서버 폴더에 연결돼 있어 재배포해도 남습니다. 가끔 백업하세요.
+- `.env`, `deploy/.env`는 깃에 올라가지 않습니다.
