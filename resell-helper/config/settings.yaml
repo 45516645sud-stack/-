@@ -1,0 +1,27 @@
+# 금액 단위: 원 / 수수료율: 0.035 = 3.5%
+
+profit:
+  min_profit: 10000          # 최소 예상 순이익
+  scam_ratio: 0.40           # 시세의 이 비율 미만이면 "사기·미끼 의심"
+
+pricing:
+  min_samples: 5             # 표본이 이보다 적으면 시세 계산 안 함
+  trim_ratio: 0.10           # 상·하위 10% 이상치 제거
+
+sites:
+  bunjang:
+    shipping_fee: 4000       # 택배비
+    fee_rate: 0.035          # 판매 수수료율 (실제 값으로 조정할 것)
+  daangn:
+    shipping_fee: 4000
+    fee_rate: 0.0
+    local_region: 인천       # 이 지역 매물은 직거래(택배비 0) 값도 함께 표시
+
+collector:
+  delay_min_sec: 1.0         # 요청 사이 랜덤 대기
+  delay_max_sec: 3.0
+  max_retries: 2             # 실패 시 재시도 최대 횟수
+  stop_on_status: [403, 429] # 차단 징후 → 그 사이트 수집 중단 + 알림
+
+watcher:
+  interval_min: 4            # 감시 주기(분), 3~5 권장
