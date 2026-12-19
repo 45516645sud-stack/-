@@ -1,36 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "note": "블로그·카페 글에서 자동으로 찾은 팝업 후보. 관리자가 승인한 것만 앱에 나온다 (scripts/check_popups.py)",
  "items": [
-  {
-   "id": "p-69871b3d47",
-   "name": "해리포터 마호도코로",
-   "start": "2026-10-30",
-   "end": "2027-01-07",
-   "place": "부산광역시 부산진구 가야대로 772",
-   "address": "부산 부산진구 가야대로 772",
-   "lat": 35.15678954258721,
-   "lng": 129.0564156583938,
-   "region": "부산",
-   "url": "https://blog.naver.com/skylake1004-/224521222729",
-   "urls": [
-    "https://blog.naver.com/skylake1004-/224521222729",
-    "https://blog.naver.com/daily_mani/224521421083",
-    "https://blog.naver.com/qwertysoul/224521351266"
-   ],
-   "titles": [
-    "부산 해리포터 마호도코로 팝업 한정 굿즈 포토존 볼거리 2027년 1월 7일 까지 롯데백화점 부산본점",
-    "해리포터 X 미니소 이벤트 스토어 부산 센텀시티몰 오늘(18일) 오픈 &#34;서울 안 가도 호그와트 굿즈 사요...",
-    "서면 롯데백화점 해리포터 마호도코로 팝업 후기 | 부산본점 지하 1층, 2027년 1월7일까지(운영시간..."
-   ],
-   "agree": 14,
-   "posts": 17,
-   "sure": true,
-   "state": "now",
-   "kind": "movie",
-   "young": true
-  },
   {
    "id": "p-0d880a1910",
    "name": "가나디 우체국",
@@ -41,27 +13,55 @@
    "lat": 37.525872071029134,
    "lng": 126.92844612411159,
    "region": "서울",
-   "url": "https://blog.naver.com/skyblue260130/224522403525",
+   "url": "https://blog.naver.com/eblovebr0915/224523480230",
    "urls": [
-    "https://blog.naver.com/skyblue260130/224522403525",
-    "https://blog.naver.com/1004971/224521516429",
-    "https://blog.naver.com/gladi1004/224521921578"
+    "https://blog.naver.com/eblovebr0915/224523480230",
+    "https://blog.naver.com/panda781116/224523046775",
+    "https://blog.naver.com/whyhowme/224523018549"
    ],
    "titles": [
-    "가나디 팝업 더현대 '우체국' 31일까지…예약·운영시간·쿠지 가격 정리",
-    "가나디 우체국 팝업 일정 굿즈 총정리 여의도 더현대 연말 데이트 추천",
-    "더현대 서울 가나디 우체국 팝업스토어! 굿즈 가격부터 예약 방법, 구매 사은품까지 총정리"
+    "더현대 가나디 팝업 현장웨이팅 200팀 대기 40분 후 입장",
+    "가나디 팝업",
+    "가나디 팝업 더현대 사전예약 마감, 현장예약 몇 시 어디서? 굿즈 가격·선물"
    ],
-   "agree": 13,
-   "posts": 15,
+   "agree": 18,
+   "posts": 20,
    "sure": true,
    "state": "now",
    "kind": "food",
    "young": true
   },
   {
-   "id": "p-ac22d98323",
-   "name": "베리시 헬로키티",
+   "id": "p-6119932199",
+   "name": "탑토이",
+   "start": "2026-12-18",
+   "end": "2027-01-03",
+   "place": "롯데월드몰",
+   "address": "서울 송파구 올림픽로 300",
+   "lat": 37.51260447840551,
+   "lng": 127.10255558658325,
+   "region": "서울",
+   "url": "https://blog.naver.com/dazzle_smile/224522884144",
+   "urls": [
+    "https://blog.naver.com/dazzle_smile/224522884144",
+    "https://blog.naver.com/what_anzu_today/224522741807",
+    "https://blog.naver.com/rusi_lumi/224522154706"
+   ],
+   "titles": [
+    "잠실 롯데월드몰 탑토이 팝업스토어 기간 웨이팅 노미 헬로키티 가격 후기",
+    "잠실 롯데월드몰 탑토이 팝업 총정리! 1차 추첨 응모부터 럭키 스크래치까지",
+    "롯데월드몰 탑토이 팝업, 귀여운 거 좋아한다면 지갑 단속 필수! 오픈 첫날 후기"
+   ],
+   "agree": 12,
+   "posts": 14,
+   "sure": true,
+   "state": "now",
+   "kind": "character",
+   "young": true
+  },
+  {
+   "id": "p-4d7243437a",
+   "name": "베리시 X 헬로키티",
    "start": "2026-12-01",
    "end": "2026-12-31",
    "place": "성수 연무장길",
@@ -69,19 +69,19 @@
    "lat": 37.5441733194254,
    "lng": 127.054430448058,
    "region": "서울",
-   "url": "https://blog.naver.com/zzi-kong/224522358268",
+   "url": "https://blog.naver.com/psm737373/224523094222",
    "urls": [
-    "https://blog.naver.com/zzi-kong/224522358268",
-    "https://blog.naver.com/sanare915/224521250697",
-    "https://blog.naver.com/reumii_i/224520375381"
+    "https://blog.naver.com/psm737373/224523094222",
+    "https://blog.naver.com/kmmksn1030/224511351999",
+    "https://blog.naver.com/sanare915/224521250697"
    ],
    "titles": [
-    "성수 베리시 헬로키티 팝업 후기, 예약 없이 현장 웨이팅으로 입장!",
-    "[12월 성수 팝업스토어🎀] 헬로키티 좋아한다면?! 베리시 X 헬로키티 콜라보🌟 파자마부터 키티...",
-    "베리시 X 헬로키티🎀 최대 20% 할인! 크리스마스 파자마·언더웨어 & 성수 팝업 한정 굿즈"
+    "성수 베리시 헬로키티 팝업스토어, 키티 좋아한다면 그냥 지나치기 힘든 핑크빛 공간",
+    "베리시 X 헬로키티 성수 팝업｜12월 31일까지, 가격·혜택·운영시간 총정리",
+    "[12월 성수 팝업스토어🎀] 헬로키티 좋아한다면?! 베리시 X 헬로키티 콜라보🌟 파자마부터 키티..."
    ],
-   "agree": 11,
-   "posts": 11,
+   "agree": 12,
+   "posts": 12,
    "sure": true,
    "state": "now",
    "kind": "character",
@@ -97,134 +97,22 @@
    "lat": 37.51260447840551,
    "lng": 127.10255558658325,
    "region": "서울",
-   "url": "https://blog.naver.com/lowzero/224520496919",
+   "url": "https://blog.naver.com/toly9010/224523350948",
    "urls": [
+    "https://blog.naver.com/toly9010/224523350948",
     "https://blog.naver.com/lowzero/224520496919",
-    "https://blog.naver.com/nextnote87/224521553412",
-    "https://blog.naver.com/usefulmix/224520532898"
+    "https://blog.naver.com/opopso002/224522090761"
    ],
    "titles": [
+    "스타쉽 2027 시즌그리팅 팝업 후기 잠실 현장대기 65번, 굿즈, 포카, 스탬프 팁",
     "스타쉽 팝업 2027 시즌그리팅 잠실 롯데월드몰 예약·아이브 몬스타엑스 키키 한정 MD",
-    "스타쉽 시즌그리팅 팝업 예약 방법 신분증 필수 12월 21일 이후 저녁 회차",
-    "스타쉽 2027 시즌 그리팅 팝업, 잠실 롯데월드몰 예약과 현장대기"
+    "잠실 롯데월드몰 스타쉽 2027 시즌그리팅 팝업스토어 12월 일정(네이버 사전 예약 링크/플브:PLVE 앱..."
    ],
-   "agree": 10,
-   "posts": 11,
-   "sure": true,
-   "state": "now",
-   "kind": "idol",
-   "young": true
-  },
-  {
-   "id": "p-6119932199",
-   "name": "탑토이",
-   "start": "2026-12-18",
-   "end": "2027-01-03",
-   "place": "롯데월드몰",
-   "address": "서울 송파구 올림픽로 300",
-   "lat": 37.51260447840551,
-   "lng": 127.10255558658325,
-   "region": "서울",
-   "url": "https://blog.naver.com/easytoday26/224522231239",
-   "urls": [
-    "https://blog.naver.com/easytoday26/224522231239",
-    "https://stild.tistory.com/127",
-    "https://blog.naver.com/callaslove/224522416281"
-   ],
-   "titles": [
-    "잠실 롯데월드몰 탑토이 팝업스토어 방문 후기｜헬로키티부터 디즈니까지 캐릭터 천국!",
-    "탑토이 팝업 롯데월드몰 12월 18일 오픈…헬로키티 센추리 웨딩·한정 추첨·럭키 스크래치 총정리",
-    "잠실 탑토이 팝업 크리스마스 선물 추천, 할머니들까지 반한 귀여움의 정체"
-   ],
-   "agree": 10,
-   "posts": 12,
-   "sure": true,
-   "state": "now",
-   "kind": "character",
-   "young": true
-  },
-  {
-   "id": "p-06d0789398",
-   "name": "가나디",
-   "start": "2026-12-15",
-   "end": "2026-12-31",
-   "place": "더현대 서울",
-   "address": "서울 영등포구 여의대로 108",
-   "lat": 37.525872071029134,
-   "lng": 126.92844612411159,
-   "region": "서울",
-   "url": "https://blog.naver.com/jhjh200105/224522228864",
-   "urls": [
-    "https://blog.naver.com/jhjh200105/224522228864",
-    "https://blog.naver.com/1004971/224521516429",
-    "https://blog.naver.com/days_o/224521890233"
-   ],
-   "titles": [
-    "[오늘9시] 가나디 우체국 사전예약 마감, 현장에서 들어가는 법",
-    "가나디 우체국 팝업 일정 굿즈 총정리 여의도 더현대 연말 데이트 추천",
-    "📮〈가나디 우체국〉 팝업 스토어"
-   ],
-   "agree": 10,
-   "posts": 12,
-   "sure": true,
-   "state": "now",
-   "kind": "food",
-   "young": true
-  },
-  {
-   "id": "p-2892fb0d3a",
-   "name": "산엑스 유니버스",
-   "start": "2026-12-11",
-   "end": "2027-01-10",
-   "place": "AK플라자 홍대",
-   "address": "서울 마포구 양화로 188",
-   "lat": 37.55780854901018,
-   "lng": 126.92640783829829,
-   "region": "서울",
-   "url": "https://blog.naver.com/ujeans__/224521008367",
-   "urls": [
-    "https://blog.naver.com/ujeans__/224521008367",
-    "https://blog.naver.com/kisswing0/224519191061",
-    "https://blog.naver.com/hibiki1230/224519744652"
-   ],
-   "titles": [
-    "홍대 AK몰 산엑스 유니버스 팝업 방문 후기 🩷 솜사탕 같은 한정판 귀요미들🌸",
-    "「산엑스 유니버스」 홍대 팝업 개최, 리락쿠마·스밋코구라시 등 굿즈 공개",
-    "홍대 실내 데이트 & 아이랑 갈만한 곳 | 산엑스 팝업스토어·산엑스샵 투어 후기"
-   ],
-   "agree": 8,
-   "posts": 8,
-   "sure": true,
-   "state": "now",
-   "kind": "character",
-   "young": true
-  },
-  {
-   "id": "p-043fab0970",
-   "name": "더 빌리지 홀리데이",
-   "start": "2026-12-01",
-   "end": "2027-01-17",
-   "place": "서울 성동구 성수이로 71",
-   "address": "서울 성동구 성수이로 71",
-   "lat": 37.5416147036863,
-   "lng": 127.055882596736,
-   "region": "서울",
-   "url": "https://blog.naver.com/99551414/224518429286",
-   "urls": [
-    "https://blog.naver.com/99551414/224518429286",
-    "https://alicefashion.tistory.com/54",
-    "https://memo3371.tistory.com/27"
-   ],
-   "titles": [
-    "성수 쿠에른(CUEREN) 더 빌리지 홀리데이 팝업스토어 (12/1~1/17 · 성수이로 71)",
-    "[성수 팝업] 쿠에른(CUEREN) 더 빌리지 홀리데이 팝업스토어 🎄 1월 17일까지, 핫 초콜릿 바까지 정리",
-    "성수 쿠에른 더 빌리지 홀리데이 팝업 1월 17일까지, 크리스마스 트리 마을과 카페씨떼 핫초콜릿 바"
-   ],
-   "agree": 8,
+   "agree": 9,
    "posts": 9,
    "sure": true,
    "state": "now",
-   "kind": "food",
+   "kind": "idol",
    "young": true
   },
   {
@@ -237,78 +125,50 @@
    "lat": 37.5441733194254,
    "lng": 127.054430448058,
    "region": "서울",
-   "url": "https://blog.naver.com/manox67/224522039924",
+   "url": "https://blog.naver.com/dabokshow/224523202022",
    "urls": [
-    "https://blog.naver.com/manox67/224522039924",
-    "https://blog.naver.com/kim060201/224521934278",
-    "https://blog.naver.com/yukiapple323/224521982772"
+    "https://blog.naver.com/dabokshow/224523202022",
+    "https://blog.naver.com/lovemore_lash/224523158379",
+    "https://blog.naver.com/skssw0691/224523355150"
    ],
    "titles": [
-    "성수 리센느 향수 팝업 오픈런 왜 몰렸을까, 향 4종 가격과 혜택",
-    "리센느 향수 팝업 성수 오픈! 향수 4종 공개부터 멤버 손편지까지",
-    "성수 팝업 이번 주 8곳, 리센느 향수 팝업은 첫날부터 줄이 섰어요.. 챗GPT 팝업은 20일에 끝나요 (12월..."
+    "리센느 향수 팝업｜성수 첫날 오픈런, 27일까지 운영시간·향 4종",
+    "리센느 향수 팝업 성수 디아더스테이지 | 12.17~27 무료 입장·향 4종",
+    "리센느 디아더스테이지 향수 팝업 성수 일정과 방문 전 확인"
    ],
-   "agree": 7,
-   "posts": 7,
+   "agree": 9,
+   "posts": 10,
    "sure": true,
    "state": "now",
    "kind": "beauty",
    "young": true
   },
   {
-   "id": "p-21798327c2",
-   "name": "오하요 브륄레 밀크",
-   "start": "2026-12-18",
-   "end": "2026-12-20",
-   "place": "서울 성동구 아차산로 120",
-   "address": "서울 성동구 아차산로 120",
-   "lat": 37.54391070834219,
-   "lng": 127.05722520793996,
-   "region": "서울",
-   "url": "https://blog.naver.com/kir14/224522206881",
-   "urls": [
-    "https://blog.naver.com/kir14/224522206881",
-    "https://blog.naver.com/leechelin/224521915891",
-    "https://blog.naver.com/hithisisjeonghyun/224521570863"
-   ],
-   "titles": [
-    "오하요 브륄레 밀크 성수 팝업 12월 18일~20일, 스탬프 랠리와 가는 길 총정리",
-    "성수 오하요 크림브륄레 팝업 총정리ㅣ증정품부터 기간 등등",
-    "성수 팝업 추천 오하요 브륄레 밀크 크리스마스 팝업스토어 첫날 방문"
-   ],
-   "agree": 7,
-   "posts": 7,
-   "sure": true,
-   "state": "now",
-   "kind": "food",
-   "young": true
-  },
-  {
-   "id": "p-c5aaf0ebcd",
-   "name": "하리보",
+   "id": "p-2892fb0d3a",
+   "name": "산엑스 유니버스",
    "start": "2026-12-11",
-   "end": "2026-12-29",
-   "place": "울산광역시 남구 삼산로 288",
-   "address": "울산 남구 삼산로 288",
-   "lat": 35.53862265260477,
-   "lng": 129.33886677800572,
-   "region": "울산",
-   "url": "https://blog.naver.com/ryulmom_/224521426242",
+   "end": "2027-01-10",
+   "place": "AK플라자 홍대",
+   "address": "서울 마포구 양화로 188",
+   "lat": 37.55780854901018,
+   "lng": 126.92640783829829,
+   "region": "서울",
+   "url": "https://blog.naver.com/susudul/224523276426",
    "urls": [
-    "https://blog.naver.com/ryulmom_/224521426242",
-    "https://blog.naver.com/wlduswjdtn/224521157861",
-    "https://blog.naver.com/yyyyy_u/224520212329"
+    "https://blog.naver.com/susudul/224523276426",
+    "https://zeludaga.tistory.com/175",
+    "https://blog.naver.com/ujeans__/224521008367"
    ],
    "titles": [
-    "울산 아이와 가볼만한 곳 롯데백화점 하리보 팝업 (12/29까지)",
-    "[롯데백화점 울산점] 하리보 팝업 스토어(2026.12.11-2026.12.29) 방문 후기",
-    "대구 상인롯데백화점 하리보 팝업스토어 내돈내산 후기 : 기간, 젤리 종류, 굿즈, 크리스마스 한정판 젤리"
+    "홍대 산엑스 유니버스 팝업 스토어 AK플라자 홍대",
+    "산엑스 유니버스 팝업 홍대 기간·운영시간…12월 11일부터 1월 10일, AK플라자 2층",
+    "홍대 AK몰 산엑스 유니버스 팝업 방문 후기 🩷 솜사탕 같은 한정판 귀요미들🌸"
    ],
-   "agree": 6,
-   "posts": 7,
+   "agree": 9,
+   "posts": 9,
    "sure": true,
    "state": "now",
-   "kind": "living",
+   "kind": "character",
    "young": true
   },
   {
@@ -321,106 +181,78 @@
    "lat": 37.5441733194254,
    "lng": 127.054430448058,
    "region": "서울",
-   "url": "https://blog.naver.com/ddosun_log/224521380935",
+   "url": "https://chuchuu.tistory.com/226",
    "urls": [
-    "https://blog.naver.com/ddosun_log/224521380935",
-    "https://blog.naver.com/rium831/224520657535",
-    "https://blog.naver.com/armykjh84/224519799044"
+    "https://chuchuu.tistory.com/226",
+    "https://blog.naver.com/hansul2024/224523130863",
+    "https://blog.naver.com/ddosun_log/224521380935"
    ],
    "titles": [
-    "마리떼 홀리데이 팝업, 성수에서 12월 27일까지 전 상품 10% 더 쌉니다",
-    "마리떼 홀리데이 팝업 & 무신사 유즈드 개러지 세일, 연말 패션 득템 정리 성수 12/17~27 무료 입장...",
-    "마리떼 성수 홀리데이 팝업 12월 17~27일, 랜덤박스 59,000원과 가챠 조건"
+    "마리떼 성수 홀리데이 팝업 12월 27일까지, 전 상품 10% 할인·가챠·랜덤박스 59,000원 총정리",
+    "30만원 상당이 5만원대... 성수 마리떼 크리스마스 랜덤박스",
+    "마리떼 홀리데이 팝업, 성수에서 12월 27일까지 전 상품 10% 더 쌉니다"
    ],
-   "agree": 6,
-   "posts": 6,
+   "agree": 8,
+   "posts": 8,
    "sure": true,
    "state": "now",
    "kind": "fashion",
    "young": true
   },
   {
-   "id": "p-b076951be8",
-   "name": "하정우 결혼식 답례품 와인 구매방법",
-   "start": "2026-12-18",
-   "end": "2026-12-27",
-   "place": "성수 연무장길",
-   "address": "서울 성동구 연무장7길 13",
-   "lat": 37.5441733194254,
-   "lng": 127.054430448058,
+   "id": "p-043fab0970",
+   "name": "더 빌리지 홀리데이",
+   "start": "2026-12-01",
+   "end": "2027-01-17",
+   "place": "서울 성동구 성수이로 71",
+   "address": "서울 성동구 성수이로 71",
+   "lat": 37.5416147036863,
+   "lng": 127.055882596736,
    "region": "서울",
-   "url": "https://blog.naver.com/darkccocco/224521954034",
+   "url": "https://brightdada.tistory.com/246",
    "urls": [
-    "https://blog.naver.com/darkccocco/224521954034",
-    "https://blog.naver.com/issueonairnote/224520990756",
-    "https://blog.naver.com/jii_zip/224521321751"
+    "https://brightdada.tistory.com/246",
+    "https://blog.naver.com/99551414/224518429286",
+    "https://alicefashion.tistory.com/54"
    ],
    "titles": [
-    "하정우 결혼식 답례품 와인 구매방법 성수 팝업 위치 편의점 판매까지",
-    "향수를 마시라니.. 하정우·차정원 결혼식 답례품 패션잇수다",
-    "세븐일레븐 하정우 마키키 와인 팝업 총정리｜성수 일정·신상 샴페인 가격·전국 출시일"
+    "성수동 쿠에른 더 빌리지 홀리데이 팝업, 크리스마스 트리 마을·핫초콜릿 바 다녀오기🎄",
+    "성수 쿠에른(CUEREN) 더 빌리지 홀리데이 팝업스토어 (12/1~1/17 · 성수이로 71)",
+    "[성수 팝업] 쿠에른(CUEREN) 더 빌리지 홀리데이 팝업스토어 🎄 1월 17일까지, 핫 초콜릿 바까지 정리"
    ],
-   "agree": 6,
-   "posts": 6,
+   "agree": 8,
+   "posts": 9,
    "sure": true,
    "state": "now",
    "kind": "food",
    "young": true
   },
   {
-   "id": "p-83bb128696",
-   "name": "삼청동",
-   "start": "2026-12-04",
-   "end": "2026-12-20",
-   "place": "용산 아이파크몰",
-   "address": "서울 용산구 한강대로23길 55",
-   "lat": 37.52881667725366,
-   "lng": 126.96453276994514,
-   "region": "서울",
-   "url": "https://blog.naver.com/dotoring773/224519344779",
-   "urls": [
-    "https://blog.naver.com/dotoring773/224519344779",
-    "https://blog.naver.com/wow8080/224520336020",
-    "https://blog.naver.com/h1013ge/224520869566"
-   ],
-   "titles": [
-    "재개봉 특전, CGV 굿즈패키지 12월 19일·20일 | 삼청동 팝업 12월 20일까지 운영시간·커피차 이벤트",
-    "12월 셋째 주 서울 전시회·코엑스 리빙페어·삼청동 팝업 추천",
-    "♥ 삼청동 러브 액츄얼리 팝업 총정리｜12/20까지 운영시간·안국역 10분·또각 스케치북 굿즈·주말..."
-   ],
-   "agree": 5,
-   "posts": 7,
-   "sure": true,
-   "state": "now",
-   "kind": "movie",
-   "young": true
-  },
-  {
-   "id": "p-40ce4b2cce",
-   "name": "닷생본부",
+   "id": "p-e0ed5d5bd5",
+   "name": "리센느 디아더스테이지 향수",
    "start": "2026-12-17",
-   "end": "2026-12-20",
-   "place": "서울 성동구 연무장5길 20",
-   "address": "서울 성동구 연무장5길 20",
-   "lat": 37.5448936682654,
-   "lng": 127.053444239349,
+   "end": "2026-12-27",
+   "place": "성수 연무장길",
+   "address": "서울 성동구 연무장7길 13",
+   "lat": 37.5441733194254,
+   "lng": 127.054430448058,
    "region": "서울",
-   "url": "https://blog.naver.com/dhksdn1005/224521808193",
+   "url": "https://blog.naver.com/skssw0691/224523355150",
    "urls": [
-    "https://blog.naver.com/dhksdn1005/224521808193",
-    "https://blog.naver.com/daradakda/224522025357",
-    "https://beracatv.tistory.com/106"
+    "https://blog.naver.com/skssw0691/224523355150",
+    "https://blog.naver.com/dabokshow/224523202022",
+    "https://blog.naver.com/hprealty/224523183332"
    ],
    "titles": [
-    "챗GPT 팝업스토어 성수 '닷생본부' 무료 입장·예약 방법 (12/20까지,1개월 무료)",
-    "<ChatGPT 닷생본부> 성수 팝업 사전예약·보조배터리·Plus 이용권 후기",
-    "성수 챗GPT 팝업스토어 ‘닷생본부’"
+    "리센느 디아더스테이지 향수 팝업 성수 일정과 방문 전 확인",
+    "리센느 향수 팝업｜성수 첫날 오픈런, 27일까지 운영시간·향 4종",
+    "성수 연말 팝업 7곳 (12/20~12/27) | 디즈니·기묘한 이야기·리센느 향수 오픈런 + 이 자리 하루..."
    ],
-   "agree": 5,
-   "posts": 5,
+   "agree": 8,
+   "posts": 8,
    "sure": true,
    "state": "now",
-   "kind": "tech",
+   "kind": "beauty",
    "young": true
   },
   {
@@ -433,22 +265,134 @@
    "lat": 37.525872071029134,
    "lng": 126.92844612411159,
    "region": "서울",
-   "url": "https://blog.naver.com/july_leehj/224522352431",
+   "url": "https://blog.naver.com/luckang002/224521227539",
    "urls": [
-    "https://blog.naver.com/july_leehj/224522352431",
     "https://blog.naver.com/luckang002/224521227539",
-    "https://blog.naver.com/gjsodb/224517693627"
+    "https://blog.naver.com/july_leehj/224522352431",
+    "https://blog.naver.com/jeongmint_/224520689920"
    ],
    "titles": [
-    "보우낸져 더현대 팝업 후기 : 풀온스커트, 피아프 오프숄더, 보트넥, 엘리셔링, 브리제 스퀘어넥...",
     "여의도 현대백화점 더현대 서울 다이브인/레드망치...샵사이다/보우낸져 팝업스토어 12월 일정 총정리...",
-    "서울 더현대 보우낸져 팝업 뒷북 방문 후기｜레오타드 워머 실착 및 구매"
+    "보우낸져 더현대 팝업 후기 : 풀온스커트, 피아프 오프숄더, 보트넥, 엘리셔링, 브리제 스퀘어넥...",
+    "[서울/영등포] 더현대 보우낸져 발레 팝업 클라라 레오타드, 취발러 코디❄️"
    ],
-   "agree": 5,
-   "posts": 11,
+   "agree": 7,
+   "posts": 13,
    "sure": true,
    "state": "now",
-   "kind": "etc",
+   "kind": "food",
+   "young": true
+  },
+  {
+   "id": "p-a908f10ebb",
+   "name": "티파니앤코",
+   "start": "2026-11-20",
+   "end": "2027-01-03",
+   "place": "롯데월드몰",
+   "address": "서울 송파구 올림픽로 300",
+   "lat": 37.51260447840551,
+   "lng": 127.10255558658325,
+   "region": "서울",
+   "url": "https://blog.naver.com/kdkakeh/224523145671",
+   "urls": [
+    "https://blog.naver.com/kdkakeh/224523145671",
+    "https://blog.naver.com/jungjisu2/224516196479",
+    "https://blog.naver.com/hangu193/224518085461"
+   ],
+   "titles": [
+    "[잠실] 티파니앤코 팝업 <하우스 오브 아이콘> 홀리데이 카페 , 잠실에서 연말을 즐기는 법",
+    "잠실 티파니앤코 팝업 하우스 오브 아이콘 카페",
+    "명품을 사지 않아도 즐길 수 있는 티파니 카페, 잠실에서 1월 3일까지"
+   ],
+   "agree": 7,
+   "posts": 7,
+   "sure": true,
+   "state": "now",
+   "kind": "food",
+   "young": true
+  },
+  {
+   "id": "p-4577b29a13",
+   "name": "온그리디언츠 딸기 하우스",
+   "start": "2026-11-13",
+   "end": "2027-02-10",
+   "place": "성수 연무장길",
+   "address": "서울 성동구 연무장7길 13",
+   "lat": 37.5441733194254,
+   "lng": 127.054430448058,
+   "region": "서울",
+   "url": "https://minseolog.tistory.com/15",
+   "urls": [
+    "https://minseolog.tistory.com/15",
+    "https://blog.naver.com/syeonpick/224520846243",
+    "https://blog.naver.com/tjsdk2246/224515848935"
+   ],
+   "titles": [
+    "온그리디언츠 딸기 하우스 성수 팝업 2월 10일까지, 방문 선물 로션 80ml·2만원 랜덤박스 정리",
+    "[서울 성수 / 온그리디언츠 팝업] 성수 인기 팝업스토어 딸기하우스, 성수 가볼만한곳 추천🍓",
+    "성수 온그리디언츠 딸기하우스 방문후기┃딸기로션 80ml 본품 무료 증정! 팝업 방문 꿀팁"
+   ],
+   "agree": 7,
+   "posts": 7,
+   "sure": true,
+   "state": "now",
+   "kind": "food",
+   "young": true
+  },
+  {
+   "id": "p-6e969ea49c",
+   "name": "어워즈",
+   "start": "2026-12-18",
+   "end": "2026-12-24",
+   "place": "올리브영N 성수",
+   "address": "서울 성동구 연무장7길 13",
+   "lat": 37.5441733194254,
+   "lng": 127.054430448058,
+   "region": "서울",
+   "url": "https://blog.naver.com/trendguide/224522780480",
+   "urls": [
+    "https://blog.naver.com/trendguide/224522780480",
+    "https://mingddu-log.tistory.com/11",
+    "https://beautyholic.tistory.com/4"
+   ],
+   "titles": [
+    "2026 올리브영 어워즈 팝업 성수, QR 스탬프 럭키드로우부터 크리스마스 이벤트까지",
+    "올영 어워즈 위크 24일까지라더니…쿠폰 4종이 21일에 먼저 끝난다고요? 💄",
+    "2026 올리브영 어워즈 WEEK 스킨케어 1위·한정기획 총정리 (12.18~12.24)"
+   ],
+   "agree": 6,
+   "posts": 14,
+   "sure": true,
+   "state": "now",
+   "kind": "beauty",
+   "young": true
+  },
+  {
+   "id": "p-e107824f6d",
+   "name": "샵사이다",
+   "start": "2026-12-17",
+   "end": "2026-12-31",
+   "place": "더현대 서울",
+   "address": "서울 영등포구 여의대로 108",
+   "lat": 37.525872071029134,
+   "lng": 126.92844612411159,
+   "region": "서울",
+   "url": "https://yo.hapt2732.com/96",
+   "urls": [
+    "https://yo.hapt2732.com/96",
+    "https://munymuny.com/116",
+    "https://blog.naver.com/kdmmh/224522518388"
+   ],
+   "titles": [
+    "샵사이다 더현대 팝업 핵심 요약 – 12월 31일까지·해리포터 헬로키티 협업·사은품",
+    "샵사이다 더현대 서울 팝업 12월 31일까지: 여의도 4개 존·한정 협업·오픈 혜택 5가지 총정리",
+    "샵사이다 더현대 서울 팝업 드림 홀리데이 클로젯｜해리포터·헬로키티 한정 협업, 12월 31일까지"
+   ],
+   "agree": 6,
+   "posts": 7,
+   "sure": true,
+   "state": "now",
+   "kind": "fashion",
    "young": true
   },
   {
@@ -461,50 +405,22 @@
    "lat": null,
    "lng": null,
    "region": "광주",
-   "url": "https://blog.naver.com/r2_select/224521822032",
+   "url": "https://blog.naver.com/pilatesm/224523193839",
    "urls": [
+    "https://blog.naver.com/pilatesm/224523193839",
     "https://blog.naver.com/r2_select/224521822032",
-    "https://blog.naver.com/k9006hs/224521976771",
-    "https://blog.naver.com/ambul99/224521382388"
+    "https://blog.naver.com/k9006hs/224521976771"
    ],
    "titles": [
+    "광주나가노마켓 팝업 운영시간과 예약, 12월 31일까지 방문 전 확인할 것",
     "치이카와·담곰이 덕후 모여라! 광주신세계 나가노마켓 팝업 라인업 & 방문 팁 (12/18~12/31)",
-    "광주 신세계백화점 팝업 치이카와 나가노마켓 팝업 후기",
-    "나가노마켓 국내 상륙! 치이카와 작가가 만든 또 다른 캐릭터, 나가노 곰은 누구?"
+    "광주 신세계백화점 팝업 치이카와 나가노마켓 팝업 후기"
    ],
-   "agree": 5,
-   "posts": 5,
-   "sure": true,
-   "state": "now",
-   "kind": "character",
-   "young": true
-  },
-  {
-   "id": "p-7678f9a6d7",
-   "name": "샤넬 홀리데이",
-   "start": "2026-11-21",
-   "end": "2026-12-31",
-   "place": "서울특별시 성동구 성수이로7가길 9",
-   "address": "서울 성동구 성수이로7가길 9",
-   "lat": 37.5411745477982,
-   "lng": 127.05496008131271,
-   "region": "서울",
-   "url": "https://blog.naver.com/forestsage/224522222937",
-   "urls": [
-    "https://blog.naver.com/forestsage/224522222937",
-    "https://blog.naver.com/yeahniiy/224521992291",
-    "https://no778.tistory.com/76"
-   ],
-   "titles": [
-    "✨️성수 샤넬 홀리데이 팝업 후기_반짝반짝 홀리데이✨️",
-    "성수 '샤넬 홀리데이 뷰티 팝업' 후기 (예약, 포토존, 이벤트, 선물)",
-    "성수 연무장길 겨울 팝업 투어 코스 12월~1월, 디즈니...기묘한 이야기·샤넬 홀리데이·짱구 예약..."
-   ],
-   "agree": 5,
+   "agree": 6,
    "posts": 6,
    "sure": true,
    "state": "now",
-   "kind": "beauty",
+   "kind": "character",
    "young": true
   },
   {
@@ -517,297 +433,159 @@
    "lat": 37.5441733194254,
    "lng": 127.054430448058,
    "region": "서울",
-   "url": "https://blog.naver.com/unmanageable_day/224521790763",
+   "url": "https://blog.naver.com/seizetheday8282/224523052224",
    "urls": [
-    "https://blog.naver.com/unmanageable_day/224521790763",
+    "https://blog.naver.com/seizetheday8282/224523052224",
     "https://blog.naver.com/wersdf258/224522125878",
-    "https://blog.naver.com/todaybb/224520656425"
+    "https://blog.naver.com/unmanageable_day/224521790763"
    ],
    "titles": [
-    "러퓸 성수 팝업 THE GIFT HOTEL 1월 10일까지 총정리 | 최대 77%+20% 할인·초대장 기프트·미니 핸드...",
+    "핸드크림 6종 증정에 최대 77% 할인! 러퓸 성수 팝업스토어 예약 및 방문 혜택 총정리",
     "성수 팝업 러퓸 더 기프트 호텔 무료입장 초대장 클리어런스 정리 최대 77%할인 증정 꿀팁",
-    "러퓸 성수 팝업 &#34;핸드크림 6종은 기본, 4,900원부터&#34; 12월 18일 오픈"
+    "러퓸 성수 팝업 THE GIFT HOTEL 1월 10일까지 총정리 | 최대 77%+20% 할인·초대장 기프트·미니 핸드..."
    ],
-   "agree": 4,
-   "posts": 4,
-   "sure": true,
-   "state": "now",
-   "kind": "beauty",
-   "young": true
-  },
-  {
-   "id": "p-dfa39cf8b7",
-   "name": "스노우",
-   "start": "2026-12-11",
-   "end": "2026-12-31",
-   "place": "롯데월드몰",
-   "address": "서울 송파구 올림픽로 300",
-   "lat": 37.51260447840551,
-   "lng": 127.10255558658325,
-   "region": "서울",
-   "url": "https://blog.naver.com/suugee/224522421860",
-   "urls": [
-    "https://blog.naver.com/suugee/224522421860",
-    "https://blog.naver.com/hwamme/224521887226",
-    "https://blog.naver.com/hanazawaru2/224520659623"
-   ],
-   "titles": [
-    "롯데월드몰 디저트 팝업ㅣ스노우 롯데월드몰점 팝업",
-    "롯데월드몰 팝업 디저트 스노우 샌드 칩스 홋카이도 초콜릿 연말 선물 추천",
-    "[잠실] 스노우 롯데월드몰 팝업 ㅣ 일본 홋카이도 SNOWS 롯데월드몰 디저트"
-   ],
-   "agree": 4,
-   "posts": 4,
-   "sure": true,
-   "state": "now",
-   "kind": "food",
-   "young": true
-  },
-  {
-   "id": "p-166de5b3b9",
-   "name": "겨울빵학",
-   "start": "2026-12-04",
-   "end": "2027-01-03",
-   "place": "서면 삼정타워",
-   "address": "부산 부산진구 중앙대로 672",
-   "lat": 35.1530135123952,
-   "lng": 129.059606833427,
-   "region": "부산",
-   "url": "https://blog.naver.com/vocalgrnd/224520800113",
-   "urls": [
-    "https://blog.naver.com/vocalgrnd/224520800113",
-    "https://blog.naver.com/maengs_date/224518998219",
-    "https://blog.naver.com/congshii/224516749536"
-   ],
-   "titles": [
-    "부산에 호빵맨이 떴다! 겨울빵학 팝업부터 한정 굿즈까지 총정리",
-    "[부산 서면] 호빵맨 팝업_호빵맨의 겨울빵학 in BUSAN(~1/3까지!) 입장부터 이벤트까지!",
-    "부산 서면 호빵맨 팝업 '호빵맨의 겨울빵학' 예약·굿즈·주차 총정리 (~1/3)"
-   ],
-   "agree": 4,
-   "posts": 4,
-   "sure": true,
-   "state": "now",
-   "kind": "food",
-   "young": true
-  },
-  {
-   "id": "p-fecd96edec",
-   "name": "오하요 크림브륄레",
-   "start": "2026-12-18",
-   "end": "2026-12-20",
-   "place": "서울 성동구 아차산로 120",
-   "address": "서울 성동구 아차산로 120",
-   "lat": 37.54391070834219,
-   "lng": 127.05722520793996,
-   "region": "서울",
-   "url": "https://blog.naver.com/leechelin/224521915891",
-   "urls": [
-    "https://blog.naver.com/leechelin/224521915891",
-    "https://blog.naver.com/kir14/224522206881",
-    "https://blog.naver.com/hithisisjeonghyun/224521570863"
-   ],
-   "titles": [
-    "성수 오하요 크림브륄레 팝업 총정리ㅣ증정품부터 기간 등등",
-    "오하요 브륄레 밀크 성수 팝업 12월 18일~20일, 스탬프 랠리와 가는 길 총정리",
-    "성수 팝업 추천 오하요 브륄레 밀크 크리스마스 팝업스토어 첫날 방문"
-   ],
-   "agree": 4,
-   "posts": 4,
-   "sure": true,
-   "state": "now",
-   "kind": "food",
-   "young": true
-  },
-  {
-   "id": "p-a64a616707",
-   "name": "향수",
-   "start": "2026-12-17",
-   "end": "2026-12-27",
-   "place": "성수 연무장길",
-   "address": "서울 성동구 연무장7길 13",
-   "lat": 37.5441733194254,
-   "lng": 127.054430448058,
-   "region": "서울",
-   "url": "https://30remine.com/25",
-   "urls": [
-    "https://30remine.com/25",
-    "https://blog.naver.com/makeitcount100_/224522236032",
-    "https://blog.naver.com/dada_ga/224522230174"
-   ],
-   "titles": [
-    "리센느 12월 18일 소식 모음 | CU 띠부씰 190종 예고·MIIM 베스트 밈·성수 향수 팝업",
-    "“향수병에 부엉이와 토끼가?”.. 딥티크 홀리데이 2026, 30여 종 중 먼저 볼 5가지",
-    "메종프란시스커정 남자향수 추천, 오우두 사틴무드 200ML 구매 후기 (바카라루즈, 724 시향)"
-   ],
-   "agree": 3,
+   "agree": 5,
    "posts": 5,
    "sure": true,
    "state": "now",
-   "kind": "beauty",
-   "young": true
-  },
-  {
-   "id": "p-585d75367e",
-   "name": "챗GPT",
-   "start": "",
-   "end": "2026-12-20",
-   "place": "롯데월드몰",
-   "address": "서울 송파구 올림픽로 300",
-   "lat": 37.51260447840551,
-   "lng": 127.10255558658325,
-   "region": "서울",
-   "url": "https://blog.naver.com/dhksdn1005/224521808193",
-   "urls": [
-    "https://blog.naver.com/dhksdn1005/224521808193",
-    "https://blog.naver.com/moda63464/224521812650",
-    "https://beracatv.tistory.com/106"
-   ],
-   "titles": [
-    "챗GPT 팝업스토어 성수 '닷생본부' 무료 입장·예약 방법 (12/20까지,1개월 무료)",
-    "[성수 팝업스토어] 챗GPT 플러스 1개월 무료? 닷생본부 예약·대상 조건",
-    "성수 챗GPT 팝업스토어 ‘닷생본부’"
-   ],
-   "agree": 3,
-   "posts": 4,
-   "sure": true,
-   "state": "now",
-   "kind": "tech",
-   "young": true
-  },
-  {
-   "id": "p-e26bc5c3f1",
-   "name": "도레도레",
-   "start": "2026-11-18",
-   "end": "2027-02-28",
-   "place": "코엑스",
-   "address": "서울 강남구 영동대로 513",
-   "lat": 37.51292301614309,
-   "lng": 127.05813242827703,
-   "region": "서울",
-   "url": "https://blog.naver.com/jookie_s/224521763797",
-   "urls": [
-    "https://blog.naver.com/jookie_s/224521763797",
-    "https://blog.naver.com/h_on_-/224518237487",
-    "https://blog.naver.com/flash_lifelog/224517245398"
-   ],
-   "titles": [
-    "도레도레 모찌치즈케이크 용산아이파크몰점 평일 웨이팅 후기",
-    "성수 도레도레 팝업 2개월 연장, 저스틴 비버 모찌치즈케이크 솔직 후기",
-    "[성수 팝업] 도레도레 서울모찌치즈케이크, 성수 카페 파벤에서 만나는 특별한 디저트"
-   ],
-   "agree": 3,
-   "posts": 4,
-   "sure": true,
-   "state": "now",
    "kind": "food",
    "young": true
   },
   {
-   "id": "p-6b973544c1",
-   "name": "스파이 패밀리",
-   "start": "2026-12-16",
-   "end": "2027-01-06",
-   "place": "서울 마포구 홍대",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "region": "서울",
-   "url": "https://mypaohu.tistory.com/7",
+   "id": "p-dfd35138ce",
+   "name": "짱구",
+   "start": "2026-12-18",
+   "end": "2026-12-31",
+   "place": "더현대 대구",
+   "address": "대구 중구 달구벌대로 2077",
+   "lat": 35.86662835745753,
+   "lng": 128.59063111852757,
+   "region": "대구",
+   "url": "https://blog.naver.com/yeahi_/224522944743",
    "urls": [
-    "https://mypaohu.tistory.com/7",
-    "https://blog.naver.com/9ataraxia/224518634091",
-    "https://blog.naver.com/allzzer0/224515731138"
+    "https://blog.naver.com/yeahi_/224522944743",
+    "https://blog.naver.com/u___na/224522811027",
+    "https://blog.naver.com/furrymari/224522112821"
    ],
    "titles": [
-    "스파이 패밀리 팝업스토어, 언제 어디서 열릴까",
-    "스파이패밀리 팝업 합정 부산 가면무도회 굿즈 및 구매 특전 총정리",
-    "스파이패밀리 MASQUERADE 팝업 총정리｜12월 16일~1월 6일 합정·부산·특전"
+    "송도 짱구 팝업스토어 크레용신짱x꾸미버스 특별전 인천 송도 현대아울렛 팝업 굿즈 포토존 총정리",
+    "송도현대아울렛 짱구 팝업스토어 후기 | 기간·위치·굿즈 가격·웨이팅 정리",
+    "송현아 인천 짱구 팝업 가보니.. 짱구팝업스토어 짱구 덕후는 여기 누워"
    ],
-   "agree": 3,
-   "posts": 4,
+   "agree": 5,
+   "posts": 8,
    "sure": true,
    "state": "now",
    "kind": "anime",
    "young": true
   },
   {
-   "id": "p-c0a03d517a",
-   "name": "크리도자기 83타워",
-   "start": "2026-12-12",
-   "end": "2026-12-20",
-   "place": "대구광역시 달서구 두류공원로 200",
-   "address": "대구 달서구 두류공원로 200",
-   "lat": 35.854058035646204,
-   "lng": 128.56471366934585,
+   "id": "p-1a9f712ae4",
+   "name": "마이림",
+   "start": "2026-12-18",
+   "end": "2026-12-24",
+   "place": "더현대 대구",
+   "address": "대구 중구 달구벌대로 2077",
+   "lat": 35.86662835745753,
+   "lng": 128.59063111852757,
    "region": "대구",
-   "url": "https://blog.naver.com/s__mini/224517710012",
+   "url": "https://blog.naver.com/phjlcj/224523065303",
    "urls": [
-    "https://blog.naver.com/s__mini/224517710012",
-    "https://blog.naver.com/rlarbgml95/224514703733",
-    "https://blog.naver.com/wlgid2275/224511814906"
+    "https://blog.naver.com/phjlcj/224523065303",
+    "https://blog.naver.com/outstore/224522820701",
+    "https://blog.naver.com/aksimi/224523216020"
    ],
    "titles": [
-    "대구 주말 아이랑 갈만한곳 | 크리도자기 83타워팝업 🐾",
-    "대구 이월드 83타워 크리 도자기 아기랑 체험 솔직리뷰",
-    "대구 이월드 크리도자기 팝업 후기 아기 손발도장 특별하게 남기기 , 12월 일정 정리"
+    "마이림 더현대 대구 팝업스토어, 12월 24일까지 사은품과 대표 퍼 가격",
+    "마이림 마이퍼 팝업스토어 위치와 겨울 에코퍼 가격 정보 총정리",
+    "이시영 마이림 퍼 자켓 뭐길래? 에코퍼 가격과 더현대 대구 팝업스토어 총정리"
+   ],
+   "agree": 5,
+   "posts": 6,
+   "sure": true,
+   "state": "now",
+   "kind": "fashion",
+   "young": true
+  },
+  {
+   "id": "p-546e5586ff",
+   "name": "어그",
+   "start": "",
+   "end": "2026-12-30",
+   "place": "서울 성동구 연무장7길 16",
+   "address": "서울 성동구 연무장7길 16",
+   "lat": 37.5439477600658,
+   "lng": 127.055097904232,
+   "region": "서울",
+   "url": "https://dabri-pick.tistory.com/25",
+   "urls": [
+    "https://dabri-pick.tistory.com/25",
+    "https://blog.naver.com/info_scanner_/224519787907",
+    "https://blog.naver.com/mike1353/224519844304"
+   ],
+   "titles": [
+    "어그 성수 팝업스토어 운영시간·위치·홀리데이 슈참 총정리",
+    "장원영 어그 아프레 시티 톨 롱부츠 가격과 미니부츠·플러프드 차이 정리",
+    "[팝업 정보] 어그 성수 팝업 12월 방문 안내, 위치·운영시간·슈참 조건"
    ],
    "agree": 3,
    "posts": 3,
    "sure": true,
    "state": "now",
-   "kind": "food",
-   "young": false
+   "kind": "fashion",
+   "young": true
   },
   {
-   "id": "p-c2e41bea8b",
-   "name": "CU 머랭롤 4900원 출시일과 파는 곳",
+   "id": "p-772acf4e23",
+   "name": "마키키",
    "start": "2026-12-18",
-   "end": "2027-01-03",
-   "place": "신세계백화점 강남점",
-   "address": "서울 서초구 신반포로 176",
-   "lat": 37.50513905101559,
-   "lng": 127.00418347181899,
+   "end": "2026-12-27",
+   "place": "성수 연무장길",
+   "address": "서울 성동구 연무장7길 13",
+   "lat": 37.5441733194254,
+   "lng": 127.054430448058,
    "region": "서울",
-   "url": "https://grand-ma.tistory.com/14",
+   "url": "https://blog.naver.com/todaypick_24/224523079825",
    "urls": [
-    "https://grand-ma.tistory.com/14",
-    "https://blog.naver.com/opiuyg/224519727663",
-    "https://blog.naver.com/ssamlogv/224518669242"
+    "https://blog.naver.com/todaypick_24/224523079825",
+    "https://blog.naver.com/storycss/224522842576",
+    "https://yourpartner99.tistory.com/61"
    ],
    "titles": [
-    "CU 머랭롤 4900원 출시일과 파는 곳 백화점 팝업 비교 총정리",
-    "CU 머랭롤 12월 17일 출시, 가격 4,900원 피스타치오 먼저…라즈베리요거트는 이달 말",
-    "CU 머랭롤 출시일·가격·재고 확인법: 피스타치오 먼저"
+    "하정우 차정원 결혼 5일 만에 첫 공식석상, 마키키 팝업 행사와 부부 근황",
+    "하정우 '마키키 와인' 팝업스토어 성수 오픈! 12/27까지 위치·시간·답례품 패키지 총정리",
+    "12.13~12.19 국내 IP 콜라보 TOP 5 | 하정우 마키키 150만 병부터 곰돌찡 우체국·디지몬 장갑까지"
    ],
    "agree": 3,
-   "posts": 5,
+   "posts": 4,
    "sure": true,
    "state": "now",
    "kind": "food",
    "young": true
   },
   {
-   "id": "p-ad9e462181",
-   "name": "식품관",
+   "id": "p-7f35cf7d76",
+   "name": "설산도",
    "start": "2026-12-18",
-   "end": "2026-12-24",
-   "place": "현대백화점 판교점",
-   "address": "경기 성남시 분당구 판교역로146번길 20",
-   "lat": 37.392793604944856,
-   "lng": 127.11201701702397,
-   "region": "경기",
-   "url": "https://blog.naver.com/simsj3240/224522192129",
+   "end": "2026-12-27",
+   "place": "롯데월드몰",
+   "address": "서울 송파구 올림픽로 300",
+   "lat": 37.51260447840551,
+   "lng": 127.10255558658325,
+   "region": "서울",
+   "url": "https://blog.naver.com/cat06089/224523238279",
    "urls": [
-    "https://blog.naver.com/simsj3240/224522192129",
-    "https://blog.naver.com/betweenscenes/224521293757"
+    "https://blog.naver.com/cat06089/224523238279",
+    "https://blog.naver.com/hjlee870518/224521230223",
+    "https://blog.naver.com/950929y/224522199528"
    ],
    "titles": [
-    "판교 현대백화점 식품관 팝업 총정리 (12/18~12/24) ,12월 연말 디저트. 간식 라인업",
-    "[판교 현대백화점] 판교 현백 식품관 4주차(12/18~12/24) 팝업 | 크리스마스 디저트부터 그릭요거트까지"
+    "[서울] 설산도 신세계 강남 팝업 설기산도 후기, 귤자몽망고 생초코딸기 맛 (12월 팝업 일정)",
+    "설산도 팝업 일정 총정리, SNS에서 핫한 딸기 설기산도 부산 상륙!",
+    "대전 신세계백화점 설산도 팝업스토어 설기 솔직후기"
    ],
-   "agree": 2,
-   "posts": 2,
+   "agree": 3,
+   "posts": 8,
    "sure": true,
    "state": "now",
    "kind": "food",
@@ -823,44 +601,100 @@
    "lat": 37.51260447840551,
    "lng": 127.10255558658325,
    "region": "서울",
-   "url": "https://blog.naver.com/suugee/224522421860",
+   "url": "https://blog.naver.com/weeoi/224523370291",
    "urls": [
-    "https://blog.naver.com/suugee/224522421860",
-    "https://blog.naver.com/sia_mom2025/224522059419",
-    "https://blog.naver.com/hello_habits/224522437976"
+    "https://blog.naver.com/weeoi/224523370291",
+    "https://blog.naver.com/pmlzzang/224523364474",
+    "https://blog.naver.com/sennis99/224523297744"
    ],
    "titles": [
-    "롯데월드몰 디저트 팝업ㅣ스노우 롯데월드몰점 팝업",
-    "잠실 롯데월드몰 지하 디저트 팝업 3곳 | 스노우·붕어로94·모락절미 가격 정리 (~12/31)",
-    "제물포웨이브 마켓 상상플랫폼 총정리! 12월 19~20일 크리스마스 & 디저트 마켓 일정과 체험·할인 혜택"
+    "12월 19·20일 서울 주말 팝업 2편｜성수 화이트타월 마지막 주말부터 코엑스 디저트 마켓까지 5곳",
+    "디저트추천 장원영디저트 현대백화점 무역센터 AVA 팝업 한정선 오픈런 후기",
+    "수북담 타임스퀘어 디저트 팝업 과일 요거트크림 찹쌀떡 가격 후기"
    ],
-   "agree": 2,
-   "posts": 5,
+   "agree": 3,
+   "posts": 6,
    "sure": true,
    "state": "now",
    "kind": "food",
    "young": true
   },
   {
-   "id": "p-de00939f82",
-   "name": "산리오",
-   "start": "2026-11-13",
-   "end": "2026-12-27",
-   "place": "용산 아이파크몰",
-   "address": "서울 용산구 한강대로23길 55",
-   "lat": 37.52881667725366,
-   "lng": 126.96453276994514,
+   "id": "p-463923516e",
+   "name": "소주한잔 26도",
+   "start": "",
+   "end": "2026-12-31",
+   "place": "서울 성동구 성수동",
+   "address": "",
+   "lat": null,
+   "lng": null,
    "region": "서울",
-   "url": "https://blog.naver.com/livemyself_/224522312686",
+   "url": "https://blog.naver.com/gariniii/224522507138",
    "urls": [
-    "https://blog.naver.com/livemyself_/224522312686",
-    "https://blog.naver.com/dh111882/224522254934",
-    "https://blog.naver.com/alazer/224514119914"
+    "https://blog.naver.com/gariniii/224522507138",
+    "https://blog.naver.com/princessyoujin/224520074066",
+    "https://blog.naver.com/smartguide365/224519800492"
    ],
    "titles": [
-    "용산 아이파크몰 놀거리 크리스마스 주말 나들이, 치이카와·산리오·헬로키티 기프트 숍",
-    "2026 용산 아이파크몰 크리스마스 트리, 용산역 크리스마스 명소 산리오 포토존까지!",
-    "산리오 팝업 12월 어디? 용산 헬로키티 벌룬부터 굿즈 4곳"
+    "임창정 소주 '소주한잔 26도' 16,800원｜12월 18일 이마트24 단독 출시, 2병 29,800원 (12/31까지)",
+    "임창정 소주한잔 26도, 이마트24 단독으로 나왔다",
+    "이마트24 소주한잔 가격·도수, 이천쌀 100% 증류식 소주 2병 행사가는?"
+   ],
+   "agree": 3,
+   "posts": 3,
+   "sure": true,
+   "state": "now",
+   "kind": "etc",
+   "young": true
+  },
+  {
+   "id": "p-4f39aab37e",
+   "name": "LOVE HOUSE",
+   "start": "2026-12-16",
+   "end": "2027-01-12",
+   "place": "케이팝스퀘어 홍대",
+   "address": "서울 마포구 양화로 141",
+   "lat": 37.5555448178997,
+   "lng": 126.921548131764,
+   "region": "서울",
+   "url": "https://blog.naver.com/daily_wd/224522292015",
+   "urls": [
+    "https://blog.naver.com/daily_wd/224522292015",
+    "https://blog.naver.com/pop-pon/224520148110",
+    "https://blog.naver.com/52ochacha/224520395507"
+   ],
+   "titles": [
+    "방탄소년단 BT21 10주년 ‘LOVE HOUSE’ 홍대 팝업, 예약 없이 무료로 보는 BTS 초기 원화",
+    "BT21 10주년 팝업 'LOVE HOUSE' 홍대 오픈! 초기 원화 첫 공개·굿즈 가격·할인 총정리 (12.16~2027.1.12)",
+    "BT21 10주년 팝업 'LOVE HOUSE' 홍대 총정리｜초기 원화·핸드프린팅 첫 공개, 폴링 인 러브 7종 가격..."
+   ],
+   "agree": 3,
+   "posts": 3,
+   "sure": true,
+   "state": "now",
+   "kind": "idol",
+   "young": true
+  },
+  {
+   "id": "p-380490a1ef",
+   "name": "연말",
+   "start": "2026-12-20",
+   "end": "2026-12-27",
+   "place": "서울 성동구 성수동",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "region": "서울",
+   "url": "https://blog.naver.com/hprealty/224523183332",
+   "urls": [
+    "https://blog.naver.com/hprealty/224523183332",
+    "https://cafe.daum.net/daegumam/LxNW/25",
+    "https://cafe.daum.net/wlv/WM55/2735"
+   ],
+   "titles": [
+    "성수 연말 팝업 7곳 (12/20~12/27) | 디즈니·기묘한 이야기·리센느 향수 오픈런 + 이 자리 하루...",
+    "🎁연말 선물 고민 끝!❤️ 먼작귀...만지작스토어 팝업(~12.27)",
+    "사우나부터 겨울잠대회까지…연말연시 즐길거리 많네~"
    ],
    "agree": 2,
    "posts": 3,
@@ -870,29 +704,169 @@
    "young": true
   },
   {
-   "id": "p-250ed3b3ec",
-   "name": "루시 왈이",
-   "start": "2026-12-18",
-   "end": "2026-12-24",
-   "place": "서울 마포구 양화로23길 4-12",
-   "address": "서울 마포구 양화로23길 4-12",
-   "lat": 37.5590670033951,
-   "lng": 126.926026319809,
+   "id": "p-3162850186",
+   "name": "뚱이",
+   "start": "2026-12-19",
+   "end": "2026-12-25",
+   "place": "롯데월드몰",
+   "address": "서울 송파구 올림픽로 300",
+   "lat": 37.51260447840551,
+   "lng": 127.10255558658325,
    "region": "서울",
-   "url": "https://blog.naver.com/avocadolog/224522036136",
+   "url": "https://happycloud-cute.tistory.com/12",
    "urls": [
-    "https://blog.naver.com/avocadolog/224522036136",
-    "https://blog.naver.com/rina_425/224521312600"
+    "https://happycloud-cute.tistory.com/12",
+    "https://blog.naver.com/kdmmh/224522422791",
+    "https://blog.naver.com/roa_daddy_/224516053029"
    ],
    "titles": [
-    "루시 왈이 팝업 홍대 | 오늘 오픈해 24일까지, 사전 예약 빠르게 마감된 이유",
-    "루시 왈이 홍대 팝업 WAL'S HOLIDAY PARTY :: 투니크 홍대점 예약 운영시간 굿즈 가격"
+    "순천 캐릭터 루미뚱이 성수 팝업 메리 머드 크리스마스 12월 25일까지",
+    "루미·뚱이 성수 팝업 메리 머드 크리스마스｜12월 19일~25일, 스탬프 랠리와 크리스마스 굿즈",
+    "로뚱이와 함께한 주간일기 2️⃣ | 12월 7일 ~ 12월 13일 (feat. 문화센터를 다니는 그녀)"
+   ],
+   "agree": 2,
+   "posts": 3,
+   "sure": true,
+   "state": "now",
+   "kind": "character",
+   "young": true
+  },
+  {
+   "id": "p-469655d9c9",
+   "name": "마켓",
+   "start": "2026-10-30",
+   "end": "2026-12-31",
+   "place": "더현대 서울",
+   "address": "서울 영등포구 여의대로 108",
+   "lat": 37.525872071029134,
+   "lng": 126.92844612411159,
+   "region": "서울",
+   "url": "https://sdryu89.tistory.com/569",
+   "urls": [
+    "https://sdryu89.tistory.com/569",
+    "https://blog.naver.com/pilatesm/224523193839",
+    "https://daily-benefit-lab.tistory.com/25"
+   ],
+   "titles": [
+    "광장 스케이트장부터 한강 나이트 사우나·크리스마스 마켓 먹거리까지! 2026 연말 서울 겨울 나들이...",
+    "광주나가노마켓 팝업 운영시간과 예약, 12월 31일까지 방문 전 확인할 것",
+    "2026 서울 크리스마스 무료 행사·마켓 6곳 총정리｜광화문·청계천·DDP·뚝섬·여의도·예술의전당..."
+   ],
+   "agree": 2,
+   "posts": 4,
+   "sure": true,
+   "state": "now",
+   "kind": "food",
+   "young": true
+  },
+  {
+   "id": "p-fd4bbe9ec0",
+   "name": "캐릭터",
+   "start": "2026-12-15",
+   "end": "2026-12-31",
+   "place": "더현대 서울",
+   "address": "서울 영등포구 여의대로 108",
+   "lat": 37.525872071029134,
+   "lng": 126.92844612411159,
+   "region": "서울",
+   "url": "https://blog.naver.com/esfj_travelog/224522710516",
+   "urls": [
+    "https://blog.naver.com/esfj_travelog/224522710516",
+    "https://myview69285.tistory.com/45",
+    "https://happycloud-cute.tistory.com/12"
+   ],
+   "titles": [
+    "크리스마스 주말 장보기·캐릭터 팝업 총정리｜이마트·롯데마트 할인, 미피·가나디·톱토이",
+    "치이카와 해피밀 품절 대란·3차 출시 없음, 용산 치이카와샵·연말 캐릭터 팝업 오픈런 총정리",
+    "순천 캐릭터 루미뚱이 성수 팝업 메리 머드 크리스마스 12월 25일까지"
+   ],
+   "agree": 2,
+   "posts": 4,
+   "sure": true,
+   "state": "now",
+   "kind": "character",
+   "young": true
+  },
+  {
+   "id": "p-cdc20a2f91",
+   "name": "녹태원",
+   "start": "2026-12-18",
+   "end": "2026-12-31",
+   "place": "서울특별시 송파구 올림픽로 269",
+   "address": "서울 송파구 올림픽로 269",
+   "lat": 37.51415517282629,
+   "lng": 127.10143451692626,
+   "region": "서울",
+   "url": "https://ohfam.tistory.com/230",
+   "urls": [
+    "https://ohfam.tistory.com/230",
+    "https://blog.naver.com/carys8056/224522410294"
+   ],
+   "titles": [
+    "잠실 녹태원 팝업, 개성주악 사러 가기 전 알아둘 4가지",
+    "12월 팝업 : 녹태원 롯데백화점 잠실점 팝업 OPEN"
    ],
    "agree": 2,
    "posts": 2,
    "sure": true,
    "state": "now",
-   "kind": "etc",
+   "kind": "tech",
+   "young": true
+  },
+  {
+   "id": "p-de00939f82",
+   "name": "산리오",
+   "start": "",
+   "end": "2026-12-27",
+   "place": "롯데백화점 잠실점",
+   "address": "서울 송파구 올림픽로 240",
+   "lat": 37.51201141930842,
+   "lng": 127.0985552869803,
+   "region": "서울",
+   "url": "https://blog.naver.com/nature_story/224523270044",
+   "urls": [
+    "https://blog.naver.com/nature_story/224523270044",
+    "https://blog.naver.com/staypositive_haley/224523267089",
+    "https://cafe.daum.net/daegumam/LxNW/25"
+   ],
+   "titles": [
+    "CGV 산리오 키링부터 포켓몬·미피·호빵맨까지! 12월 캐릭터 콜라보 신상 8종 총정리",
+    "용산 아이파크몰 6층 산리오 물음표 상점 팝업 후기｜헬로키티 굿즈·잠옷·무료 이벤트 (~12/27)",
+    "산리오, 몬치치까지! 텐바이텐 만지작스토어 팝업(~12.27)"
+   ],
+   "agree": 2,
+   "posts": 4,
+   "sure": true,
+   "state": "now",
+   "kind": "character",
+   "young": true
+  },
+  {
+   "id": "p-7f6fd9e899",
+   "name": "치이카와",
+   "start": "2026-12-11",
+   "end": "2027-01-10",
+   "place": "더현대 서울",
+   "address": "서울 영등포구 여의대로 108",
+   "lat": 37.525872071029134,
+   "lng": 126.92844612411159,
+   "region": "서울",
+   "url": "https://mingddu-log.tistory.com/9",
+   "urls": [
+    "https://mingddu-log.tistory.com/9",
+    "https://blog.naver.com/eggmali/224522875130",
+    "https://blog.naver.com/minciilee/224522750286"
+   ],
+   "titles": [
+    "4,800원 장난감에 새벽 2시 오픈런…'치이카와' 해피밀 2차도 당일 품절된 이유 🧸",
+    "해피밀 품절·용산 5시간 대기·오늘 개막한 에버랜드…'치이카와' 열풍 3가지",
+    "신촌홍대 치이카와 토벌 팝업 애니랩스, 꽝없는 뽑기(생일요정 우사기, 폼폼푸린 우사기)"
+   ],
+   "agree": 2,
+   "posts": 9,
+   "sure": true,
+   "state": "now",
+   "kind": "character",
    "young": true
   },
   {
@@ -924,6 +898,196 @@
    "young": true
   },
   {
+   "id": "p-cbcf892bd8",
+   "name": "TEA라미수",
+   "start": "2026-12-18",
+   "end": "2027-01-03",
+   "place": "더현대 서울",
+   "address": "서울 영등포구 여의대로 108",
+   "lat": 37.525872071029134,
+   "lng": 126.92844612411159,
+   "region": "서울",
+   "url": "https://blog.naver.com/shimsangmin123/224522676224",
+   "urls": [
+    "https://blog.naver.com/shimsangmin123/224522676224",
+    "https://blog.naver.com/kdmmh/224522119410",
+    "https://blog.naver.com/seulseullog/224521849392"
+   ],
+   "titles": [
+    "더현대 서울 TEA라미수 팝업, 24일까지 성냥·초 든 티라미수",
+    "TEA라미수 더현대 서울 팝업 오늘 오픈｜이성훈 셰프 차 티라미수, 24일까지·압구정은 26일부터",
+    "서울] 더현대 서울 B1 식품팝업 12/18(금)~12/24(목) 후기(오복수산/TEA라미수/릴리언바게트/유일닭강정)"
+   ],
+   "agree": 2,
+   "posts": 4,
+   "sure": true,
+   "state": "now",
+   "kind": "food",
+   "young": true
+  },
+  {
+   "id": "p-c241bd75d7",
+   "name": "식품관 지하1층",
+   "start": "2026-12-18",
+   "end": "2026-12-24",
+   "place": "현대백화점 판교점",
+   "address": "경기 성남시 분당구 판교역로146번길 20",
+   "lat": 37.392793604944856,
+   "lng": 127.11201701702397,
+   "region": "경기",
+   "url": "https://blog.naver.com/aki_design/224522581315",
+   "urls": [
+    "https://blog.naver.com/aki_design/224522581315",
+    "https://blog.naver.com/betweenscenes/224521293757"
+   ],
+   "titles": [
+    "판교 현대백화점 식품관 지하1층 팝업 12.18(금)~12.24(목)",
+    "[판교 현대백화점] 판교 현백 식품관 4주차(12/18~12/24) 팝업 | 크리스마스 디저트부터 그릭요거트까지"
+   ],
+   "agree": 2,
+   "posts": 2,
+   "sure": true,
+   "state": "now",
+   "kind": "food",
+   "young": true
+  },
+  {
+   "id": "p-ae58190f4d",
+   "name": "러퓸 더 기프트 호텔",
+   "start": "2026-12-18",
+   "end": "2027-01-10",
+   "place": "성수 연무장길",
+   "address": "서울 성동구 연무장7길 13",
+   "lat": 37.5441733194254,
+   "lng": 127.054430448058,
+   "region": "서울",
+   "url": "https://blog.naver.com/suberryzip/224522818699",
+   "urls": [
+    "https://blog.naver.com/suberryzip/224522818699",
+    "https://blog.naver.com/wersdf258/224522125878"
+   ],
+   "titles": [
+    "간단한 미션으로 디퓨저 & 핸드크림 본품까지 싹쓸이! '러퓸(LUVFUME) 더 기프트 호텔' 오픈 첫날 방문...",
+    "성수 팝업 러퓸 더 기프트 호텔 무료입장 초대장 클리어런스 정리 최대 77%할인 증정 꿀팁"
+   ],
+   "agree": 2,
+   "posts": 2,
+   "sure": true,
+   "state": "now",
+   "kind": "food",
+   "young": true
+  },
+  {
+   "id": "p-24e227db63",
+   "name": "알랭 뒤카스 초콜릿",
+   "start": "",
+   "end": "2026-12-31",
+   "place": "더현대 서울",
+   "address": "서울 영등포구 여의대로 108",
+   "lat": 37.525872071029134,
+   "lng": 126.92844612411159,
+   "region": "서울",
+   "url": "https://blog.naver.com/sia_mom2025/224522824587",
+   "urls": [
+    "https://blog.naver.com/sia_mom2025/224522824587",
+    "https://blog.naver.com/jungjisu2/224513164393",
+    "https://ohfam.tistory.com/188"
+   ],
+   "titles": [
+    "잠실 롯데월드몰 알랭 뒤카스 초콜릿 팝업 | 12월 31일까지, 가격·증정 이벤트 정리",
+    "알랭 뒤카스 더현대 신세계 롯데 팝업 가격 예약",
+    "더현대 알랭 뒤카스 팝업, 1월 3일까지 가기 전 알아둘 4가지"
+   ],
+   "agree": 2,
+   "posts": 4,
+   "sure": true,
+   "state": "now",
+   "kind": "food",
+   "young": true
+  },
+  {
+   "id": "p-870f838497",
+   "name": "코드기아스 시리즈 20주년",
+   "start": "2026-12-11",
+   "end": "2026-12-24",
+   "place": "AK플라자 홍대",
+   "address": "서울 마포구 양화로 188",
+   "lat": 37.55780854901018,
+   "lng": 126.92640783829829,
+   "region": "서울",
+   "url": "https://blog.naver.com/qkqhekd999/224522857746",
+   "urls": [
+    "https://blog.naver.com/qkqhekd999/224522857746",
+    "https://blog.naver.com/uyong_man/224513501820"
+   ],
+   "titles": [
+    "홍대 AK플라자 코드기아스 시리즈 20주년 팝업｜12월 24일까지, 를르슈 등신대·MD 17종·럭키드로우...",
+    "코드기아스(코드기어스) 20주년 팝업 홍대 AK플라자 12월 24일까지 | 입장 방법·운영시간·굿즈..."
+   ],
+   "agree": 2,
+   "posts": 2,
+   "sure": true,
+   "state": "now",
+   "kind": "movie",
+   "young": true
+  },
+  {
+   "id": "p-fc44511862",
+   "name": "무신사 스토어 미스테리어스 호텔",
+   "start": "2026-12-15",
+   "end": "2026-12-29",
+   "place": "서울 마포구 홍대",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "region": "서울",
+   "url": "https://blog.naver.com/042789/224523038588",
+   "urls": [
+    "https://blog.naver.com/042789/224523038588",
+    "https://blog.naver.com/rjsdn3384/224522855527",
+    "https://blog.naver.com/ceptall/224507605593"
+   ],
+   "titles": [
+    "무신사 스토어 홍대 미스테리어스 호텔 팝업 다녀옴",
+    "(뀰리뷰) 더미스테리어스호텔 무신사 스토어 홍대 팝업 후기",
+    "챗GPT 닷츠 플러스로 풀렸다 | 올리브영·무신사 8곳 연동, 한국에서 되는 것과 안 되는 것"
+   ],
+   "agree": 2,
+   "posts": 3,
+   "sure": true,
+   "state": "now",
+   "kind": "fashion",
+   "young": true
+  },
+  {
+   "id": "p-efa826aa1a",
+   "name": "듀오마트",
+   "start": "2026-12-21",
+   "end": "2026-12-30",
+   "place": "롯데월드몰",
+   "address": "서울 송파구 올림픽로 300",
+   "lat": 37.51260447840551,
+   "lng": 127.10255558658325,
+   "region": "서울",
+   "url": "https://blog.naver.com/storycss/224522943510",
+   "urls": [
+    "https://blog.naver.com/storycss/224522943510",
+    "https://blog.naver.com/cielo_912/224521501785",
+    "https://blog.naver.com/ccabc27/224519326660"
+   ],
+   "titles": [
+    "듀오링고 편의점 '듀오마트 서울' 12월 21일 오픈! 잠실 롯데월드몰 입장 조건·예약·한정 굿즈 총정리",
+    "듀오링고 팝업 듀오마트 서울 예약 방법 잠실 롯데월드몰 12월 21일~30일, 오늘 레슨 안 하면 입장 불가?",
+    "12월 크리스마스 팝업스토어 2026 — 가나디 우체국(12/15 개막)·듀오마트 예약과 휴관일 주의점"
+   ],
+   "agree": 13,
+   "posts": 13,
+   "sure": true,
+   "state": "soon",
+   "kind": "character",
+   "young": true
+  },
+  {
    "id": "p-0c18197a20",
    "name": "듀오링고",
    "start": "2026-12-21",
@@ -933,19 +1097,19 @@
    "lat": 37.51260447840551,
    "lng": 127.10255558658325,
    "region": "서울",
-   "url": "https://blog.naver.com/cielo_912/224521501785",
+   "url": "https://gogomindu.tistory.com/37",
    "urls": [
+    "https://gogomindu.tistory.com/37",
     "https://blog.naver.com/cielo_912/224521501785",
-    "https://blog.naver.com/faith7191/224519530431",
-    "https://blog.naver.com/fpwjsem90/224519230000"
+    "https://blog.naver.com/faith7191/224519530431"
    ],
    "titles": [
+    "12월 4주차 서울 팝업·축제 총정리 2026 | 서일페·듀오링고·성수 팝업 7곳·강남아이즈·더현대 한눈...",
     "듀오링고 팝업 듀오마트 서울 예약 방법 잠실 롯데월드몰 12월 21일~30일, 오늘 레슨 안 하면 입장 불가?",
-    "잠실 듀오링고 팝업 듀오마트 서울, 12/21 오픈 서울 한정 굿즈와 입장 방법",
-    "듀오링고 듀오마트 팝업 롯데월드몰｜서울 팝업 운영시간 위치 한정 굿즈 12월 30일까지"
+    "잠실 듀오링고 팝업 듀오마트 서울, 12/21 오픈 서울 한정 굿즈와 입장 방법"
    ],
-   "agree": 5,
-   "posts": 5,
+   "agree": 7,
+   "posts": 7,
    "sure": true,
    "state": "soon",
    "kind": "character",
@@ -976,6 +1140,30 @@
    "young": true
   },
   {
+   "id": "p-a4516f303f",
+   "name": "명동·보신각·아차산 갈 때 꼭 보세요",
+   "start": "2026-12-24",
+   "end": "2027-01-03",
+   "place": "서울 성동구 성수동",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "region": "서울",
+   "url": "https://blog.jokerx04.com/1206",
+   "urls": [
+    "https://blog.jokerx04.com/1206"
+   ],
+   "titles": [
+    "“명동·보신각·아차산 갈 때 꼭 보세요” 12월 24일~1월 3일 인파관리 특별대책·17개 지역·6개 역사..."
+   ],
+   "agree": 1,
+   "posts": 1,
+   "sure": false,
+   "state": "soon",
+   "kind": "food",
+   "young": true
+  },
+  {
    "id": "p-5f21c36dec",
    "name": "단기알바 광복로 트리축제 벡스코 서면",
    "start": "2026-12-24",
@@ -1000,29 +1188,31 @@
    "young": true
   },
   {
-   "id": "p-15497c4d24",
-   "name": "신인감독 김연경2",
-   "start": "2026-12-26",
-   "end": "2027-01-03",
-   "place": "신세계 센텀시티",
-   "address": "부산 해운대구 센텀남대로 35",
-   "lat": 35.16864392798528,
-   "lng": 129.12907174004943,
-   "region": "부산",
-   "url": "https://blog.naver.com/hobbist88/224521272106",
+   "id": "p-01dfcee565",
+   "name": "몬치치 해피 윈터",
+   "start": "2026-12-25",
+   "end": "2027-01-17",
+   "place": "서울 성동구 연무장15길 11",
+   "address": "서울 성동구 연무장15길 11",
+   "lat": 37.5426445439481,
+   "lng": 127.059573316959,
+   "region": "서울",
+   "url": "https://blog.naver.com/oggwang2/224522625226",
    "urls": [
-    "https://blog.naver.com/hobbist88/224521272106",
-    "https://blog.naver.com/9ataraxia/224521151478"
+    "https://blog.naver.com/oggwang2/224522625226",
+    "https://blog.naver.com/salary_log_/224521788312",
+    "https://blog.naver.com/homebodyk/224522556441"
    ],
    "titles": [
-    "신인감독 김연경2 부산팝업스토어 일정 및 사전예약하기",
-    "이제는 부산이다 신인감독 김연경2 부산 팝업 예약 총정리"
+    "성수 몬치치 해피 윈터 팝업 오픈 한정판 인형·보딩 패스·스티커 증정 총정리",
+    "성수 몬치치 해피윈터 팝업 총정리｜기간·예약·한정판 굿즈·선입장 신청·주차 (12/25~1/17)",
+    "성수 몬치치 팝업 12월 25일 오픈｜해피 윈터 한정 인형·무료 입장·특전"
    ],
-   "agree": 2,
-   "posts": 2,
+   "agree": 19,
+   "posts": 19,
    "sure": true,
    "state": "soon",
-   "kind": "food",
+   "kind": "character",
    "young": true
   },
   {
@@ -1035,118 +1225,22 @@
    "lat": 37.55780854901018,
    "lng": 126.92640783829829,
    "region": "서울",
-   "url": "https://blog.naver.com/ohnyonyo/224521823474",
+   "url": "https://keemang.tistory.com/45",
    "urls": [
+    "https://keemang.tistory.com/45",
     "https://blog.naver.com/ohnyonyo/224521823474",
-    "https://blog.naver.com/eh_db/224520054034",
-    "https://blog.naver.com/baconeggmilk/224514299111"
+    "https://blog.naver.com/eh_db/224520054034"
    ],
    "titles": [
+    "슈가슈가룬 팝업스토어 홍대·수원 12월 21일 사전예약 시간, 굿즈 가격과 인형 예약 방법 (12.29~1.26)",
     "슈가슈가룬 팝업스토어 2026 홍대·수원 사전예약 굿즈 가격 특전 총정리",
-    "슈가슈가룬 팝업스토어, 쇼콜라·바닐라 인형 사전 예약 및 수령 방법 총정리",
-    "슈가슈가룬 팝업 홍대·수원 12월 29일 개장, 쇼콜라 펜던트 키링 가격"
+    "슈가슈가룬 팝업스토어, 쇼콜라·바닐라 인형 사전 예약 및 수령 방법 총정리"
    ],
-   "agree": 8,
-   "posts": 9,
+   "agree": 9,
+   "posts": 10,
    "sure": true,
    "state": "soon",
    "kind": "anime",
-   "young": true
-  },
-  {
-   "id": "p-5b22ad1e24",
-   "name": "뷰티",
-   "start": "2026-12-18",
-   "end": "2026-12-20",
-   "place": "서울 성동구 성수동",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "region": "서울",
-   "url": "https://blog.naver.com/tjrdud4775/224521675152",
-   "urls": [
-    "https://blog.naver.com/tjrdud4775/224521675152"
-   ],
-   "titles": [
-    "12월 3주차 서울·성수 뷰티 팝업 5곳, 이번 주말 18~20일에 갈 곳만 골랐어요~"
-   ],
-   "agree": 1,
-   "posts": 1,
-   "sure": false,
-   "state": "now",
-   "kind": "beauty",
-   "young": true
-  },
-  {
-   "id": "p-58114408bf",
-   "name": "전국 핫한 푸드",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "place": "",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "region": "",
-   "url": "https://blog.naver.com/foodlist7/224517872254",
-   "urls": [
-    "https://blog.naver.com/foodlist7/224517872254"
-   ],
-   "titles": [
-    "이번 주말 어디 갈까? 전국 핫한 푸드 팝업스토어 BEST 12 총정리 (12월 19일~20일)"
-   ],
-   "agree": 1,
-   "posts": 1,
-   "sure": false,
-   "state": "now",
-   "kind": "food",
-   "young": true
-  },
-  {
-   "id": "p-14f80c1f58",
-   "name": "뚝섬 먼작귀 치이카와",
-   "start": "2026-12-18",
-   "end": "2026-12-20",
-   "place": "서울 성동구 상원4길 6-1",
-   "address": "서울 성동구 상원4길 6-1",
-   "lat": 37.5471147101957,
-   "lng": 127.049111768339,
-   "region": "서울",
-   "url": "https://blog.naver.com/sentimental02/224521906977",
-   "urls": [
-    "https://blog.naver.com/sentimental02/224521906977"
-   ],
-   "titles": [
-    "뚝섬 먼작귀 치이카와 팝업스토어 굿즈 현황 목록 가격 후기 | 성수 뚝섬 팝업"
-   ],
-   "agree": 1,
-   "posts": 1,
-   "sure": false,
-   "state": "now",
-   "kind": "character",
-   "young": true
-  },
-  {
-   "id": "p-af32c2fc05",
-   "name": "미즈사와 새 코치 재킷, 여기서 먼저",
-   "start": "",
-   "end": "2026-12-23",
-   "place": "신세계백화점 강남점",
-   "address": "서울 서초구 신반포로 176",
-   "lat": 37.50513905101559,
-   "lng": 127.00418347181899,
-   "region": "서울",
-   "url": "https://blog.naver.com/hhooee1923/224520113685",
-   "urls": [
-    "https://blog.naver.com/hhooee1923/224520113685"
-   ],
-   "titles": [
-    "“미즈사와 새 코치 재킷, 여기서 먼저” 데상트 신세계 강남점 팝업"
-   ],
-   "agree": 1,
-   "posts": 1,
-   "sure": false,
-   "state": "now",
-   "kind": "fashion",
    "young": true
   },
   {
@@ -1159,70 +1253,46 @@
    "lat": 37.5441733194254,
    "lng": 127.054430448058,
    "region": "서울",
-   "url": "https://blog.naver.com/hello_habits/224522437976",
+   "url": "https://easyna26.tistory.com/7",
    "urls": [
-    "https://blog.naver.com/hello_habits/224522437976",
+    "https://easyna26.tistory.com/7",
+    "https://blog.naver.com/ohs6755/224523500945",
     "https://blog.naver.com/junsmart/224519555021"
    ],
    "titles": [
-    "제물포웨이브 마켓 상상플랫폼 총정리! 12월 19~20일 크리스마스 & 디저트 마켓 일정과 체험·할인 혜택",
+    "트리는 작게, 케이크는 싸게 | 가성비 크리스마스·오늘(12/20) 마감 연말 할인 총정리",
+    "스타필드 안성 연말 소식 총정리 별마당 도서관 오픈 일정부터 레고 팝업 할인까지",
     "올영세일 놓쳤다면? 올리브영 어워즈 위크(12월 18일~24일) 할인 & 성수 팝업 스쿱·산타 이벤트 총정리"
    ],
    "agree": 1,
-   "posts": 2,
+   "posts": 3,
    "sure": false,
    "state": "now",
    "kind": "beauty",
    "young": true
   },
   {
-   "id": "p-5519890c52",
-   "name": "지금 무신사 뷰티로 갈아타영",
+   "id": "p-38b122f67e",
+   "name": "부문 1위와",
    "start": "2026-12-18",
    "end": "2026-12-24",
-   "place": "",
+   "place": "서울 성동구 성수동",
    "address": "",
    "lat": null,
    "lng": null,
-   "region": "",
-   "url": "https://myview69285.tistory.com/34",
+   "region": "서울",
+   "url": "https://blog.naver.com/checkin_lab/224520375593",
    "urls": [
-    "https://myview69285.tistory.com/34"
+    "https://blog.naver.com/checkin_lab/224520375593"
    ],
    "titles": [
-    "2026 무신사 뷰티 어워즈 총정리｜'지금 무신사 뷰티로 갈아타영' 최대 51,000원 환승 쿠폰·15만 원..."
+    "올리브영 어워즈 위크 158개 할인 | 12월 18~24일, 부문 1위와 팝업 25곳"
    ],
    "agree": 1,
    "posts": 1,
    "sure": false,
    "state": "now",
    "kind": "beauty",
-   "young": true
-  },
-  {
-   "id": "p-3162850186",
-   "name": "뚱이",
-   "start": "2026-12-19",
-   "end": "2026-12-25",
-   "place": "롯데월드몰",
-   "address": "서울 송파구 올림픽로 300",
-   "lat": 37.51260447840551,
-   "lng": 127.10255558658325,
-   "region": "서울",
-   "url": "https://blog.naver.com/kdmmh/224522422791",
-   "urls": [
-    "https://blog.naver.com/kdmmh/224522422791",
-    "https://blog.naver.com/roa_daddy_/224516053029"
-   ],
-   "titles": [
-    "루미·뚱이 성수 팝업 메리 머드 크리스마스｜12월 19일~25일, 스탬프 랠리와 크리스마스 굿즈",
-    "로뚱이와 함께한 주간일기 2️⃣ | 12월 7일 ~ 12월 13일 (feat. 문화센터를 다니는 그녀)"
-   ],
-   "agree": 1,
-   "posts": 2,
-   "sure": false,
-   "state": "now",
-   "kind": "character",
    "young": true
   },
   {
@@ -1250,21 +1320,45 @@
    "young": true
   },
   {
-   "id": "p-5ee50d6436",
-   "name": "크림",
-   "start": "",
-   "end": "2026-12-31",
-   "place": "롯데월드몰",
-   "address": "서울 송파구 올림픽로 300",
-   "lat": 37.51260447840551,
-   "lng": 127.10255558658325,
-   "region": "서울",
-   "url": "https://blog.naver.com/armykjh84/224521186121",
+   "id": "p-27724d04a9",
+   "name": "상인 하리보",
+   "start": "2026-12-16",
+   "end": "2026-12-27",
+   "place": "대구 달서구 월배로 232",
+   "address": "대구 달서구 월배로 232",
+   "lat": 35.81879043423177,
+   "lng": 128.53890166350524,
+   "region": "대구",
+   "url": "https://blog.naver.com/yyyyy_u/224520212329",
    "urls": [
-    "https://blog.naver.com/armykjh84/224521186121"
+    "https://blog.naver.com/yyyyy_u/224520212329"
    ],
    "titles": [
-    "노머(NORMOR) 크림 팝업, 잠실 롯데월드몰 12월 31일까지 최대 30%"
+    "대구 상인롯데백화점 하리보 팝업스토어 내돈내산 후기 : 기간, 젤리 종류, 굿즈, 크리스마스 한정판 젤리"
+   ],
+   "agree": 1,
+   "posts": 1,
+   "sure": false,
+   "state": "now",
+   "kind": "food",
+   "young": true
+  },
+  {
+   "id": "p-df490ad205",
+   "name": "애프터프레이 홀리데이",
+   "start": "",
+   "end": "2026-12-27",
+   "place": "무신사 스페이스 한남",
+   "address": "서울 용산구 이태원로 230",
+   "lat": 37.5354948156797,
+   "lng": 126.999290592138,
+   "region": "서울",
+   "url": "https://blog.naver.com/kenetics/224523222600",
+   "urls": [
+    "https://blog.naver.com/kenetics/224523222600"
+   ],
+   "titles": [
+    "애프터프레이 한남 홀리데이 팝업 홈커밍 에디션 할인 및 사은품 안내"
    ],
    "agree": 1,
    "posts": 1,
@@ -1274,75 +1368,199 @@
    "young": true
   },
   {
-   "id": "p-8efb7743ec",
-   "name": "에비뉴엘 튜더 F1",
+   "id": "p-9d7ab015cb",
+   "name": "텐바이텐 만지작스토어",
+   "start": "2026-11-02",
+   "end": "2026-12-27",
+   "place": "AK플라자 홍대",
+   "address": "서울 마포구 양화로 188",
+   "lat": 37.55780854901018,
+   "lng": 126.92640783829829,
+   "region": "서울",
+   "url": "https://cafe.daum.net/daegumam/LxNW/25",
+   "urls": [
+    "https://cafe.daum.net/daegumam/LxNW/25",
+    "https://blog.naver.com/luv_zzolong/224469022158"
+   ],
+   "titles": [
+    "산리오, 몬치치까지! 텐바이텐 만지작스토어 팝업(~12.27)",
+    "홍대로 다녀온 치이카와 토벌기 : 도레미랜드, 텐바이텐, 연도문구, 미니소 (ft.내돈내산)"
+   ],
+   "agree": 1,
+   "posts": 2,
+   "sure": false,
+   "state": "now",
+   "kind": "character",
+   "young": true
+  },
+  {
+   "id": "p-4c358a33cc",
+   "name": "그린블리스 유기농 면 양말",
+   "start": "2026-12-01",
+   "end": "2026-12-27",
+   "place": "서울 성동구 아차산로 72",
+   "address": "서울 성동구 아차산로 72",
+   "lat": 37.545278974581,
+   "lng": 127.052147724048,
+   "region": "서울",
+   "url": "https://blog.naver.com/powerark/224522915234",
+   "urls": [
+    "https://blog.naver.com/powerark/224522915234"
+   ],
+   "titles": [
+    "성수동 크리스마스 선물 추천｜그린블리스 유기농 면 양말 팝업스토어 방문기 (12.1~12.27)"
+   ],
+   "agree": 1,
+   "posts": 1,
+   "sure": false,
+   "state": "now",
+   "kind": "fashion",
+   "young": true
+  },
+  {
+   "id": "p-809fdc4fa1",
+   "name": "서면 피마원",
    "start": "",
-   "end": "2026-12-31",
-   "place": "롯데백화점 잠실점",
-   "address": "서울 송파구 올림픽로 240",
-   "lat": 37.51201141930842,
-   "lng": 127.0985552869803,
-   "region": "서울",
-   "url": "https://blog.naver.com/qkqhekd999/224521736931",
-   "urls": [
-    "https://blog.naver.com/qkqhekd999/224521736931"
-   ],
-   "titles": [
-    "잠실 롯데백화점 에비뉴엘 튜더 F1 팝업 본 투 레이스｜12월 31일까지, 레이싱 체험 3종·가챠·포토존..."
-   ],
-   "agree": 1,
-   "posts": 1,
-   "sure": false,
-   "state": "now",
-   "kind": "art",
-   "young": true
-  },
-  {
-   "id": "p-9769cf107b",
-   "name": "서면 해리포터",
-   "start": "2026-10-30",
-   "end": "2027-01-07",
-   "place": "부산 부산진구 서면",
-   "address": "",
-   "lat": null,
-   "lng": null,
+   "end": "2026-12-30",
+   "place": "서면 삼정타워",
+   "address": "부산 부산진구 중앙대로 672",
+   "lat": 35.1530135123952,
+   "lng": 129.059606833427,
    "region": "부산",
-   "url": "https://blog.naver.com/suz22/224521257501",
+   "url": "https://blog.naver.com/love_hachiware/224522748413",
    "urls": [
-    "https://blog.naver.com/suz22/224521257501"
+    "https://blog.naver.com/love_hachiware/224522748413"
    ],
    "titles": [
-    "서면 해리포터 팝업 후기, 롯데백화점 부산본점 굿즈 가격"
-   ],
-   "agree": 1,
-   "posts": 1,
-   "sure": false,
-   "state": "now",
-   "kind": "movie",
-   "young": true
-  },
-  {
-   "id": "p-1986492839",
-   "name": "해외 한정 개운 리락쿠마",
-   "start": "2026-12-11",
-   "end": "2027-01-10",
-   "place": "AK PLAZA 홍대 2층",
-   "address": "서울 마포구 와우산로29가길 79",
-   "lat": 37.5536974225311,
-   "lng": 126.925172662023,
-   "region": "서울",
-   "url": "https://blog.naver.com/imafoody/224518687623",
-   "urls": [
-    "https://blog.naver.com/imafoody/224518687623"
-   ],
-   "titles": [
-    "해외 한정 개운 리락쿠마 팝업스토어 일정ㅣ팝업 굿즈 총정리 오마모리 마네키네코 대만 말레이시아..."
+    "[부산] 서면 삼정타워 피마원 팝업 방문 후기｜마마어워즈 굿즈 종류 및 가격 총정리"
    ],
    "agree": 1,
    "posts": 1,
    "sure": false,
    "state": "now",
    "kind": "character",
+   "young": true
+  },
+  {
+   "id": "p-1f93b51aed",
+   "name": "본간식 훗카이도초콜릿 스노우 SNOWS",
+   "start": "2026-12-11",
+   "end": "2026-12-31",
+   "place": "롯데월드몰",
+   "address": "서울 송파구 올림픽로 300",
+   "lat": 37.51260447840551,
+   "lng": 127.10255558658325,
+   "region": "서울",
+   "url": "https://blog.naver.com/vending26/224523213342",
+   "urls": [
+    "https://blog.naver.com/vending26/224523213342"
+   ],
+   "titles": [
+    "일본간식 훗카이도초콜릿 스노우 SNOWS 잠실 롯데월드몰 팝업, 스노우칩스 스노우샌드 후기"
+   ],
+   "agree": 1,
+   "posts": 1,
+   "sure": false,
+   "state": "now",
+   "kind": "food",
+   "young": true
+  },
+  {
+   "id": "p-e6b2839c7d",
+   "name": "THE DREAM HOLIDAY CLOSET",
+   "start": "2026-12-17",
+   "end": "2026-12-31",
+   "place": "더현대 서울",
+   "address": "서울 영등포구 여의대로 108",
+   "lat": 37.525872071029134,
+   "lng": 126.92844612411159,
+   "region": "서울",
+   "url": "https://blog.naver.com/99551414/224522510130",
+   "urls": [
+    "https://blog.naver.com/99551414/224522510130"
+   ],
+   "titles": [
+    "여의도 샵사이다 홀리데이 팝업스토어 'THE DREAM HOLIDAY CLOSET' (12/17~12/31 · 더현대 서울)"
+   ],
+   "agree": 1,
+   "posts": 1,
+   "sure": false,
+   "state": "now",
+   "kind": "etc",
+   "young": true
+  },
+  {
+   "id": "p-c01df427ae",
+   "name": "터치소울 인더호텔 고체탈취제",
+   "start": "2026-12-15",
+   "end": "2027-01-03",
+   "place": "롯데백화점 잠실점",
+   "address": "서울 송파구 올림픽로 240",
+   "lat": 37.51201141930842,
+   "lng": 127.0985552869803,
+   "region": "서울",
+   "url": "https://blog.naver.com/tjrdud4775/224522833302",
+   "urls": [
+    "https://blog.naver.com/tjrdud4775/224522833302",
+    "https://blog.naver.com/chorokbaram_piuda/224515322808"
+   ],
+   "titles": [
+    "터치소울 인더호텔 고체탈취제 팝업 잠실 롯데백화점 4층, 1월 3일까지 19,900원~",
+    "잠실 롯데월드몰 이번 주 마감 팝업 총정리 (12월 15일~20일) 그리고 터치소울 오픈 소식"
+   ],
+   "agree": 1,
+   "posts": 2,
+   "sure": false,
+   "state": "now",
+   "kind": "tech",
+   "young": true
+  },
+  {
+   "id": "p-14ed4c1089",
+   "name": "헛걸음 없는",
+   "start": "",
+   "end": "2027-01-10",
+   "place": "서울 성동구 성수동",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "region": "서울",
+   "url": "https://myinfo58843.tistory.com/252",
+   "urls": [
+    "https://myinfo58843.tistory.com/252"
+   ],
+   "titles": [
+    "입고가 | 헛걸음 없는 성수동 팝업 지도, 옷가게 62곳과 AI 가상 피팅"
+   ],
+   "agree": 1,
+   "posts": 1,
+   "sure": false,
+   "state": "now",
+   "kind": "fashion",
+   "young": true
+  },
+  {
+   "id": "p-b241cf1ec5",
+   "name": "스타몽뜨레 영등포",
+   "start": "2026-12-18",
+   "end": "2027-01-14",
+   "place": "영등포 타임스퀘어",
+   "address": "서울 영등포구 영중로 15",
+   "lat": 37.5176923101772,
+   "lng": 126.904818287643,
+   "region": "서울",
+   "url": "https://blog.naver.com/longtimeknowsee/224522042174",
+   "urls": [
+    "https://blog.naver.com/longtimeknowsee/224522042174"
+   ],
+   "titles": [
+    "남자 시계 추천, 타이맥스(Timex) 스타몽뜨레 영등포 타임스퀘어 팝업 방문 후기"
+   ],
+   "agree": 1,
+   "posts": 1,
+   "sure": false,
+   "state": "now",
+   "kind": "fashion",
    "young": true
   },
   {
@@ -1370,28 +1588,48 @@
    "young": true
   },
   {
-   "id": "p-201183c343",
-   "name": "프라다",
+   "id": "p-b972b3a959",
+   "name": "도깨비 산타",
    "start": "",
-   "end": "2027-02-14",
-   "place": "성수 연무장길",
-   "address": "서울 성동구 연무장7길 13",
-   "lat": 37.5441733194254,
-   "lng": 127.054430448058,
+   "end": "2027-01-31",
+   "place": "코엑스",
+   "address": "서울 강남구 영동대로 513",
+   "lat": 37.51292301614309,
+   "lng": 127.05813242827703,
    "region": "서울",
-   "url": "https://blog.naver.com/aram8689/224520539229",
+   "url": "https://blog.naver.com/space-alone/224511816276",
    "urls": [
-    "https://blog.naver.com/aram8689/224520539229",
-    "https://blog.naver.com/yhc9355/224520301755",
-    "https://blog.naver.com/sweet9294/224516560514"
+    "https://blog.naver.com/space-alone/224511816276"
    ],
    "titles": [
-    "&#34;성수동이 명품관이 됐다&#34; 샤넬·디올·프라다 팝업, 지금 가볼 만한 곳",
-    "프라다 향수 샘플 무료로 받는 방법 프라다 뷰티 팝업 명동 롯데백화점 본점 패러독스 향수 마이뷰티...",
-    "디올 프라다 팝업 12월 롯데백화점 방문만 해도 향수"
+    "코엑스 크리스마스 2026 언제·어디서 볼까? 별마당도서관 '도깨비 산타'는 1월 31일까지, 주차는 15분..."
    ],
    "agree": 1,
-   "posts": 3,
+   "posts": 1,
+   "sure": false,
+   "state": "now",
+   "kind": "character",
+   "young": true
+  },
+  {
+   "id": "p-9e74940545",
+   "name": "솔테라이브러리",
+   "start": "",
+   "end": "2027-03-15",
+   "place": "서울 영등포구 여의도동",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "region": "서울",
+   "url": "https://blog.naver.com/jurineeee/224522571947",
+   "urls": [
+    "https://blog.naver.com/jurineeee/224522571947"
+   ],
+   "titles": [
+    "솔테라이브러리 여의도 팝업 샤갈 전시와 함께 보려면 3월 15일까지"
+   ],
+   "agree": 1,
+   "posts": 1,
    "sure": false,
    "state": "now",
    "kind": "beauty",
