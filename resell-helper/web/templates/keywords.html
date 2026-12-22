@@ -6,6 +6,7 @@
     <label>최소 순이익(원)<input type="number" name="min_profit" min="0" step="1000" value="{{ cfg.profit.min_profit }}"></label>
     <label>번개장터 택배비(원)<input type="number" name="bunjang_shipping" min="0" step="100" value="{{ cfg.sites.bunjang.shipping_fee }}"></label>
     <label>번개장터 수수료(%)<input type="number" name="bunjang_fee_pct" min="0" max="99" step="0.1" value="{{ (cfg.sites.bunjang.fee_rate * 100) | round(2) }}"></label>
+    <label>감시 주기(분, 3~5 권장)<input type="number" name="watch_interval" min="1" max="60" value="{{ cfg.watcher.interval_min }}"></label>
     <button class="primary">저장</button>
   </form>
 </section>

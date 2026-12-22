@@ -22,6 +22,9 @@
 </header>
 {% endif %}
 <main>
+  {% for a in watch_alerts or [] %}
+    <a class="alert-bar" href="/watch">⚠️ 원본 매물이 [{{ a.last_status }}](으)로 바뀌었어요 — {{ a.title[:24] }} · 내 글을 내려주세요</a>
+  {% endfor %}
   {% for kind, msg in messages %}<div class="flash {{ kind }}">{{ msg }}</div>{% endfor %}
   {% block content %}{% endblock %}
 </main>

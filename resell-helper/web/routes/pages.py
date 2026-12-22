@@ -10,6 +10,7 @@ from fastapi.templating import Jinja2Templates
 from core import ai, db
 from core.config import settings, update_setting
 from core.judging import rescreen
+from core.watcher import watch_service
 from core.screening import CONDITION_LABELS
 from core.screening import load_rules as load_screening
 from core.screening import save_rules as save_screening
@@ -33,7 +34,11 @@ def flash(request: Request, msg: str, kind: str = "ok") -> None:
 
 def render(request: Request, name: str, **ctx) -> HTMLResponse:
     messages = request.session.pop("flash", [])
-    return templates.TemplateResponse(request, name, {"messages": messages, **ctx})
+    alerts = []
+    if request.url.path != "/login":
+        with db.session() as conn:
+            alerts = queries.watch_alerts(conn)
+    return templates.TemplateResponse(request, name, {"messages": messages, "watch_alerts": alerts, **ctx})
 
 
 def back(url: str) -> RedirectResponse:
@@ -124,13 +129,16 @@ def keywords_delete(request: Request, keyword: str = Form(...)):
 
 @router.post("/settings")
 def settings_save(request: Request, min_profit: int = Form(...),
-                  bunjang_shipping: int = Form(...), bunjang_fee_pct: float = Form(...)):
-    if min_profit < 0 or bunjang_shipping < 0 or not 0 <= bunjang_fee_pct < 100:
+                  bunjang_shipping: int = Form(...), bunjang_fee_pct: float = Form(...),
+                  watch_interval: int = Form(4)):
+    if min_profit < 0 or bunjang_shipping < 0 or not 0 <= bunjang_fee_pct < 100 or not 1 <= watch_interval <= 60:
         flash(request, "값을 다시 확인해 주세요.", "err")
         return back("/keywords")
     update_setting("profit", "min_profit", min_profit)
     update_setting("sites.bunjang", "shipping_fee", bunjang_shipping)
     update_setting("sites.bunjang", "fee_rate", round(bunjang_fee_pct / 100, 4))
+    update_setting("watcher", "interval_min", watch_interval)
+    watch_service.reschedule(watch_interval)
     flash(request, "기준값을 저장했습니다. 순이익은 다음 조사 때 다시 계산됩니다.")
     return back("/keywords")
 
@@ -140,7 +148,27 @@ def settings_save(request: Request, min_profit: int = Form(...),
 def watch_page(request: Request):
     with db.session() as conn:
         items = queries.watch_list(conn)
-    return render(request, "watch.html", items=items)
+    return render(request, "watch.html", items=items, svc=watch_service.snapshot())
+
+
+@router.post("/watch/check")
+def watch_check(request: Request):
+    r = watch_service.run_once(force=True)
+    if r is None:
+        flash(request, watch_service.last_error or "이미 확인 중입니다. 잠시 후 다시 보세요.", "err")
+    else:
+        changed = ", ".join(f"{t[:15]} → {new}" for t, _old, new in r["changed"]) or "바뀐 매물 없음"
+        flash(request, f"{r['checked']}건 확인 · {changed}" + (f" · 오류 {len(r['errors'])}건" if r["errors"] else ""))
+    return back("/watch")
+
+
+@router.post("/watch/{listing_id}/ack")
+def watch_ack(request: Request, listing_id: int):
+    """경고 확인: 내 글을 내렸으면 감시에서 뺀다."""
+    with db.session() as conn:
+        conn.execute("DELETE FROM watch WHERE listing_id = ?", (listing_id,))
+    flash(request, "내 글을 내린 것으로 보고 감시에서 뺐습니다.")
+    return back("/watch")
 
 
 @router.post("/watch/{listing_id}")

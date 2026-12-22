@@ -36,6 +36,7 @@ def client(tmp_path, monkeypatch):
     monkeypatch.delenv("TELEGRAM_BOT_TOKEN", raising=False)
     monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
     monkeypatch.setenv("APP_PASSWORD", "pw-1234")
+    monkeypatch.setenv("RESELL_WATCHER", "0")   # 테스트에서는 자동 감시 끄기
     import core.pipeline as pl
     monkeypatch.setattr(pl, "default_collectors", lambda: [FakeCollector()])
     from web.main import app
@@ -122,3 +123,25 @@ def test_screening_words_edit_rescreens(client):
     assert "제외 2" in r.text          # '깨끗'을 제외어로 넣으면 a1도 제외됨
     from core.screening import load_rules
     assert load_rules()["reject"] == ["충전이안", "깨끗"]
+
+
+def test_watch_alert_banner_and_ack(client, monkeypatch):
+    from core import db, notifier, watcher
+    sent = []
+    monkeypatch.setattr(notifier, "send", lambda t: sent.append(t) or True)
+
+    class Gone(FakeCollector):
+        def get_status(self, source_id):
+            return "판매완료"
+    monkeypatch.setattr(watcher.watch_service, "_factory", lambda: [Gone()])
+    login(client)
+    with db.session() as c:
+        lid = db.upsert_listing(c, dict(source="bunjang", source_id="w1", keyword="에어팟 3세대",
+                                        title="감시용 매물", price=40000, url="https://x/w1"))
+    client.post(f"/watch/{lid}")
+    r = client.post("/watch/check", follow_redirects=True)
+    assert "감시용 매물" in r.text and "판매완료" in r.text and len(sent) == 1
+    assert "원본 매물이 [판매완료]" in client.get("/").text          # 모든 화면에 경고 띠
+    client.post(f"/watch/{lid}/ack")
+    assert "원본 매물이 [판매완료]" not in client.get("/").text
+    assert client.get("/api/watch/status").json()["interval_min"] == 4

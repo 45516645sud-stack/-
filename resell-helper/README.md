@@ -22,6 +22,7 @@ uvicorn web.main:app --reload
 | `python -m collectors.bunjang "에어팟 3세대"` | 키워드 하나 수집 |
 | `python -m core.detector` | 시세 계산 + 후보 매물 출력 |
 | `python -m core.pipeline` | [조사 시작] 버튼과 같은 전체 흐름 |
+| `python -m core.watcher` | 감시 중인 매물 한 번 확인 |
 | `python -m pytest` | 테스트 |
 
 ## 매물 판별과 AI
@@ -35,11 +36,20 @@ uvicorn web.main:app --reload
   로그인도 SDK가 인식하지만, 이 프로그램은 `ANTHROPIC_API_KEY`가 있을 때만 AI를 켭니다.)
   모델·호출 수 제한은 `config/settings.yaml`의 `ai:` 항목에서 바꿉니다. 기본 모델 `claude-opus-5-6`은 데이터 30일 보관이 필요한 모델입니다.
 
+## 원본 매물 감시
+
+조사 화면에서 [감시 등록]을 누르고 [감시] 화면에 내 판매글 링크를 넣어 두면, 웹 서버가 켜져 있는 동안
+설정한 주기(기본 4분)마다 원본 매물을 확인합니다. 예약중·판매완료·삭제(숨김)로 바뀌면 텔레그램으로 한 번 알리고
+모든 화면 맨 위에 빨간 경고 띠를 띄웁니다. 내 글을 내린 뒤 [내 글 내렸어요]를 누르면 감시가 끝납니다.
+
+- **서버가 꺼져 있으면 확인하지 않습니다.** 감시가 필요한 동안에는 집 PC나 서버에서 계속 켜 두세요.
+- 번개장터가 403/429로 막으면 30분 쉬고 알립니다. 감시 주기는 [설정]에서 바꿉니다(3~5분 권장).
+
 ## 폴더 구조
 
 ```
 collectors/   사이트별 수집기 (사이트가 바뀌면 여기만 고침)
-core/         DB, 시세·순이익, 저평가 탐지, 알림, 전체 흐름(pipeline)
+core/         DB, 시세·순이익, 저평가 탐지, 판별(screening·ai), 알림, 감시(watcher), 전체 흐름(pipeline)
 web/          웹사이트
   main.py       앱 생성, 로그인 검사, 세션
   auth.py       비밀번호 로그인 (5회 실패 시 10분 잠금)

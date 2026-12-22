@@ -1,25 +1,44 @@
 {% extends "base.html" %}
 {% block content %}
-<section>
-  <h1>감시 목록 <span class="count">{{ items | length }}</span></h1>
-  <p class="muted">원본 매물이 예약중·판매완료로 바뀌면 텔레그램으로 알립니다. (자동 확인은 7단계에서 켜집니다)</p>
-  {% if not items %}<p class="card muted">감시 중인 매물이 없습니다. 조사 화면에서 [감시 등록]을 누르세요.</p>{% endif %}
-  {% for w in items %}
-  <article class="card {{ 'scam' if w.alerted }}">
-    <div class="row between">
-      <span class="tag">{{ w.keyword }}</span>
-      <span class="status s-{{ w.last_status or w.status }}">{{ w.last_status or w.status }}</span>
+<section class="card">
+  <div class="row between">
+    <div>
+      <h1>감시 목록 <span class="count">{{ items | length }}</span></h1>
+      <p class="muted small">
+        {% if svc.running %}{{ svc.interval_min }}분마다 자동 확인 · 다음 확인 {{ svc.next_run[11:16] if svc.next_run else '-' }}
+        {% else %}자동 확인이 꺼져 있습니다{% endif %}
+        · 마지막 확인 {{ svc.last_run[11:16] if svc.last_run else '아직 없음' }}
+      </p>
     </div>
-    <a class="title" href="{{ w.url }}" target="_blank" rel="noopener">{{ w.title }}</a>
-    <p class="small muted">{{ w.price | won }} · 마지막 확인 {{ w.last_checked_at or '아직 없음' }}</p>
-    <form method="post" action="/watch/{{ w.listing_id }}/post-url" class="row">
-      <input name="my_post_url" type="url" placeholder="내 판매글 링크" value="{{ w.my_post_url or '' }}">
-      <button class="btn">저장</button>
-    </form>
-    <form method="post" action="/watch/{{ w.listing_id }}/delete" class="row actions">
-      <button class="btn danger">감시 해제</button>
-    </form>
-  </article>
-  {% endfor %}
+    <form method="post" action="/watch/check"><button class="btn">지금 확인</button></form>
+  </div>
+  {% if svc.last_error %}<p class="warn small">⚠️ {{ svc.last_error }}</p>{% endif %}
+  <p class="small muted">원본이 예약중·판매완료·삭제로 바뀌면 텔레그램으로 한 번 알리고 이 화면에 빨간색으로 표시합니다. 서버가 켜져 있을 때만 확인합니다.</p>
 </section>
+
+{% if not items %}<p class="card muted">감시 중인 매물이 없습니다. 조사 화면에서 [감시 등록]을 누르세요.</p>{% endif %}
+{% for w in items %}
+<article class="card {{ 'gone' if w.alerted }}">
+  <div class="row between">
+    <span class="tag">{{ w.keyword }}</span>
+    <span class="status s-{{ w.last_status or w.status }}">{{ w.last_status or w.status }}</span>
+  </div>
+  <a class="title" href="{{ w.url }}" target="_blank" rel="noopener">{{ w.title }}</a>
+  <p class="small muted">{{ w.price | won }} · 마지막 확인 {{ w.last_checked_at or '아직 없음' }}</p>
+  {% if w.alerted %}
+    <p class="warn"><b>원본이 [{{ w.last_status }}](으)로 바뀌었어요. 내 판매글을 내려주세요.</b>
+      {% if w.my_post_url %}<br><a href="{{ w.my_post_url }}" target="_blank" rel="noopener">내 글 열기 →</a>{% endif %}</p>
+    <form method="post" action="/watch/{{ w.listing_id }}/ack"><button class="btn primary">내 글 내렸어요 (감시 끝내기)</button></form>
+  {% endif %}
+  <form method="post" action="/watch/{{ w.listing_id }}/post-url" class="row">
+    <input name="my_post_url" type="url" placeholder="내 판매글 링크" value="{{ w.my_post_url or '' }}">
+    <button class="btn">저장</button>
+  </form>
+  {% if not w.alerted %}
+  <form method="post" action="/watch/{{ w.listing_id }}/delete" class="row actions">
+    <button class="btn danger">감시 해제</button>
+  </form>
+  {% endif %}
+</article>
+{% endfor %}
 {% endblock %}

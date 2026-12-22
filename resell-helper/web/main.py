@@ -18,6 +18,7 @@ from fastapi.staticfiles import StaticFiles
 from starlette.middleware.sessions import SessionMiddleware
 
 from core import db
+from core.watcher import watch_service
 from web import auth
 from web.routes import api, pages
 
@@ -31,8 +32,9 @@ async def lifespan(app: FastAPI):
     db.init_db()
     if not auth.password():
         log.warning("APP_PASSWORD가 없어 이 컴퓨터(localhost)에서만 접속할 수 있습니다.")
-    # 7단계: 여기서 APScheduler로 감시 작업을 시작한다.
+    watch_service.start()   # 원본 매물 감시 (RESELL_WATCHER=0이면 끔)
     yield
+    watch_service.stop()
 
 
 app = FastAPI(title="리셀 도우미", lifespan=lifespan, docs_url=None, redoc_url=None)

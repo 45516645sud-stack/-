@@ -65,6 +65,13 @@ def watch_list(conn: sqlite3.Connection) -> list[dict]:
     return [dict(r) for r in rows]
 
 
+def watch_alerts(conn: sqlite3.Connection) -> list[dict]:
+    rows = conn.execute(
+        """SELECT w.listing_id, w.last_status, w.my_post_url, l.title FROM watch w
+           JOIN listings l ON l.id = w.listing_id WHERE w.alerted = 1""").fetchall()
+    return [dict(r) for r in rows]
+
+
 def listing(conn: sqlite3.Connection, listing_id: int) -> dict | None:
     r = conn.execute(
         """SELECT l.*, d.market_price, d.expected_profit, d.ai_verdict, d.ai_reason, d.judged_by

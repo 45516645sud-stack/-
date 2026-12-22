@@ -62,3 +62,6 @@ code { background: #eef2f7; padding: 1px 5px; border-radius: 4px; }
 textarea { resize: vertical; line-height: 1.5; }
 .desc { white-space: pre-wrap; background: #f6f7f9; padding: 10px; border-radius: 8px; max-height: 260px; overflow: auto; font: inherit; }
 details summary { cursor: pointer; color: var(--muted); }
+.alert-bar { display: block; padding: 10px 12px; margin-bottom: 10px; border-radius: 8px; background: var(--bad);
+  color: #fff; font-weight: 600; text-decoration: none; }
+.card.gone { border-color: #f3a5a5; background: #fff5f5; }

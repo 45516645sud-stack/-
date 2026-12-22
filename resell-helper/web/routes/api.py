@@ -6,6 +6,7 @@ from fastapi import APIRouter, Depends, HTTPException
 from core import db
 from web import queries
 from web.deps import require_login
+from core.watcher import watch_service
 from web.jobs import survey_job
 
 router = APIRouter(prefix="/api", dependencies=[Depends(require_login)])
@@ -38,6 +39,16 @@ def list_stats():
 def list_watch():
     with db.session() as conn:
         return queries.watch_list(conn)
+
+
+@router.get("/watch/status")
+def watch_status():
+    return watch_service.snapshot()
+
+
+@router.post("/watch/check")
+def watch_check():
+    return {"result": watch_service.run_once(force=True), "state": watch_service.snapshot()}
 
 
 @router.post("/watch/{listing_id}")
