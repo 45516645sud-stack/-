@@ -28,6 +28,27 @@ def test_parse_search_empty_structure():
 
 def test_parse_detail():
     assert parse_detail({"errorCode": "ERR_DELETED_PRODUCT"}) == {"status": "삭제됨"}
+    assert parse_detail({"errorCode": "ERR_NOT_HIDDEN_PRODUCT_OWNER"}) == {"status": "삭제됨"}
     d = parse_detail({"data": {"product": {"saleStatus": "RESERVED", "name": "a", "price": 1,
                                            "description": " 상태 좋음 ", "trades": []}}})
     assert d["status"] == "예약중" and d["description"] == "상태 좋음"
+
+
+def test_hidden_product_403_is_not_a_block(monkeypatch):
+    import httpx
+    import pytest
+
+    from collectors.base import BlockedError
+    from collectors.http import PoliteClient
+
+    def handler(request):
+        if "hidden" in request.url.path:
+            return httpx.Response(403, json={"errorCode": "ERR_NOT_HIDDEN_PRODUCT_OWNER"})
+        return httpx.Response(403, text="Forbidden")
+
+    c = PoliteClient("test")
+    c.delay = (0, 0)
+    c.client = httpx.Client(transport=httpx.MockTransport(handler))
+    assert c.get("https://x/hidden", ok_error_codes=("ERR_NOT_HIDDEN_PRODUCT_OWNER",)).status_code == 403
+    with pytest.raises(BlockedError):
+        c.get("https://x/other", ok_error_codes=("ERR_NOT_HIDDEN_PRODUCT_OWNER",))

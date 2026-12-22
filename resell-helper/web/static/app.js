@@ -34,3 +34,17 @@
 
   if (box.dataset.running === "true") poll();
 })();
+
+// [복사] 버튼: 폰(http 접속)에서도 되도록 clipboard API가 없으면 선택 후 execCommand
+document.querySelectorAll("button.copy").forEach((b) => {
+  b.addEventListener("click", async () => {
+    const el = document.getElementById(b.dataset.target);
+    const old = b.textContent;
+    try {
+      if (navigator.clipboard && window.isSecureContext) await navigator.clipboard.writeText(el.value);
+      else { el.select(); document.execCommand("copy"); }
+      b.textContent = "복사됨";
+    } catch { b.textContent = "직접 복사하세요"; el.select(); }
+    setTimeout(() => (b.textContent = old), 1500);
+  });
+});

@@ -24,6 +24,14 @@ collector:
   max_retries: 2             # 실패 시 재시도 최대 횟수
   stop_on_status: [403, 429] # 차단 징후 → 그 사이트 수집 중단 + 알림
   bunjang_pages: 3           # 키워드당 검색 페이지 수 (1페이지 ≈ 50건)
+  detail_per_run: 60         # 조사 1회에 상세 설명을 받아올 후보 수 (요청 수 제한)
 
 watcher:
   interval_min: 4            # 감시 주기(분), 3~5 권장
+
+ai:
+  # .env에 ANTHROPIC_API_KEY가 있을 때만 쓴다. 없으면 단어 규칙만으로 판정한다.
+  model: claude-opus-5-6     # 비용을 줄이려면 claude-sonnet-5-6 또는 claude-haiku-5-5
+  judge_effort: low          # 판별은 짧은 분류라 low로 충분
+  write_effort: medium       # 게시글 작성
+  max_judge_per_run: 30      # 조사 1회에 AI로 판별할 최대 매물 수

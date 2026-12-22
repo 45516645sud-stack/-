@@ -1,10 +1,44 @@
 {% extends "base.html" %}
 {% block content %}
 <section class="card">
-  <h1>게시글 쓰기</h1>
+  <h1>판매글 쓰기</h1>
   <p><span class="tag">{{ item.keyword }}</span> <a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.title }}</a></p>
-  <p class="small muted">원본 가격 {{ item.price | won }} · 시세 {{ item.market_price | won }}</p>
-  <p class="warn">AI 게시글 초안은 6단계에서 연결됩니다.</p>
-  <p class="small">초안에는 항상 이 문구가 들어갑니다: <b>“대표 이미지입니다. 실물 사진과 상태는 채팅으로 보내드려요.”</b></p>
+  <p class="small muted">원본 가격 {{ item.price | won }} · 시세 {{ item.market_price | won }}
+    {% if item.ai_verdict %} · 판정 <b class="v-{{ item.ai_verdict }}">{{ item.ai_verdict }}</b> {{ item.ai_reason or '' }}{% endif %}</p>
+  {% if item.description %}
+  <details class="small"><summary>원본 매물 설명 보기 (참고용 — 그대로 베끼거나 원본 사진을 쓰지 마세요)</summary>
+    <pre class="desc">{{ item.description }}</pre></details>
+  {% endif %}
 </section>
+
+<section class="card">
+  <form method="post" action="/draft/{{ item.id }}" class="form-grid">
+    <label>상품명<input name="product" value="{{ form.product }}" required></label>
+    <label>판매가(원)<input type="number" name="price" min="0" step="1000" value="{{ form.price }}" required></label>
+    <label>상태 <span class="muted small">(내가 확인한 것만)</span><input name="condition" value="{{ form.condition }}" placeholder="비우면 “채팅으로 안내”"></label>
+    <label>구성품<input name="components" value="{{ form.components }}" placeholder="예: 본체, 충전 케이스, 케이블"></label>
+    <label>거래 방식<input name="shipping" value="{{ form.shipping }}"></label>
+    <label>추가로 쓸 말<input name="memo" value="{{ form.memo }}" placeholder="예: 평일 저녁 답장 빨라요"></label>
+    <div class="row">
+      <button class="primary" name="mode" value="template">기본 틀로 만들기</button>
+      {% if ai_enabled() %}<button class="btn" name="mode" value="ai">AI로 쓰기</button>{% endif %}
+    </div>
+  </form>
+  {% if not ai_enabled() %}<p class="small muted">.env에 ANTHROPIC_API_KEY를 넣으면 [AI로 쓰기] 버튼이 생깁니다.</p>{% endif %}
+</section>
+
+{% if draft %}
+<section class="card">
+  <div class="row between"><h2>초안 <span class="count">{{ draft.by }}</span></h2></div>
+  <label>제목
+    <div class="row"><input id="draft-title" value="{{ draft.title }}"><button type="button" class="btn copy" data-target="draft-title">복사</button></div>
+  </label>
+  <label>본문
+    <textarea id="draft-body" rows="12">{{ draft.body }}</textarea>
+  </label>
+  <div class="row actions"><button type="button" class="btn copy" data-target="draft-body">본문 복사</button>
+    <span class="small muted">대표 이미지는 공식 사이트·쿠팡 상품 이미지를 쓰세요. 본문의 안내 문구는 지우지 마세요.</span></div>
+</section>
+{% endif %}
+<p class="reminder">※ 게시글 등록·수정·판매완료 처리는 직접 하세요. 구매자 결제는 원본 확보 후에!</p>
 {% endblock %}

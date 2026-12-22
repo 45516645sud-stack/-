@@ -7,8 +7,12 @@ from fastapi import APIRouter, Form, Request
 from fastapi.responses import HTMLResponse, RedirectResponse
 from fastapi.templating import Jinja2Templates
 
-from core import db
+from core import ai, db
 from core.config import settings, update_setting
+from core.judging import rescreen
+from core.screening import CONDITION_LABELS
+from core.screening import load_rules as load_screening
+from core.screening import save_rules as save_screening
 from core.keywords import add_keyword, load_rules, remove_keyword
 from web import auth, queries
 from web.jobs import survey_job
@@ -19,6 +23,8 @@ router = APIRouter()
 
 SOURCE_NAMES = {"bunjang": "번개장터", "daangn": "당근"}
 templates.env.globals["source_name"] = lambda s: SOURCE_NAMES.get(s, s)
+templates.env.globals["ai_enabled"] = ai.enabled
+templates.env.globals["REQUIRED_SENTENCE"] = ai.REQUIRED_SENTENCE
 
 
 def flash(request: Request, msg: str, kind: str = "ok") -> None:
@@ -60,12 +66,14 @@ def logout(request: Request):
 
 # ---- 메인: 조사 버튼 + 결과 -----------------------------------------------
 @router.get("/")
-def index(request: Request):
+def index(request: Request, show: str = ""):
+    excluded = show == "excluded"
     with db.session() as conn:
-        deals = queries.deals(conn)
+        deals = queries.deals(conn, excluded=excluded)
         stats = queries.price_stats(conn)
-    return render(request, "index.html", deals=deals, stats=stats,
-                  job=survey_job.snapshot(), cfg=settings())
+        n_excluded = queries.excluded_count(conn)
+    return render(request, "index.html", deals=deals, stats=stats, excluded=excluded,
+                  n_excluded=n_excluded, job=survey_job.snapshot(), cfg=settings())
 
 
 # ---- 키워드·기준값 관리 ----------------------------------------------------
@@ -73,7 +81,27 @@ def index(request: Request):
 def keywords_page(request: Request):
     rules = load_rules()
     categories = sorted({r.category for r in rules})
-    return render(request, "keywords.html", rules=rules, categories=categories, cfg=settings())
+    return render(request, "keywords.html", rules=rules, categories=categories, cfg=settings(),
+                  screening=load_screening())
+
+
+def _words(text: str) -> list[str]:
+    seen, out = set(), []
+    for w in text.replace("\n", ",").replace("，", ",").split(","):
+        w = w.strip()
+        if w and w not in seen:
+            seen.add(w)
+            out.append(w)
+    return out
+
+
+@router.post("/screening")
+def screening_save(request: Request, reject: str = Form(""), caution: str = Form("")):
+    save_screening(_words(reject), _words(caution))
+    with db.session() as conn:
+        c = rescreen(conn)
+    flash(request, f"판별 단어를 저장하고 후보를 다시 판정했습니다 — 적합 {c['적합']} · 주의 {c['주의']} · 제외 {c['제외']}")
+    return back("/keywords")
 
 
 @router.post("/keywords/add")
@@ -146,7 +174,19 @@ def watch_delete(request: Request, listing_id: int):
     return back("/watch")
 
 
-# ---- 게시글 쓰기 (AI 연결은 6단계) ----------------------------------------
+# ---- 게시글 쓰기 -----------------------------------------------------------
+def _draft_defaults(row: dict) -> dict:
+    market = row.get("market_price") or row["price"]
+    return {
+        "product": row["keyword"],
+        "price": max(1000, int(market) // 1000 * 1000),
+        "condition": CONDITION_LABELS.get(row.get("condition") or "", ""),
+        "components": "",
+        "shipping": "택배 (택배비 포함)",
+        "memo": "",
+    }
+
+
 @router.get("/draft/{listing_id}")
 def draft_page(request: Request, listing_id: int):
     with db.session() as conn:
@@ -154,4 +194,23 @@ def draft_page(request: Request, listing_id: int):
     if not row:
         flash(request, "매물을 찾을 수 없습니다.", "err")
         return back("/")
-    return render(request, "draft.html", item=row)
+    return render(request, "draft.html", item=row, form=_draft_defaults(row), draft=None)
+
+
+@router.post("/draft/{listing_id}")
+def draft_make(request: Request, listing_id: int, product: str = Form(...), price: int = Form(...),
+               condition: str = Form(""), components: str = Form(""), shipping: str = Form("택배"),
+               memo: str = Form(""), mode: str = Form("template")):
+    with db.session() as conn:
+        row = queries.listing(conn, listing_id)
+    if not row:
+        return back("/")
+    form = dict(product=product, price=price, condition=condition, components=components,
+                shipping=shipping, memo=memo)
+    if mode == "ai" and ai.enabled():
+        draft = ai.ai_post(**form, source_description=row.get("description"))
+        if draft.get("error"):
+            flash(request, "AI 초안을 만들지 못해 기본 틀로 보여드립니다.", "err")
+    else:
+        draft = ai.template_post(**form)
+    return render(request, "draft.html", item=row, form=form, draft=draft)

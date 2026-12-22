@@ -6,7 +6,8 @@
     status=SOLD_OUT 을 붙이면 판매완료 매물도 섞여 나온다(시세 계산용).
     응답: data.responses.mainGrid.searchResponse.{data[], cursor, totalCount}
 - 상세: GET https://api.bunjang.co.kr/api/pms/v3/products-detail/{pid}?viewerUid=-1
-    data.product.saleStatus = SELLING | RESERVED | SOLD_OUT, 삭제 시 errorCode=ERR_DELETED_PRODUCT
+    data.product.saleStatus = SELLING | RESERVED | SOLD_OUT
+    삭제: 400 errorCode=ERR_DELETED_PRODUCT / 판매자가 숨김: 403 errorCode=ERR_NOT_HIDDEN_PRODUCT_OWNER
 
 ※ 사이트 구조가 바뀌면 0건이 나온다. 그때는 이 파일만 고치면 된다.
 
@@ -62,8 +63,12 @@ def parse_search(payload: dict, keyword: str) -> tuple[list[Listing], str | None
     return out, sr.get("cursor"), sr.get("totalCount")
 
 
+# 상세 조회에서 '살 수 없는 매물'을 뜻하는 오류 코드 (403/400으로 와도 차단이 아님)
+UNAVAILABLE_CODES = ("ERR_DELETED_PRODUCT", "ERR_NOT_HIDDEN_PRODUCT_OWNER")
+
+
 def parse_detail(payload: dict) -> dict:
-    if payload.get("errorCode") == "ERR_DELETED_PRODUCT":
+    if payload.get("errorCode") in UNAVAILABLE_CODES:  # 삭제됨 또는 판매자가 숨김
         return {"status": "삭제됨"}
     p = payload.get("data", {}).get("product") or {}
     if not p:
@@ -108,7 +113,8 @@ class BunjangCollector(Collector):
         return result[:limit] if limit else result
 
     def get_detail(self, source_id: str) -> dict:
-        r = self.http.get(DETAIL_URL.format(pid=source_id), {"viewerUid": -1}, ok_codes=(400, 404))
+        r = self.http.get(DETAIL_URL.format(pid=source_id), {"viewerUid": -1}, ok_codes=(400, 404),
+                          ok_error_codes=UNAVAILABLE_CODES)
         try:
             return parse_detail(r.json())
         except ValueError:

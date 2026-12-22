@@ -24,6 +24,17 @@ uvicorn web.main:app --reload
 | `python -m core.pipeline` | [조사 시작] 버튼과 같은 전체 흐름 |
 | `python -m pytest` | 테스트 |
 
+## 매물 판별과 AI
+
+- 후보 매물은 상세 설명까지 받아와서 **단어 규칙**으로 적합/주의/제외를 판정합니다.
+  단어는 `config/screening.yaml` 또는 웹의 [설정] → "매물 판별 단어"에서 고칩니다. "하자 없음"처럼 뒤에 부정어가 오면 무시합니다.
+- **제외**된 매물은 목록과 알림에서 빠지고, 조사 화면의 "제외된 N건 보기"에서 확인할 수 있습니다.
+- [게시글 쓰기]는 기본 틀로 초안을 만들고, 본문에 "대표 이미지입니다. 실물 사진과 상태는 채팅으로 보내드려요."를 항상 넣습니다.
+- **AI 켜기:** `.env`에 `ANTHROPIC_API_KEY=...`를 넣고 서버를 다시 켜면, 규칙을 통과한 매물을 AI가 한 번 더 보고
+  [AI로 쓰기] 버튼이 생깁니다. (API 키 대신 `ant auth login   # or set ANTHROPIC_API_KEY, ant CLI: https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart`
+  로그인도 SDK가 인식하지만, 이 프로그램은 `ANTHROPIC_API_KEY`가 있을 때만 AI를 켭니다.)
+  모델·호출 수 제한은 `config/settings.yaml`의 `ai:` 항목에서 바꿉니다. 기본 모델 `claude-opus-5-6`은 데이터 30일 보관이 필요한 모델입니다.
+
 ## 폴더 구조
 
 ```

@@ -8,8 +8,9 @@ from typing import Callable
 
 from collectors.base import BlockedError, Collector
 from collectors.bunjang import BunjangCollector
-from core import db, notifier
+from core import ai, db, notifier
 from core.detector import find_deals, save_deals
+from core.judging import fetch_details, judge_deals
 from core.keywords import load_rules
 from core.pricing import update_price_stats
 
@@ -24,9 +25,9 @@ def run_survey(progress: Progress | None = None, collectors: list[Collector] | N
     say = progress or (lambda msg, i, n: print(f"[{i}/{n}] {msg}"))
     rules = load_rules()
     collectors = collectors if collectors is not None else default_collectors()
-    total = len(rules) * len(collectors) + 1
+    total = len(rules) * len(collectors) + 3
     step = 0
-    summary = {"collected": 0, "errors": [], "deals": 0, "notified": 0}
+    summary = {"collected": 0, "errors": [], "deals": 0, "notified": 0, "judged": {}}
     blocked: set[str] = set()
 
     path = db.init_db()
@@ -60,6 +61,22 @@ def run_survey(progress: Progress | None = None, collectors: list[Collector] | N
         deals = find_deals(conn, rules)
         save_deals(conn, deals)
         conn.commit()
+
+        step += 1
+        say("후보 상세 설명 확인", step, total)
+        try:
+            fetch_details(conn, [c for c in collectors if c.name not in blocked],
+                          lambda m: say(m, step, total))
+        except BlockedError as e:
+            summary["errors"].append(str(e))
+            notifier.send(f"🚫 {e}")
+
+        step += 1
+        say("매물 판별" + (" (AI 사용)" if ai.enabled() else " (단어 규칙)"), step, total)
+        summary["judged"] = judge_deals(conn, lambda m: say(m, step, total))
+        # 상세 확인 중 예약중·판매완료로 바뀐 매물은 후보에서 빠진다
+        deals = [d for d in deals if conn.execute(
+            "SELECT status FROM listings WHERE id=?", (d.listing_id,)).fetchone()["status"] == "판매중"]
         summary["deals"] = len(deals)
         summary["notified"] = notifier.notify_new_deals(conn, deals)
     say("완료", total, total)

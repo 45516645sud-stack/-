@@ -32,7 +32,7 @@ button:disabled { opacity: .6; cursor: default; }
 .primary { background: var(--primary); border-color: var(--primary); color: #fff; font-weight: 600; }
 .big { padding: 12px 22px; font-size: 1.05rem; }
 .danger { color: var(--bad); }
-input { font: inherit; width: 100%; padding: 9px 10px; border: 1px solid var(--line); border-radius: 8px; margin-top: 4px; }
+input, textarea { font: inherit; width: 100%; padding: 9px 10px; border: 1px solid var(--line); border-radius: 8px; margin-top: 4px; }
 .row input { flex: 1; min-width: 160px; margin: 0; }
 label { display: block; font-size: .9rem; }
 .form-grid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); align-items: end; }
@@ -59,3 +59,6 @@ code { background: #eef2f7; padding: 1px 5px; border-radius: 4px; }
   .big { width: 100%; }
   .grid { grid-template-columns: 1fr; }
 }
+textarea { resize: vertical; line-height: 1.5; }
+.desc { white-space: pre-wrap; background: #f6f7f9; padding: 10px; border-radius: 8px; max-height: 260px; overflow: auto; font: inherit; }
+details summary { cursor: pointer; color: var(--muted); }

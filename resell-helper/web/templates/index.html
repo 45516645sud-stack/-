@@ -22,8 +22,13 @@
 </section>
 
 <section>
-  <h2>후보 매물 <span class="count">{{ deals | length }}</span></h2>
-  {% if not deals %}<p class="muted card">아직 후보가 없습니다. [조사 시작]을 눌러 보세요.</p>{% endif %}
+  <div class="row between">
+    <h2>{{ '제외된 매물' if excluded else '후보 매물' }} <span class="count">{{ deals | length }}</span></h2>
+    {% if excluded %}<a class="small" href="/">← 후보 매물로</a>
+    {% elif n_excluded %}<a class="small" href="/?show=excluded">판별에서 제외된 {{ n_excluded }}건 보기</a>{% endif %}
+  </div>
+  {% if excluded %}<p class="muted small">단어 규칙{{ '·AI' if ai_enabled() }}가 하자·가품 의심으로 뺀 매물입니다. 잘못 빠진 게 많으면 [설정]에서 판별 단어를 고치세요.</p>{% endif %}
+  {% if not deals %}<p class="muted card">{{ '제외된 매물이 없습니다.' if excluded else '아직 후보가 없습니다. [조사 시작]을 눌러 보세요.' }}</p>{% endif %}
   <div class="grid">
   {% for d in deals %}
     <article class="card deal {{ 'scam' if d.scam_suspect }}">
@@ -38,7 +43,7 @@
         <div><dt>예상 순이익</dt><dd class="profit">{{ d.expected_profit | won }}</dd></div>
       </dl>
       {% if d.scam_suspect %}<p class="warn small">⚠️ 시세보다 너무 쌉니다 — 사기·미끼 매물 의심</p>{% endif %}
-      <p class="small">AI 판정: {% if d.ai_verdict %}<b class="v-{{ d.ai_verdict }}">{{ d.ai_verdict }}</b> {{ d.ai_reason or '' }}{% else %}<span class="muted">대기 (6단계)</span>{% endif %}</p>
+      <p class="small">{% if d.ai_verdict %}<b class="v-{{ d.ai_verdict }}">{{ d.ai_verdict }}</b> <span class="muted">({{ d.judged_by or '규칙' }})</span> {{ d.ai_reason or '' }}{% else %}<span class="muted">판정 전 — 다음 조사 때 판정합니다</span>{% endif %}</p>
       <div class="row actions">
         {% if d.watching %}
           <a class="btn" href="/watch">감시 중</a>

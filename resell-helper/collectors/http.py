@@ -36,8 +36,11 @@ class PoliteClient:
             time.sleep(remain)
         self._last = time.monotonic()
 
-    def get(self, url: str, params: dict | None = None, *, ok_codes: tuple[int, ...] = ()) -> httpx.Response:
-        """GET 요청. 403/429면 BlockedError. ok_codes에 든 4xx는 그대로 돌려준다."""
+    def get(self, url: str, params: dict | None = None, *, ok_codes: tuple[int, ...] = (),
+            ok_error_codes: tuple[str, ...] = ()) -> httpx.Response:
+        """GET 요청. 403/429면 BlockedError. ok_codes에 든 4xx는 그대로 돌려준다.
+        ok_error_codes: 403이어도 응답 JSON의 errorCode가 이 중 하나면 차단이 아니라 정상 응답으로 본다
+        (예: 판매자가 숨긴 상품)."""
         last_exc: Exception | None = None
         for attempt in range(self.max_retries + 1):
             self._wait()
@@ -47,6 +50,8 @@ class PoliteClient:
                 last_exc = e
                 continue
             if r.status_code in self.block_codes:
+                if ok_error_codes and self._error_code(r) in ok_error_codes:
+                    return r
                 raise BlockedError(f"{self.site}: HTTP {r.status_code} — 차단 징후, 수집을 멈춥니다")
             if r.status_code < 400 or r.status_code in ok_codes:
                 return r
@@ -54,6 +59,14 @@ class PoliteClient:
             if r.status_code < 500:  # 4xx는 재시도해도 같으므로 바로 실패
                 break
         raise RuntimeError(f"{self.site}: 요청 실패 ({url}) — {last_exc}")
+
+    @staticmethod
+    def _error_code(r: httpx.Response) -> str | None:
+        try:
+            data = r.json()
+        except ValueError:
+            return None
+        return data.get("errorCode") if isinstance(data, dict) else None
 
     def close(self) -> None:
         self.client.close()

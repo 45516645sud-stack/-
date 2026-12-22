@@ -11,6 +11,17 @@
 </section>
 
 <section class="card">
+  <h2>매물 판별 단어</h2>
+  <p class="small muted">제목과 상세 설명에서 찾습니다(띄어쓰기 무시). 단어 바로 뒤에 “없음·전혀”가 오면 무시합니다. 쉼표나 줄바꿈으로 구분하세요.
+    {% if ai_enabled() %}규칙을 통과한 매물은 AI가 한 번 더 봅니다.{% else %}API 키를 넣으면 규칙을 통과한 매물을 AI가 한 번 더 봅니다.{% endif %}</p>
+  <form method="post" action="/screening" class="stack">
+    <label>제외 — 하자·고장·가품 <textarea name="reject" rows="4">{{ screening.reject | join(', ') }}</textarea></label>
+    <label>주의 — 상태·구성품·거래 방식 확인 <textarea name="caution" rows="3">{{ screening.caution | join(', ') }}</textarea></label>
+    <button class="primary">저장하고 다시 판정</button>
+  </form>
+</section>
+
+<section class="card">
   <h2>키워드 추가</h2>
   <form method="post" action="/keywords/add" class="form-grid">
     <label>카테고리<input name="category" list="cats" required placeholder="예: 무선 이어폰"></label>

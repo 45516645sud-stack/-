@@ -79,11 +79,45 @@ def session(path: Path | None = None) -> Iterator[sqlite3.Connection]:
         conn.close()
 
 
+# 나중에 추가한 열: 예전 DB 파일에도 자동으로 붙인다.
+EXTRA_COLUMNS = {
+    "listings": {"condition": "TEXT"},          # 판매자 표기 상태 (NEW, LIGHTLY_USED ...)
+    "deals": {"judged_by": "TEXT"},             # 규칙 / AI
+}
+
+
+def _migrate(conn: sqlite3.Connection) -> None:
+    for table, cols in EXTRA_COLUMNS.items():
+        have = {r["name"] for r in conn.execute(f"PRAGMA table_info({table})")}
+        for name, typ in cols.items():
+            if name not in have:
+                conn.execute(f"ALTER TABLE {table} ADD COLUMN {name} {typ}")
+
+
 def init_db(path: Path | None = None) -> Path:
     path = Path(path) if path else db_path()
     with session(path) as conn:
         conn.executescript(SCHEMA)
+        _migrate(conn)
     return path
+
+
+def update_detail(conn: sqlite3.Connection, listing_id: int, detail: dict) -> None:
+    """상세 조회 결과(설명·상태·가격 등)를 매물에 반영."""
+    if not detail:
+        return
+    conn.execute(
+        """UPDATE listings SET
+             status = COALESCE(:status, status),
+             description = COALESCE(:description, description),
+             condition = COALESCE(:condition, condition),
+             location = COALESCE(:location, location),
+             price = COALESCE(:price, price)
+           WHERE id = :id""",
+        {"id": listing_id, "status": detail.get("status"), "description": detail.get("description"),
+         "condition": detail.get("condition"), "location": detail.get("location"),
+         "price": detail.get("price") if isinstance(detail.get("price"), int) and detail.get("price") > 0 else None},
+    )
 
 
 def upsert_listing(conn: sqlite3.Connection, item: dict) -> int:

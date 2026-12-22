@@ -16,7 +16,12 @@ class FakeCollector(Collector):
             return []
         sold = [Listing("bunjang", f"s{i}", keyword, "에어팟 3세대", p, f"https://x/s{i}", "판매완료")
                 for i, p in enumerate([90000, 95000, 100000, 95000, 98000])]
-        return sold + [Listing("bunjang", "a1", keyword, "에어팟 3세대 급처", 60000, "https://x/a1")]
+        return sold + [Listing("bunjang", "a1", keyword, "에어팟 3세대 급처", 60000, "https://x/a1"),
+                       Listing("bunjang", "a2", keyword, "에어팟 3세대 싸게", 55000, "https://x/a2")]
+
+    def get_detail(self, source_id):
+        desc = {"a1": "깨끗해요, 하자 없음", "a2": "왼쪽이 충전이 안 돼요"}.get(source_id, "")
+        return {"status": "판매중", "description": desc, "condition": "LIGHTLY_USED"}
 
     def get_status(self, source_id):
         return "판매중"
@@ -29,6 +34,7 @@ def client(tmp_path, monkeypatch):
     monkeypatch.setattr(config, "CONFIG_DIR", cfg)
     monkeypatch.setenv("RESELL_DB_PATH", str(tmp_path / "t.db"))
     monkeypatch.delenv("TELEGRAM_BOT_TOKEN", raising=False)
+    monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
     monkeypatch.setenv("APP_PASSWORD", "pw-1234")
     import core.pipeline as pl
     monkeypatch.setattr(pl, "default_collectors", lambda: [FakeCollector()])
@@ -63,9 +69,12 @@ def test_survey_flow_and_watch(client):
         if not s["running"]:
             break
         time.sleep(0.1)
-    assert s["error"] is None and s["summary"]["deals"] == 1
+    assert s["error"] is None and s["summary"]["deals"] == 2
+    assert s["summary"]["judged"]["제외"] == 1          # '충전이 안 돼요' → 제외
     deals = client.get("/api/deals").json()
-    assert deals[0]["title"] == "에어팟 3세대 급처" and deals[0]["market_price"] == 95000
+    assert [d["title"] for d in deals] == ["에어팟 3세대 급처"]   # 제외 매물은 목록에서 빠짐
+    assert deals[0]["market_price"] == 95000 and deals[0]["ai_verdict"] == "적합"
+    assert "에어팟 3세대 싸게" in client.get("/?show=excluded").text
     page = client.get("/")
     assert "에어팟 3세대 급처" in page.text and "95,000원" in page.text
 
@@ -75,7 +84,12 @@ def test_survey_flow_and_watch(client):
     w = client.get("/api/watch").json()
     assert w[0]["my_post_url"].endswith("/products/1")
     assert "감시 중" in client.get("/").text
-    assert client.get(f"/draft/{lid}").status_code == 200
+    page = client.get(f"/draft/{lid}")
+    assert page.status_code == 200 and 'value="ai"' not in page.text   # 키가 없으면 버튼 없음
+    r = client.post(f"/draft/{lid}", data={"product": "에어팟 3세대", "price": 90000, "condition": "",
+                                            "components": "본체, 케이스", "shipping": "택배", "memo": "",
+                                            "mode": "template"})
+    assert "90,000원" in r.text and "대표 이미지입니다" in r.text and "본체, 케이스" in r.text
 
 
 def test_keywords_and_settings(client):
@@ -94,3 +108,17 @@ def test_keywords_and_settings(client):
     assert s["profit"]["min_profit"] == 15000
     assert s["sites"]["bunjang"] == {**s["sites"]["bunjang"], "shipping_fee": 3500, "fee_rate": 0.03}
     assert "# 최소 예상 순이익" in (config.CONFIG_DIR / "settings.yaml").read_text()  # 주석 유지
+
+
+def test_screening_words_edit_rescreens(client):
+    login(client)
+    client.post("/api/survey")
+    for _ in range(50):
+        if not client.get("/api/survey").json()["running"]:
+            break
+        time.sleep(0.1)
+    r = client.post("/screening", data={"reject": "충전이안, 깨끗", "caution": "기스"},
+                    follow_redirects=True)
+    assert "제외 2" in r.text          # '깨끗'을 제외어로 넣으면 a1도 제외됨
+    from core.screening import load_rules
+    assert load_rules()["reject"] == ["충전이안", "깨끗"]

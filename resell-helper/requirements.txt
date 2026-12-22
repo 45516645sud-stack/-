@@ -7,6 +7,6 @@ jinja2>=3.1
 python-multipart>=0.0.9   # 폼 입력
 itsdangerous>=2.2         # 로그인 세션 쿠키
 apscheduler>=3.10,<4      # 7단계 감시
-anthropic>=0.40           # 6단계 AI
+anthropic>=2.20           # AI (ANTHROPIC_API_KEY가 있을 때만 사용)
 pytest>=8.0
 # playwright  # httpx로 안 되는 사이트가 생길 때만 추가
